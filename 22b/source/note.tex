@@ -1,0 +1,572 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=.97in,bottom=.94in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor,fancyhdr}
+\definecolor{navy}{HTML}{152D44}
+\definecolor{pine}{HTML}{00766C}
+\usepackage[colorlinks=true,allcolors=pine,pdftitle={Alternating crossings without a slab}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{pine}\small\bfseries GEOMETRIC KNOT THEORY\quad / \quad 22b}
+\fancyhead[R]{\color{navy}\small Global argument II\quad 29 December 2026}
+\fancyfoot[L]{\small\color{navy} Partial results\enspace $\cdot$ \enspace Pending independent review}
+\fancyfoot[R]{\small\bfseries\color{navy}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\sect}[1]{\par\medskip{\Large\bfseries\color{navy}#1}\par\smallskip}
+\newcommand{\lead}[1]{\textbf{\color{pine}#1.\enspace}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\ar}{\alpha(K)}
+\newcommand{\pa}{\par\smallskip}
+\newcommand{\qed}{\hfill$\square$}
+\linespread{1.055}
+\raggedbottom
+\newcommand{\la}{\lesssim}
+\newcommand{\Cyc}{\mathcal C}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\length}{\operatorname{len}}
+\begin{document}
+{\LARGE\bfseries\color{navy} Alternating crossings without a slab\par}
+{\large\color{pine} Directed cycles in projections and improved bounds on both sides\par}
+{\normalsize Andrew Adams Schoen\quad$\cdot$\quad AI-assisted research draft\par}
+\medskip
+
+\sect{1\quad A proposed linear theorem}
+Let $\gamma$ be a real analytic representative of a nontrivial knot $K$ with length $L$ and thickness at least 1. We measure thickness by tube radius. Write $\alpha=\alpha(K)$ for arc index and $c=c(K)$ for crossing number. Choose a uniform viewing direction $v$.
+
+In the projection delete short loops as specified in Section 2. Select crossings, keeping both visits of each, so that over and under visits alternate in cyclic order. Write $A(v)$ for the largest number of selected crossings. We do not require that the selected visits by themselves form a realizable plane diagram.
+
+\lead{Theorem proposed for review} There are absolute constants $a>0$ and $C<\infty$ such that for $t\ge0$
+\[
+ \boxed{\displaystyle
+ \Prob\{A(v)\le t\}\le C\left(\frac{tL^3}{\alpha^4}\right)^2,\qquad
+ \E A(v)\ge a\,\frac{\alpha^4}{L^3}.}                         \tag{1}
+\]
+In particular, if $K$ is alternating and $L\le Bc$, then in at least half of all directions
+\[
+                         A(v)\ge a'\,\frac{c}{B^3}
+\]
+for an absolute $a'>0$. This uses only the classical inequality $\alpha\ge c+2$ for alternating knots. No restriction on width, diameter or projected density is imposed. All-crossing statistics on the original projection satisfy the same lower bounds since the surviving visits occur there in their original order.
+
+\lead{Idea} In a square of the projection, order the passages by overcrossing whenever possible. A directed cycle obstructs this ordering. To climb from the bottom of a cyclic component to its top, a directed path must gain height inside passages, since every jump across a crossing goes downward. A combinatorial variation bound limits the number of passages on this path. An angular estimate controls the exceptional passages of large physical height. An independent covering grid makes the counting valid even though the components depend on the drawing grid.
+
+\lead{Scope} The constants in (1) are not optimized. Section 10 explains why the theorem leaves the sharp ropelength problem open. Sections 11--14 give separate proposed improvements of both bounds for the unit-radius constant,
+\[
+               1.82106\le b_*\le 7838459279528379/2^{50}<6.961950375776,
+\]
+and a strict comparison with the previously submitted periodic shape under any admissible uniform dilation. These results are separate from the submitted bounds.
+
+\newpage
+\sect{2\quad The projection and its surviving visits}
+Use arclength parameter modulo $L$. For a generic direction the diagram is regular, with finitely many transverse double points, no triple points and no vertical tangents. We write $z$ for physical height along $v$ and $P$ for orthogonal projection. The short-loop convention below is that of \href{https://github.com/andrewaschoen/alternating-ropelength-22b/tree/1040b829ad4c3ffb90f80dd906f83b4e5f72b52c}{\emph{Rope per crossing in alternating knots}, revision 3} (R3), Section 11.
+
+\lead{Thickness facts} Unit thickness gives embedded open normal disks of radius 1, curvature at most 1, and length at least 2 for doubly critical chords. We use the standard equivalences of \href{https://arxiv.org/abs/math/0103224}{Cantarella, Kusner and Sullivan}. An arc of length $b\le\pi$ has chord length at least $2\sin(b/2)$ by integration along the middle tangent. Among pairs at intrinsic distance at least $\pi$, a minimizing chord either has intrinsic distance $\pi$ or is doubly critical. Thus every such pair is at least 2 apart. Total volume over any measurable set of base parameters is $\pi$ times its length, by integration of the normal Jacobian $1-\gamma''\cdot w$ over the unit disk of offsets $w$.
+
+\lead{Simultaneous chords} Replacing any finite collection of disjoint-interior intervals of lengths $b<\pi$ by chords gives a section of the open normal tube. Indeed every point of a chord is within 1 of its source arc, since otherwise radial projection of that arc onto the unit sphere from the point would join antipodes in length below $\pi$. Along the chord, nearest-point projection onto the curve moves forward. The dot product of the chord with the tangent at arclength $s$ on the arc is at least $\sin s+\sin(b-s)>0$. The derivative of the nearest-parameter map along the chord, parametrized on $[0,1]$, is this dot product divided by $1+(\gamma-x)\cdot\gamma''>0$ at the nearest point to $x$. Starting at the initial endpoint, it cannot reach the final parameter early because the chord meets its normal plane only at that endpoint. Two such sections interpolate fiber by fiber through sections. These are isotopies, also on a subcollection of source intervals with fixed ends.
+
+\lead{Deletion} Consider crossings whose shorter intrinsic interval has length below $\pi$, longest first, with ties broken by fixed parameter order. Retain an interval for deletion if disjoint from those already taken. Every rejected interval has an endpoint in one already taken. Replace the chosen intervals by their vertical chords. Their projected point images have disjoint small disks meeting no other strands. Each chord with its two stubs is strictly monotone in oriented height there by the tangent estimate above. Smooth through the disk without a crossing. The remaining crossings are original pairs with height gaps at least 2. We may defer smoothing until after choosing all grids, whose edges almost surely miss these point images.
+
+\newpage
+\sect{3\quad A cyclic optimization}
+At the remaining crossings prescribe numbers $g_i>0$. Let $M_g$ be the maximum sum of the $g_i$ over alternating selections. Give each visit a real number $q_j$, subject to $q_{O_i}-q_{U_i}\ge g_i$ for the over and under visits of crossing $i$. These numbers are auxiliary and need not be physical heights.
+
+\lead{Variation identity} The minimum total variation of $q$ around the visit cycle is $2M_g$. Direct the edges of the cycle forward. Half the variation is the sum of positive increments. Minimize $\sum_e t_e$ with $t_e\ge0$, $t_e\ge q_{\mathrm{head}(e)}-q_{\mathrm{tail}(e)}$, and the crossing constraints. The dual is a circulation on the cycle with flows $0\le f_e\le1$ and extra directed edges $O_i\to U_i$ of nonnegative flows $x_i$, maximizing $\sum_i g_ix_i$. Indeed minimizing over the unrestricted $q_j$ gives conservation, and minimizing over $t_e$ gives the capacities. The primal is feasible and bounded below, so strong linear programming duality applies.
+
+Conservation at each visit gives $x_i\le1$. An optimum can be taken integral. At every vertex incident with fractional flow there must be at least two fractional edges. Find an undirected cycle of such edges, allowing two parallel edges, and perturb the flow around it with signs according to orientation. Both directions are feasible for sufficiently small perturbations, so the cost change vanishes. Continue until an edge becomes integral, and repeat. In an integral solution the cycle flow drops at selected overs and rises at selected unders, staying unchanged elsewhere. Such transitions alternate, and conversely every alternating selection gives such a circulation. This proves the identity.
+
+\lead{Two uses} Take $g_i=1$ and fix a minimizer $q$ of variation $2A(v)$. We need its values only on the ordered visits. Let $h_i$ denote the actual height gaps and write $M(v)=M_h$. Since the true height function is feasible for $g=h$, we have
+\[
+ 4A(v)\le2M(v)\le V(v):=\int_\gamma |T\cdot v|\,ds\le L,
+ \qquad \E V(v)=L/2 .                                         \tag{2}
+\]
+Here $T$ is the unit tangent. There is a crossing since $K$ is nontrivial.
+
+\lead{Measurability} Regular directions admit charts with finitely many continuous crossing branches. Refine at the parameter origin. The greedy selection uses finitely many Borel comparisons of lengths and endpoint orders. The maxima are finite selections there. The same local labeling works for transverse grid hits. The exceptional nonregular directions have measure zero as in R3, Section 11.3. No measurable choice of the minimizing $q$ will be needed.
+
+\newpage
+\sect{4\quad A path that has to climb}
+Take a generic square grid perpendicular to $v$. Cut the diagram at every grid hit. A passage is a portion between successive cuts in one square. Associate to it its original closed parameter interval, including whole intervals represented by vertical chords. These latter intervals can project outside the square in the original curve, but by at most $\pi$. If there are no cuts use one cyclic passage.
+
+\lead{Directed graph} In each square take the passages as vertices. Every remaining crossing gives an arrow from the overpassing vertex to the underpassing one. Keep self-loops. Split this graph into its strongly connected components, so that any two vertices of a component are reachable from one another. Call a component cyclic if it has at least two vertices or has a self-loop. All others are single passages with simple projected arcs after smoothing.
+
+For each component $F$ let $d_F$ be the sum over its passages of the variation of the visit list $q$ \emph{within} each passage. Use zero for fewer than two visits and cyclic variation for the whole uncut knot. Thus $\sum_F d_F\le 2A(v)$ for the entire grid. Let $Z_F$ denote the range of original physical heights over the union of the component's source intervals.
+
+\lead{Height lemma} For a cyclic component $F$, $d_F\ge1$. For any $H\ge1$,
+\[
+  Z_F\le3H d_F+
+       \sum_{\substack{J\in F\\\operatorname{range}_J z>H}} \length(J).
+                                                                 \tag{3}
+\]
+Here $J$ is a full source interval. For the first assertion, go around a simple directed cycle, allowing a self-loop. At each crossing jump the assigned value drops by at least one. The rises needed to return to the starting value are bounded by the within-passage variations, each used at most once.
+
+Choose passages attaining the physical minimum and maximum of $F$. If different, take a simple directed path from the former to the latter and a simple path back. The closed walk uses each vertex at most twice, counting the initial and final point as one. The same variation argument bounds its number of arrows by $2d_F$. The outward path therefore uses at most $2d_F+1\le3d_F$ passages. One passage suffices if the extrema lie on the same passage.
+
+Now follow the outward path from the lowest point to the highest. Within a passage one may go in either parameter direction. Every crossing jump goes \emph{down} in physical height. Thus the entire net gain is at most the sum of the physical ranges on this simple path. Each range at most $H$ contributes at most $H$, and every larger one is bounded by its source length. This proves (3). \qed
+
+\newpage
+\sect{5\quad The long vertical excursions}
+Call a passage tall if its original height range exceeds $H$. Consider a square of side $4s$, $s\ge1$. The entire source of any passage projects within the $\pi$-neighborhood of the square. Hence its projected diameter is at most $D_s=4\sqrt2\,s+2\pi$.
+
+\lead{First exit estimate} Fix an original point $p$. Starting there in either parameter direction, mark the first point at Euclidean distance $H/2$, if one exists. These at most two points are determined by $p,\gamma,H$ alone. If $p$ lies in any tall passage, one of the passage's two height extrema is farther than $H/2$ in height from $p$. Following the passage toward this extremum reaches one of the marked points. Its projected distance to $p$ is at most $D_s$.
+
+For a fixed chord of length $H/2$ this event has probability at most $\min(1,4D_s^2/H^2)$ by the area of two spherical caps. Thus the expected total source length in tall passages of the grid is at most $C s^2 L/H^2$, even if the placement of the grid depends on $v$. This follows by integration over $p$. The first exits are measurable, for instance by testing maxima of distance on closed parameter intervals. The argument works equally well for a cyclic passage.
+
+\lead{Counting cyclic passages by volume} Partition the arclength circle beforehand into equal intervals $I_j$ of length in $[1/2,1]$. For a cyclic component $F$ over a square of side $4s$, take all intervals $I_j$ meeting its source. They lie over the square enlarged by $\pi+1$ and in its physical height interval enlarged by 1 at both ends. Their normal disks enlarge both bounds by at most 1 more. Tube volume and the minimum interval length give
+\[
+  \#\{j:I_j\text{ meets the source of }F\}
+  \ \lesssim\ s^2(Z_F+4).
+\]
+Let $J_s$ denote the indices so obtained over the entire grid. Combining (3) with $d_F\ge1$ and $\sum_F d_F\le2A$ gives, for any measurable event $E$ of viewing directions,
+\[
+ \boxed{\displaystyle
+   \E[{\bf1}_E\,\#J_s]\ \lesssim\
+        s^2 H\,\E[{\bf1}_E A]+s^4 L/H^2.}                         \tag{4}
+\]
+We have kept the full tall-passage error even when restricting to $E$. This does not assume independence between $E$ and tall passages.
+
+\newpage
+\sect{6\quad Rectangular drawings}
+We use diagrams with horizontal segments passing over vertical ones. A generic small change of the supporting coordinates of maximal segments makes the horizontal coordinates distinct among verticals and the vertical coordinates distinct among horizontals, without changing the finite crossing data. The number of verticals is half the number of bends. The rectangular diagram gives an arc presentation with one page per vertical segment, up to a quarter turn to match conventions. See \href{https://arxiv.org/pdf/1606.03497}{Dynnikov and Prasolov, \emph{Rectangular diagrams of surfaces}, Section 1}, and the \href{https://people.maths.ox.ac.uk/lackenby/prm250126.pdf}{discussion by Lackenby, p.~40}. Thus a bound on bends gives an upper bound on $\alpha$.
+
+A port is an endpoint at a cut on a tile boundary. We work with tangles in the vertical prism of a square, keeping ports and their physical heights fixed at its boundary. Initially all ports have disjoint projected collars free of other strands, by transversality and compactness. One may insert an empty rectangular frame around a drawing by shrinking the interior and extending the ends along the frame with the same boundary order.
+
+\lead{Routing fact} With $b$ ports on a rectangle, one can bring them in order to one side of a smaller rectangle at cost $O(b)$ bends, by disjoint rectilinear paths normal to both boundaries at their endpoints. One can also do the reverse. The correspondence preserves the circular order and a specified seam in a gap. No full twist is used.
+
+For detail, first group points on each side into a narrow interval about its middle. In a strip join $(x_i,0)$ to $(x'_i,1)$, with both lists increasing, by a vertical, a horizontal and a vertical. Give right-going horizontals strictly decreasing intermediate heights in index order, and left-going ones increasing heights. Opposite movers have disjoint horizontal ranges. Equalities can be handled by a small order-preserving perturbation. This costs at most two bends per port. Strips stop short of corners, choosing the strip width below the smallest corner clearance. Scales may be adjusted by increasing piecewise linear changes in either coordinate, preserving all axial directions.
+
+In the remaining frame use a single guide per occupied side, splitting one group if needed at the seam. Cutting the annulus along that seam reduces the guide problem to ordered matching in a disk. Choose disjoint simple guides normal near their ends, then rectilinearize in disjoint narrow corridors. Only finitely many side and seam patterns occur on a standard pair of rectangles, so there is an absolute bend bound per guide. Run a sufficiently thin bundle of parallel paths along each guide, maintaining order at every bend. Use the strip construction at the other ends for any prescribed spacing. These operations are planar isotopies of an untwisted collar, as follows by cutting along the seam and successively cutting off outermost arcs.
+
+\newpage
+\sect{6.1\quad Combining the components}
+The graph obtained by contracting strongly connected components is acyclic. Place the components in disjoint bounded intervals of physical height in a linear order respecting every arrow, over before under. This is a tangle isotopy. Use increasing affine compression separately on each component and interpolate from the original heights. On every common line of sight the strict order persists, including within a component. Use short ramps in pairwise disjoint empty port collars to keep the external boundary fixed.
+
+\lead{Order of operations} Solve each component as a tangle in its original coordinates relative to its ends. Its entire bounded isotopy can then be transported by the same affine height compression into its allocated interval, choosing the compression small enough at the outset. Do this only after separation. All ramps are kept in an exterior collar fixed during the interior changes. Equivalently insert a product collar first, reserving a smaller copy of the original prism for the transported isotopy. This convention also applies inductively. The local estimates below always use the original physical $z$ before any compression.
+
+\lead{A common boundary order} Route all the square's ports to a horizontal line at the bottom of an inner box as in Section 6. Assign them distinct coordinates $x_i<0$ in that common order. In the part $x>0$ reserve a separate horizontal band for each component. A component with \emph{higher physical height} has a \emph{lower row on paper}. In each band place its rectangular drawing, bringing all its ports by the routing fact to the left edge $x=0$. Give its left ports row coordinates $y_i$ with $y_i>y_j$ when $x_i<x_j$ within that component. This is precisely the induced cyclic order with the bottom seam. Extend each port horizontally left to $(x_i,y_i)$, then vertically down the page to the common line.
+
+These extensions are disjoint within each component. The relative order of different components' ports may be arbitrarily interleaved. A vertical drop of a higher physical layer stops below every lower physical layer's row band. Thus every intercomponent crossing has the physically higher strand horizontal. All such crossings are correctly encoded at one bend per extension. The operations within a layer just shrink its drawing and extend via its own untwisted collar. They are carried out at separated physical levels. Only the crossing-free outermost collar adjusts to the fixed boundary heights.
+
+An acyclic singleton has no self-crossing, hence is a single simple projected arc. Its drawing inside the band requires only a bounded number of bends. If a component contains the entire closed knot with no ports, no extensions are needed.
+
+\newpage
+\sect{6.2\quad The boundary identification}
+We detail why the planar rerouting gives the required spatial tangle, including when ends on the right wall become ends on the left of a box.
+
+\lead{Collar extension} Start with a disk tangle, transverse to the lateral boundary of its prism, meeting that boundary only at its ends. Compress the disk into a smaller disk by a planar homothety and extend the ends radially at their original heights. This is an isotopy fixing the outer ends, by varying the scale from 1 and extending along the newly available radii. Boundary strands can first be made straight in small disjoint end neighborhoods. More generally, use a chosen orientation-preserving disk map onto the smaller disk and any set of disjoint simple extension paths respecting the corresponding circular order and seam. For this step heights are constant along each extension.
+
+Here is a direct verification. Starting from the radial model, map the inner disk by the prescribed change of coordinates. Match the annular regions by mapping a seam and the radial end tracks onto the new tracks, matching parametrizations on the two boundary circles and fixing the outer circle. Cutting on the tracks and seam leaves disks, and the resulting orientation-preserving boundary maps extend across the disks. Thus the entire change is a homeomorphism of the outer disk fixing its boundary, isotopic to the identity by the Alexander trick. Use this planar isotopy at every height. For zero or one end use an additional auxiliary track where needed. Boundary heights can be adjusted along disjoint end profiles in the outer collar while fixing their external values.
+
+\lead{Applications} In Section 6.1, perform this extension separately within each separated height interval, using only the subsequence of bottom positions belonging to that component. Horizontal exits and vertical drops are disjoint for this subsequence, so they are genuine extension paths. Interleaving between subsequences causes no interaction during the isotopy since the layers are disjoint. The shared external frame then uses all positions in order and has no crossings. In Section 7.1 the extension paths are likewise disjoint \emph{before} the shear. The shear is a spatial isotopy, and its induced crossings are checked there.
+
+For gluing, use the actual cyclic order around each tile and prescribe the same ordered coordinates on each shared side to both tiles. The strip construction permits arbitrary ordered spacings. Connect the normal end tracks straight through each shared port with its physical height fixed there. Adjacent diagrams have disjoint interiors. Nothing needs to travel between tiles by a route outside the shared side. In particular the rectangular drawings in child tiles are glued in the original top-view coordinate system. The side view used in a core stops inside its own frame.
+
+\newpage
+\sect{7\quad Resolving a unit square}
+Here we give the bound for cyclic components in a unit square. Count only original intervals $I_j$ that meet their source. Let $N_j$ be the number of hits by the original projected interval on the \emph{full} unit grid. We claim that the sum of the costs at this scale is at most
+\[
+                   C\sum_{j\ {\rm touched}}(1+N_j)^2 .            \tag{5}
+\]
+The argument estimates the total over all cyclic components at this scale. An interval is listed once even if it meets several of them.
+
+\lead{Polygonalization} Work separately with each component before physical compression as justified in Section 6.1. Subdivide each original passage into pieces of length below $\pi$ with cuts only on unchanged portions projecting inside the square. To see that this is possible, isolate each deleted interval of length at least $\pi/4$ with tiny disjoint margins of unchanged arc so its piece still has length below $\pi$. On the intervening intervals all forbidden pieces have length below $\pi/4$. While remaining length is at least $\pi$, make an allowed cut between distances $\pi/4$ and $3\pi/4$ from the current start. There are positive gaps between the finitely many deletion intervals. Include at least one interior cut per passage, adding a cut near the entrance if needed. In the cyclic case start at an unchanged parameter and use at least three pieces.
+
+Replace the pieces by straight sticks. Their projected interiors stay inside the square by convexity. For the relative tangle assertion, undo any smoothing in the deletion disks briefly. Both this polygonal configuration and the original vertical-chord configuration are sections of the original normal tube over exactly the same source intervals, with the same endpoints. Each section projects into this square, even where the raw original curve left it. Their straight interpolation along individual fibers therefore stays inside the prism and is an isotopy relative to the ports. The other components are already separated before this isotopy is applied in the allocated layer. In particular we never restore an excursion outside the tile as part of a deformation.
+
+\lead{Stick count} Charge each stick to the $I_j$ containing its starting parameter, using a half-open convention. Across all unit tiles a given $I_j$ receives $O(1+N_j)$ charges. Passage ends in that interval are among the original grid hits. Only a bounded number of disjoint deleted intervals of length at least $\pi/4$ can meet an interval of length at most 1. The prescribed cuts in the remaining pieces are spaced at least $\pi/4$ apart except for bounded end effects per piece. These give the stated charge bound even for many shallow returns through one wall.
+
+\newpage
+\sect{7.1\quad A shear that localizes crossings}
+A direct projection could charge a quadratic cost to a tall stack of strands. Instead put each polygonal component into a small core square with all boundary points on its left edge. Send a port-free gap around the other three sides. Map the rest of the boundary in order onto the left side, using a piecewise linear map with breaks only at corners, preimages of corners and ends of the gap. Cone from interior points. This divides every stick into a bounded number of straight pieces and leaves the physical $z$ unchanged. No prescribed spacings are needed on the left edge.
+
+Normalize the planar core to $[0,1]^2$. Use a frame to the left and below, extending ports from $(0,y_i)$ horizontally to $x_i<0$ and then down to the common bottom, with $x_i<x_j$ for $y_i>y_j$. Preserve $z_i$ along the extensions. This is the same disjoint collar as before for a single component. At this stage do not impose the outermost port positions by the fan itself. Later one uses the strip and frame routing for those positions.
+
+\lead{Shear} Keep $x,z$ fixed and on the core and the horizontal exits set
+\[
+               Y=a(\epsilon y-z)+b,\qquad 0<\epsilon<1/4.
+\]
+Choose $a>0$ small and $b$ so all resulting rows lie strictly between the frame boundaries, allowing a margin on the bounded physical height range. For fixed $z$ interpolate increasingly in $y$ to the fixed top and bottom boundaries. Start the $x$ taper strictly outside the core and all exits, in particular left of $\min_i x_i$ on that side. Start the $z$ taper beyond all occupied heights. Only the drops in this inner box use the bottom interpolation region. Keep the outside collar fixed. This gives an isotopy by straight interpolation in the $y$ coordinate. The drops still run straight to the bottom. Here $z$ is the \emph{original} height, even when the whole operation is subsequently transported into a very thin layer.
+
+A horizontal exit $i$ crossing drop $j$ satisfies $x_i<x_j$ and $Y_i<Y_j$. Since $y_i>y_j$, this implies $z_i>z_j$. Thus the exit panel is already rectangular with the correct overpasses. Take $\epsilon$ generic so port rows are distinct. Use arbitrarily small generic polygonal perturbations in the core if necessary, fixing port rows, keeping all strict exit orders, and preserving the knot. Insert a bounded number of interior vertices per stick if needed for general position.
+
+\lead{Locality} A core crossing requires points with original heights differing by less than 1, allowing small perturbations. The starts of the corresponding original sticks have planar projections in the same unit square and heights within $1+2\pi$ of each other. Thus the midpoints of their charging intervals in original space are within distance 12. Every interval has only a bounded number of possible neighbors, since disjoint normal disks over the neighboring intervals lie inside a ball of radius 14 and each interval contributes volume at least $\pi/2$.
+
+\newpage
+\sect{7.2\quad Drawing and averaging the leaves}
+Each stick pair contributes at most a constant number of core crossings because the fan has bounded size and the shear is affine on the core. Include pairs of pieces from the same stick. The number of core crossings is bounded by a constant times
+\[
+ \sum_{i,j\ {\rm neighboring,\ touched}}(1+N_i)(1+N_j)
+       \ \lesssim\ \sum_{j\ {\rm touched}}(1+N_j)^2
+\]
+by the bounded neighbor count and $2xy\le x^2+y^2$.
+
+\lead{Rectangular sweep} Sweep the generic central diagram by horizontal lines, maintaining downward vertical wires in the order of the active strands. At a local extremum create or remove adjacent wires with a horizontal cap. At a left edge port add or remove the leftmost wire by a horizontal segment. At a crossing carry the overpassing wire horizontally across the adjacent vertical wire to a fresh coordinate just beyond it. Its vertical continuation effects the swap. Fresh coordinates always exist between neighbors. Vertices without an extremum require no operation. Choose distinct event heights preserving the port rows and event order. This realizes the same successive slices with the same overpasses. The exterior horizontal exits continue directly to the port wires.
+
+The cost is bounded by a constant per vertex, crossing and port. The exit panel can have many crossings, but costs only a bounded number of bends per port. Bring these ends back to the required sides with the routing fact of Section 6. This proves (5).
+
+\lead{A uniform second moment} For each fixed $v$, under uniform translation of the unit lattice,
+\[
+                   \E_{\rm shift}(1+N_j)^2\lesssim1.              \tag{6}
+\]
+Indeed split one projected coordinate on $I_j$ into monotone pieces. On each complete piece of length $l$ its range has length at most $l^2/2$ by the derivative vanishing at an endpoint and the curvature bound. A monotone piece of range length $b\le1$ has hit count of $L^2$ norm $\sqrt b$ under uniform translation of the corresponding line family. Sum these norms by Minkowski, using $\sum l\le1$ and adding at most 1 per end piece. Do this for both coordinates. There are finitely many monotone pieces by analyticity, with a constant coordinate causing no hits almost surely.
+
+We cannot yet condition on an interval being touched. The drawing grid itself selects those intervals. Section 8.1 supplies a larger set independent of the drawing shift.
+
+\newpage
+\sect{8\quad Recursive subdivision}
+Choose a dyadic integer $R\ge1$. Translate the root grid of side $R$ uniformly and use its nested subdivisions at $s=R,R/2,\ldots,1$. At each scale use the same original projected curve with the vertical deletions. Deletion smoothing disks can be chosen disjoint from all these edges. A square of side $s$ has ports at the original unchanged hits on its sides. Ports on shared edges have the same order and positions from either side.
+
+\lead{Construction} Start in each root square. Separate components by Section 6.1. An ordinary singleton is drawn immediately. To draw a cyclic component at size $s>1$ as a tangle, restrict it to the four children in its original coordinates. Reapply the construction to each child's restricted diagram, retaining the original boundary data. Glue across the shared sides. The result is a rectangular drawing of the component, which can be routed to the left side of its reserved band. At size 1 use Sections 7--7.2 for cyclic components.
+
+This is induction on depth. All child changes are relative to their port ends. The separated parent layer transports the entire child construction with its original over and under information. Port collars of ancestors are outside the interior copy where the induction operates. Thus repeated compressions do not alter the original coordinates used for either the shear or the packing estimates. Since there are finitely many layers and drawings, all required margins can be taken positive.
+
+A directed cycle in a child maps to a directed closed walk in its parent, possibly just a self-loop. All its passages therefore belong to the same cyclic parent component. Conversely, when processing a restricted child graph we only remove vertices and edges of the full graph there. Every passage found cyclic in that restriction is cyclic in the full graph. The same facts hold for any two nested squares, because passage intervals only merge or extend when the square is enlarged.
+
+\lead{Accounting} Charge a constant times the following quantities.
+\begin{itemize}
+\item All root-grid hits, for the first component assembly.
+\item For every $s>1$, all hits of the $s/2$ grid on the source intervals of cyclic $s$-passages, including their boundary hits. This pays for gluing and routing the four children and handling their ports, both new and inherited.
+\item The sum in (5) for cyclic unit passages.
+\end{itemize}
+Each incidence has bounded multiplicity at its scale. The rectangular diagram for a component is reused by rescaling when inserted into its parent's band. Only new bends are charged. No port cost is incurred for a whole closed knot in one tile. The final diagram bounds $\alpha$ by the total cost.
+
+\newpage
+\sect{8.1\quad Auxiliary grids independent of the drawing}
+At scale $s$ use four auxiliary grids of side $4s$. Translate them from a common generic origin by each vector in $\{0,2s\}^2$. The common origin can be randomized independently of the drawing grid. Every square of side $s$ parallel to the grids lies in an auxiliary square. Indeed an interval of length $s$ cannot meet both sets of lines separated by $2s$ in one coordinate. Choose the two offsets independently.
+
+Let $W_s$ be the union of the full arclength intervals $I_j$ meeting a cyclic passage of at least one of the four auxiliary grids. For a cyclic drawing passage, take an auxiliary square containing the \emph{whole} drawing square. In that auxiliary square the directed cycle persists as a closed walk, including the vertex corresponding to the chosen passage. Consequently $W_s$ contains every source interval of every cyclic drawing passage of size $s$ and every unit arclength partition piece touching one. By (4), for any event $E$ of directions and $H\ge1$,
+\[
+        \E[{\bf1}_E\length(W_s)]
+             \lesssim s^2H\,\E[{\bf1}_E A]+s^4L/H^2 .             \tag{7}
+\]
+
+\lead{Conditioning} Fix the direction and auxiliary grids. The drawing shift is still uniform modulo $s/2$. For $s>1$, coarea on the \emph{fixed} original rope over parameters $W_s$ bounds the expected charged hits by $2\sqrt2\,\length(W_s)/s$. A cut at an inherited port is an actual grid hit of that rope. Counting full original intervals, including excursions later deleted, only increases the bound. At $s=1$, use (6) on the fixed set of $I_j$ in $W_1$. Its size is at most $2\length(W_1)$, so the expected terminal cost is $O(\length(W_1))$. The root cost has expectation $O(L/R)$ by coarea on the whole curve.
+
+These comparisons are pointwise inequalities before the shift is averaged. They require no independence between a drawing passage and its own grid. All choices of $H$ may depend on $s$ but are made independently of $v$. With $p=\Prob(E)$ and $X=\E[{\bf1}_E A]$ we have proved
+\[
+ \boxed{\displaystyle
+   p\alpha\ \lesssim\ \frac{pL}{R}+
+    \sum_{\substack{1\le s\le R\\s\ {\rm dyadic}}}
+       \left(sH_sX+\frac{s^3 L}{H_s^2}\right).}                  \tag{8}
+\]
+Here the left side is deterministic arc index multiplied by the probability of the event. The constants do not depend on the number of recursive steps.
+
+\newpage
+\sect{9\quad The exponents}
+For $p>0$ one has $p\le X\le pL/4$ by (2) and the existence of a crossing. Use
+\[
+                   H_s=(s^2L/X)^{1/3}\ge1 .
+\]
+Both terms at scale $s$ in (8) now equal $s^{5/3}L^{1/3}X^{2/3}$. Summing the geometric progression gives an absolute $C_0\ge1$ such that
+\[
+             p\alpha\le C_0\left(\frac{pL}{R}
+                        +R^{5/3}L^{1/3}X^{2/3}\right).           \tag{9}
+\]
+
+\lead{Expectation} Take the whole sphere. Choosing a dyadic $R$ within a factor two of $(L/\E A)^{1/4}\ge1$ gives
+\[
+                    \alpha\lesssim L^{3/4}(\E A)^{1/4}.
+\]
+This proves the mean estimate in (1).
+
+\lead{Lower tail} The case $R=1$ of (9) on the whole sphere gives $\alpha\le2C_0L$. Take $R$ the least dyadic integer at least $2C_0 L/\alpha$, so $1\le R\le4C_0 L/\alpha$. This choice absorbs the first term of (9) for every $E$. Thus
+\[
+             p\alpha\lesssim (L/\alpha)^{5/3}L^{1/3}X^{2/3},
+       \qquad X\gtrsim p^{3/2}\alpha^4/L^3 .                    \tag{10}
+\]
+For $E=\{A\le t\}$ we have $X\le pt$, which proves the probability estimate, with $p=0$ immediate. This also proves the stronger event-wise conclusion (10).
+
+\lead{Alternation} The Morton--Beltrami inequality and the Kauffman polynomial spread for alternating knots give $\alpha\ge c+2$ (see \href{https://knotinfo.org/descriptions/arc_index.html}{KnotInfo and references}). For $L\le Bc$ we obtain
+\[
+ \E M\ge2\E A\gtrsim \frac{c}{B^3},\qquad
+ \Prob\{A\le t\}\lesssim\left(\frac{B^3 t}{c}\right)^2 .
+\]
+Choose $t=a'c/B^3$ for sufficiently small absolute $a'>0$. This proves the stated conclusion in at least half of all directions. \qed
+
+\lead{Original projections of $C^{1,1}$ knots} For the all-crossing count, (1) extends to unit-thick $C^{1,1}$ knots with regular diagrams almost everywhere. Apply R3, Section 1's analytic approximation, scaled to keep thickness at least 1 with lengths tending to $L$. In each regular direction the finite ordered crossing data stabilize under $C^1$ convergence, by transversality and compactness away from the crossings and the diagonal. Near the diagonal use local monotonicity. Thus the tail bounds pass to the limit by bounded convergence on indicators, and imply the mean bound.
+
+\lead{Why the length condition matters} R3, Sections 11.2--11.3, gives long representatives with $\E M=O(\log c)$. There is no contradiction. The theorem controls $\alpha^4/L^3$ and thus permits very few alternating visits when $L$ is large.
+
+\newpage
+\sect{10\quad A limit of the height argument}
+For the numerical problem $b_*=\inf L(K)/c(K)$ over nontrivial alternating knot types, (1) and (2) only give a positive lower bound with an unspecified absolute constant. Even a large improvement in that constant faces a second issue. A periodic competitor can spend a positive amount of height variation per period that no selection of crossings sees.
+
+\lead{Proposition} Consider an embedded, locally finite periodic body consisting of finitely many disjoint regular analytic strands, each translated by a common nonzero vertical period after a parameter period. Assume one is not straight. Suppose closed representatives contain $n$ consecutive periods, apart from end modifications, in a common fixed-radius vertical cylinder. Assume on the middle half of the periods the curves, in every fixed-size vertical window and up to translations, approach the body in $C^1$ uniformly, with no other strands entering those windows. Then for a constant $\eta>0$ depending on the body and cylinder, for large $n$
+\[
+           \E M_{\rm all}(v)\le L_n/4-\eta n .                    \tag{11}
+\]
+Here $L_n$ is actual length and $M_{\rm all}$ uses all original crossings with their actual height gaps. Assume the closed curves have regular diagrams almost everywhere. The same upper bound holds after the short-loop deletions.
+
+\lead{A missed arc} Choose a point $x$ of nonzero curvature whose tangent $T$ has nonzero vertical component. Such a point exists by analyticity and the translation property. The plane $x+T^\perp$ meets the body in at most countably many points. On each strand the plane equation is analytic and cannot vanish identically since a vertical period changes its value. Choose a unit $v_0\perp T$ with $v_0\cdot\gamma''(x)\ne0$, avoiding the countably many secant directions from $x$ in that plane. Here the derivative is taken in arclength. This direction is not vertical.
+
+In projection along $v_0$ the point $x$ is regular and has no other preimage. For directions near $v_0$, any two points in the cylinder on a common line of sight have bounded vertical separation, because the horizontal component of the direction is bounded below. We may therefore work in a fixed compact vertical window. On a small arc about $x$, a planar coordinate is strictly monotone by the projected tangent test. The rest of the compact window, outside this open arc, projects a positive distance from the image of $x$. On shrinking to an inner subarc $J$ and a nonempty open set $U$ of directions about $v_0$, no crossing has a visit on $J$. These properties persist under small $C^1$ changes.
+
+\newpage
+\sect{10.1\quad A strict loss in every period}
+At $v_0$ the height along the strand has a strict interior extremum at $x$. The endpoints $a,b$ of $J$ can be chosen on opposite sides. On further shrinking $U$ there is a fixed $\delta>0$ with
+\[
+  \int_J |T\cdot v|\,ds-
+       |(\gamma(b)-\gamma(a))\cdot v|\ \ge\ \delta
+           \qquad (v\in U).
+\]
+This follows already by partitioning at $x$ and adding the two absolute increments. The bound, with $\delta$ decreased if necessary, persists for all sufficiently close $C^1$ pieces. Take $J$ short enough that its translates are disjoint.
+
+For large $n$ at least $n/3$ middle periods supply such subarcs, simultaneously for $v\in U$. In computing height variation at the visits of any selection, replace the height on each missed subarc by monotone interpolation between its endpoints. Every selected height and gap stays unchanged. The variation on the visit list is at least twice the selected weight by Section 3. Thus
+\[
+           V(v)\ge 2M_{\rm all}(v)+{\bf1}_U(v)\,\delta n/3 .
+\]
+Taking expectations proves (11) with $\eta=\Prob(U)\delta/6$. \qed
+
+\lead{Application to the four-strand competitor} Under the geometric claims of R3, Sections 7--9, the periodic model there has these properties. Its trigonometric strands translate vertically after 31 turns. The end dilation tends to the identity in the middle on fixed windows after recentering, since its excess and its first derivative decay exponentially with distance to the ends. The caps remain outside those windows. Thus for the indicated family with $124n+1$ crossings, the variation estimate $L_n\ge4\E M$ has a positive asymptotic loss per crossing. The conclusion concerns a method of proof. It does not identify the best family.
+
+\lead{Open question} The proof here removes the slab condition for a linear count. It gives no coefficient close to the numerical candidates $1.81846$ and $6.961982326570$ in \href{https://github.com/teorth/optimizationproblems/pull/1642}{the earlier submission}. A sharp estimate must account for the geometry discarded by passing to the visit list if such periodic knots are extremal.
+
+\newpage
+\sect{11\quad Changing the periodic body}
+We now give an upper estimate independent of Sections 3--10. We use the construction and closure in \href{https://github.com/andrewaschoen/alternating-ropelength-22b/tree/1040b829ad4c3ffb90f80dd906f83b4e5f72b52c}{R3}, Sections 7--9.1, changing the rational twist, geometry and 42 Fourier coefficients. R3 gives the interval method and the bounded-cost repair at the ends in more detail. Write $L(K)$ for infimal ropelength of a knot type, as distinct from the length $L$ of a representative.
+
+\lead{Exact specification} Use
+\[
+    N=\frac{387}{25},\quad R=2.849133300,\quad p=0.336988175,\quad
+    h=(N-1)p,\quad s=\sqrt{R^2+h^2}.
+\]
+Here $R,s$ are geometric parameters unrelated to mesh sizes. Start from the six integer lists in \href{https://github.com/theslyprofessor/opt-certs-2026-12/tree/2c23ad9e8aaf3cea253842fe8b0950d6d6e2f8d3/C_22b_ub_v3}{Nakul Tiruviluamala's v3 certificate}, commit \texttt{2c23ad9}. Add the following integers to the first seven entries of the indicated lists, leaving all other entries unchanged. Then divide every entry by $10^9$. The first entry has index 0 for $a$ and 1 for $b,t$.
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+List & 1st & 2nd & 3rd & 4th & 5th & 6th & 7th\\\midrule
+$a_O$ & 170000&6801&-170000&9089&94445&89600&-170000\\
+$b_O$ & -170000&98402&-170000&158375&-65626&163050&-5667\\
+$t_O$ & 170000&170000&170000&-13412&39177&-25462&32622\\
+$a_I$ & -1488&19515&34270&-33784&3345&74937&24777\\
+$b_I$ & -170000&170000&170000&-49140&-22231&-73071&-7659\\
+$t_I$ & -170000&-170000&-65134&58591&170000&-132715&15481\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For either the outer or inner list define
+\[
+ A=a_0+\sum_{k=1}^{18}a_k\cos ku,\qquad
+ F=\sum_{k=1}^{18}b_k\sin ku,\qquad
+ G=\sum_{k=1}^{18}t_k\sin ku .
+\]
+With $\mathcal R_\theta$ denoting planar rotation, use the two strands
+\[
+ \gamma_j(u)=\left(\mathcal R_{-u/N}\left(R-A,\frac{hF-RG}s\right),
+                         \frac{hu}{N}+\frac{RF+hG}s\right),\qquad j=O,I .
+\]
+The other two are $S\gamma_j$, with $S(w,z)=(\mathcal R_{-\pi-\pi/N}w,z+\delta)$ and $\delta=\pi h/N$. The square of $S$ advances $u$ by $2\pi$. A full period now has 387 turns and axial translation
+\[
+                     H=387\cdot 2\pi h/N=50\pi h .
+\]
+All these data have uniform dilation 1.
+
+\newpage
+\sect{12\quad Arithmetic for the new model}
+The accompanying verifier \texttt{review.cpp} uses outward-rounded integer intervals, with the data hash checked by \texttt{run.py}. A first-order search suggested coefficients. Only the listed final integers and the following verification enter the claim. Here are upper endpoints in units of $2^{-50}$.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity & Outer & Inner\\\midrule
+Squared curvature &341003895653076&1006257620137389\\
+Speed &2102594300265906&510585254252152\\
+Acceleration norm &2072322394141134&431830122665744\\
+Length per turn &13002272052279628&2674646506777129\\\bottomrule
+\end{tabular}
+\end{center}
+The verifier encloses positions and the first two derivatives on $16{,}384$ equal cells per turn. In rotating coordinates differentiation of planar vectors uses $d/du-J/N$ where $J(x,y)=(-y,x)$. The speed $g$ satisfies $C^2/10\le g^2\le C^2$ with $C=2$ for the outer and $C=1/2$ for the inner. Thus $x=1-g^2/C^2$ lies in $[0,.9]$ and has trigonometric degree at most 36. Truncating $C\sqrt{1-x}$ at degree 400 overestimates $g$ by at most $2(.9)^{401}<2^{-50}$ since the absolute nonconstant coefficients of $\sqrt{1-x}$ sum to 1. The degree $14{,}400$ majorant has identical midpoint and continuous means. The two means of $g$ therefore differ by at most $2^{-50}$.
+
+\lead{Distances} Use screw symmetry to put the first point in the first pair and the first turn. Check both pairs and relative turns $-3$ to 3. With $D=2\delta$ and $E$ the largest absolute deviation from linear rise, $2D-2E>2$ excludes all other turns. On each box with equal parameter half-width $w$, center chord $r$, center velocities $v_i$ and global acceleration bounds $B_i$, a squared-distance lower bound is
+\[
+ |r|^2-2w\sum_i|r\cdot v_i|-|r|(B_1+B_2)w^2 .
+\]
+This follows by dropping the nonnegative squared displacement and bounding the Taylor remainders. Also use the speed bound and triangle inequality. Subdivide unresolved boxes. On a single outer strand omit only boxes with intervening length below $\pi$ throughout. On a single inner strand any length at least $\pi$ rises by more than $1.97+.23(\pi/.46-2\pi)>2$ by the checked speed, rise and derivative bounds. The test passed with $295{,}200$ boxes, including subdivisions, to denominator $8192$. Thus all pairs except short subarcs have distance at least 2. For short subarcs curvature at most 1 gives the tangent-ball inequality by R3, Section 8. The open unit tube is embedded.
+
+\newpage
+\sect{13\quad Two braids with a common axis of closure}
+In the notation of Section 11, rotate $w$ to $(X,Y)=\mathcal R_{z/h}w$. Now $S$ acts by a half-turn and rise $\delta$. For $W_j=(X_j-R,Y_j)$ on the first pair, the interval checks give
+\[
+\begin{gathered}
+ X_O,X_I>.8,\qquad |W_I|^2<.04,\qquad |W_O|^2>3,\\
+ W_O\cdot(\cos u,\sin u)>1,\qquad
+ (z_j-\tfrac{11}{25}Y_j)'>0 .
+\end{gathered}
+\]
+Take smooth $(\chi,\xi)$ equal to $(1,0)$ on $X\ge.8$ and $(-1,1)$ on $X\le-.8$. Use the height
+\[
+ Z=z-\tfrac{11}{25}\chi(X)Y-\delta\xi(X).
+\]
+These coordinate changes are isotopic to the identity. Their composition commutes with the translation by $H$ since $H/h=50\pi$. Both pairs now ascend in $Z$, one obtained by a half-turn from the other at the same $Z$.
+
+Cut at $Z=0,nH$ for positive integral $n$. These levels occur at $u=0,774\pi n$ on each strand. At each end the points lie in order on the $X$ axis of the section, outer left, inner left, inner right, outer right. In the right half-plane the difference outer minus inner at any common $Z$ can be homotoped to $W_O$ by shrinking $W_I$ to zero. The annulus bounds ensure nonvanishing, even at different strand parameters. Its endpoint directions stay fixed. The positive dot product now gives exactly $387n$ turns.
+
+For clarity, write the points as $m\pm re/2$, $r>0$ and $e$ a unit direction. With $e$ fixed interpolate $m,r$ linearly to their common endpoint values. This stays in the half-plane by convexity of the constraint $m_x>r|e_x|/2$. Interpolate the lifted angle of $e$ to uniform rotation. The other half-plane uses the rotated copy. This is a relative braid isotopy.
+
+\lead{Closing} Insert one extra half twist on the right with the same sign. Extend the left pair vertically. Join the centers along a planar oval in the $XZ$ plane with semicircular caps. Use the outward planar normal and the constant $Y$ direction for a zero framing, since the planar push-off is unlinked. Use constant opposite offsets in that normal on the caps. On the left the traversal reverses and the first frame coordinate reverses, so both sides contribute $774n$ half twists with the same sign. The result is $T(2,1548n+1)$ up to reflection. Its standard alternating diagram is reduced, so its crossing number is $1548n+1$ by the alternating crossing theorem cited in R3.
+
+\newpage
+\sect{13.1\quad End repair and estimate}
+The caps may be made smooth with fixed geometry by continuing the graphs briefly and smoothly reducing the transverse displacement to zero in disjoint endpoint disks. Round the joins, with the extra twist constant near its ends. Pull the caps back by the inverse coordinate changes. We include the end estimate from R3 for completeness.
+
+Everything lies in a cylinder of fixed radius. Each bounded height slab contains uniformly bounded length by periodicity. All pairs with an endpoint on a cap and $|\Delta z|\le2$ satisfy $2\rho\dist(v,\R T_P)\le |v|^2$ for some fixed $\rho>0$ and large $n$. Indeed $|Z-z|$ is bounded on the cylinder, so these pairs lie in the cap and a fixed number of adjacent periods up to translation. On these compact smooth embedded end portions the ordered quotient $2\dist(v,\R T_P)/|v|^2$ extends to curvature on the diagonal. Take $1/\rho$ above its maximum in both orders.
+
+Choose $M>\max(1,1/\rho)$. Enclose the lower cap heights and a four-unit margin in a lower half-line and the upper cap heights with the same margin in an upper half-line. Their endpoints are fixed up to the top translation. Convolve the distance to their union with a fixed nonnegative smooth unit-mass kernel supported on $[-1,1]$. The result $d$ vanishes on both cap ranges with three-unit margins. It differs from that distance by at most 1 and has uniformly bounded first and second derivatives, with $|d'|\le1$.
+
+For a sufficiently small constant $0<\eta\le1$, put $a(z)=(M-1)e^{-\eta d(z)}$, $f=1+a$, and apply
+\[
+ F_n(x,y,z)=\left(f(z)x,f(z)y,\int_0^z f(w)\,dw\right).
+\]
+This is a diffeomorphism isotopic to the identity by interpolation of $f$ with 1. We have $|a'|+|a''|\le C\eta a$. Constants here are independent of $n$ and $\eta$. If an image chord $v'=F_n(Q)-F_n(P)$ has length below 2, the original height gap is below 2. Chords with a cap endpoint thus lie in a region where the map is a similarity of ratio $M$, giving the required tangent inequality in either order.
+
+\lead{Body chords} For the other short image chords set $a_0=a(z_P)$, $m=1+a_0$. Everywhere on the straight preimage-space segment from $P$ to $Q$ the weight is at most $e^2a_0$. The segment has bounded length and lies in the fixed cylinder, so $\|DF_n(P)-mI\|+\sup\|D^2F_n\|\le C\eta a_0$ there. Taylor expansion with $v=Q-P$ gives, enlarging $C$ as necessary,
+\[
+\begin{aligned}
+ |v'|&\ge(m-C\eta a_0)|v|,\\
+ 2\dist(v',DF_n(P)\R T_P)&\le2(m+C\eta a_0)\dist(v,\R T_P)+C\eta a_0 |v|^2\\
+ &\le (m+2C\eta a_0)|v|^2 .
+\end{aligned}
+\]
+In the middle line subtract $DF_n(P)$ applied to the old tangent projection. Choose $2C\eta\le1/4$. Then $(1+3a_0/4)^2\ge1+5a_0/4$, proving the unit tangent inequality. Chords of length at least 2 satisfy it automatically. Thus the thickness is at least 1.
+
+\lead{Length} The added length is bounded above by a constant times $\int a(z)\,ds=O(1)$, since unit slabs contain uniformly bounded length and the weights decay geometrically away from the two ends. Thus for the knots just constructed,
+\[
+ L(K_n)\le774n(\ell_O+\ell_I)+O(1),\quad
+ b_*\le\limsup_n\frac{L(K_n)}{1548n+1}
+ \le\frac{\ell_O+\ell_I}2
+ \le\frac{7838459279528379}{2^{50}}.
+\]
+Here $\ell_j$ is length per turn. This proves the proposed upper estimate.\qed
+
+\newpage
+\sect{13.2\quad Strict improvement after scaling}
+For comparison use the R3 shape, with its own $S$, $N=31/2$, $R=2.849092083$, $p=0.336954856$, unmodified Fourier lists and published scale 1. Call its mean length per turn $P_3$. For the pair
+\[
+             \gamma_O(2.89925),\qquad S\gamma_O(3.384075)
+\]
+the checker gives distance $d$ satisfying
+\[
+   4503619243345555\le 2^{50}d^2\le4503619243356189 .
+\]
+These are points on distinct infinite strands. The two strands have an attained minimum distance $d_0\le d$, since the first parameter may be reduced to a compact period by simultaneous translation, and the other strand escapes in height. The minimizing chord is normal at both ends. Its midpoint lies in both open unit normal disks if the dilated length is below 2. Hence every admissible uniform scale $\lambda$ satisfies $\lambda\ge2/d_0\ge2/d$. Interval evaluation gives
+\[
+  \lambda P_3\ \ge\ 2P_3/d\ \ge\
+   \frac{7838478182198532}{2^{50}}\ >\
+   \frac{7838459279528379}{2^{50}} .
+\]
+This excludes the particular R3 body even after optimizing its uniform dilation. It does not exclude its knot types or identify a minimizer among periodic bodies. Both old and new models have the strict variation loss in Section 10, with potentially different constants.
+
+\lead{Reproduction} With Python 3 and a C++20 compiler supporting signed 128-bit integers, run \texttt{python3 get\_data.py} and then \texttt{python3 run.py} in the supplied \texttt{checks} folder. The first command obtains the pinned public v3 data. The second verifies its SHA-256 digest and checks the two estimates, including the enclosure
+\[
+     2^{50}(\ell_O+\ell_I)/2\ \in\
+           [7838459279514135,7838459279528379].
+\]
+The final negative control concerns the original unscaled v3 input. Its rejection is expected. The numerical program does not verify the topological arguments.
+
+\newpage
+\sect{14\quad Improving the lower bound}
+This part is independent of the projection theorem. We change the switch estimate and the integral for conflicting placements in \href{https://github.com/andrewaschoen/alternating-ropelength-22b/tree/1040b829ad4c3ffb90f80dd906f83b4e5f72b52c}{R3}, Sections 1--5.2. We rely on the geometric reduction and the arc-presentation construction there. A copy of R3 accompanies this note. The proposed conclusion for every nontrivial knot is
+\[
+                      L(K)\ge 1.82106\,\alpha(K).                 \tag{12}
+\]
+
+\lead{Grid} In the notation of R3 work first with an analytic unit-thick knot of length $L$. Use independent uniform shifts of a rectangular grid with random orthonormal axes $X,Y,Z$, plan coordinates $x,y$ and height $z$. Set
+\[
+ a=1.75360,\quad B=1.9234,\quad r=.32861,\quad m=a/2,\quad d=m-r .
+\]
+For the fine cells of widths $a,B/2$ and the switches we have
+\[
+ a^2+B^2/4<4,\qquad d^2+B^2<4,\qquad (m+r)^2+(B-r)^2<4 .
+\]
+The first condition gives the half-column reductions in R3, Sections 1--3. The others say that two surviving original points on different passes at one height have $x$ separation greater than $d$, and that for a switch the two ends of the horizontal chord straddling the middle point are within $r$ of the same outer horizontal edge. Indeed each end has $x$ distance at most $a-d=m+r$ from that point. Their source distances to it are at least $\pi$. The entire intervening source arc also has this separation since it avoids the middle point and is bounded by the two ends.
+
+\lead{A smaller height error} The switch chord has squared length at most $a^2+r^2$. Its source arc has length $\Delta\le2\arcsin(\sqrt{a^2+r^2}/2)<\pi$. The largest absolute excursion in height from the common endpoint level occurs at a horizontal tangent unless it vanishes. Travel from there to the nearer endpoint in arclength. At distance $s$ the vertical speed in absolute value is at most $\sin s$, since the tangent turns at rate at most 1 and $s\le\Delta/2<\pi/2$. Hence the error is at most
+\[
+       1-\cos(\Delta/2)\le w_*:=1-\sqrt{1-(a^2+r^2)/4}.
+\]
+Now $B^2+w_*^2<4$. The source point at the middle point's $x$ must therefore have left the column. Otherwise it would be within distance 2 of that middle point despite intrinsic separation at least $\pi$. As in R3, Section 4, this pays for each switch by a distinct deleted wall crossing. The rest of the ordering, flattening and page joins uses no further numerical condition on these widths.
+
+\newpage
+\sect{14.1\quad Averaging the placement conflicts}
+Consequently R3, equation (3), gives $\alpha\le h_0+W$, where $h_0$ is the original wall count and $W$ counts nested pairs denied an endpoint placement. Its Section 5.1 bounds $W$ by summing over original points $q$ at horizontal wall crossings. A disagreement at $q$ requires partners at its level to both left and right. Each disagreement denies exactly one request. Thus $x_q=d+t$ or $a-d-t$, with $0\le t\le r$. Count all partners $p$ toward the nearer side with $d_\gamma(p,q)\ge\pi$, $|\Delta x|\le d+t$ and $|\Delta y|\le B$. Put
+\[
+ D=|p-q|=2+u,\quad n=(p-q)/D,\quad e=1-(T_p\cdot T_q)^2 .
+\]
+Only $D\le\sqrt{m^2+B^2}<2.114$ matters. Write $h=\sqrt{D^2-B^2}$. For either of the two angular intervals with specified sign of $\Delta x$, use $x=|\Delta x|\in[h,d+t]$ and angle element $dx/\sqrt{D^2-x^2}$.
+
+\lead{The two shifts} Coarea on the horizontal wall gives $|T_q\cdot Y|/B$ per unit source length. The other shift gives $dt/a$ per choice of side. The equal-height restriction on $p$ gives $|T_p\cdot Z|/(2D)$ averaged over $Z\perp n$ and uniform rotation about $Z$, by R3, equation (4). At fixed angular coordinates let $J$ be the equatorial mean of $|T_p\cdot Z|\,|T_q\cdot Y|$. We use the same upper estimate for both signs of both components. For either angular interval, integration in the shift and summation over the two sides reduce to bounding
+\[
+             2\int_h^m (m-x)\,\frac{J}{\sqrt{D^2-x^2}}\,dx.       \tag{13}
+\]
+An empty angular interval contributes zero. Here and below $J$ may be replaced by a common majorant. The triangular weight follows by integrating over $x-d\le t\le r$ first. The factor for the two angular intervals is still to come.
+
+\lead{Tangents} Put $\tau=T_q\cdot n$. For signed distance $|s|\le\pi$ from $q$ the squared distance to $p$ is at least $4-s^2$ by intrinsic separation, and at most $D^2-2sD\tau+(1+D)s^2$ by the tangent Lipschitz bound. Taking $|s|=\sqrt u$ with the sign of $\tau$ gives
+\[
+               D^2\tau^2\le u(D+2)^2,\qquad \tau^2\le4u .
+\]
+At $u=0$ take the limit in $s$. In particular $4u<1$.
+
+\newpage
+\sect{14.2\quad Retaining the two angular endpoints}
+Write $y=\sqrt{D^2-x^2}$, $A_0=|\tau|y/D$, $B_0=\sqrt{1-\tau^2}\,x/D>0$. Set
+\[
+ b_e=(1-e)/\pi+e/2,\quad c_e=2/\pi-b_e .
+\]
+We claim the following majorant for the integrand before the triangular weight,
+\[
+ \frac Jy\le f_e(x,u):=
+ \max\left\{\frac{4\sqrt u}{\pi D},
+       \ \frac1D\left(b_e\,\frac{x}{y}+
+               \frac{4c_e u}{\sqrt{1-4u}}\,\frac{y}{x}\right)\right\}.       \tag{14}
+\]
+To prove it, choose the first axis in $n^\perp$ along the projection of $T_q$, and write $Z=(\cos\beta,\sin\beta)$ there. The squared second component $\rho$ of $T_p$ is at most $e$. Averaging opposite $Z$ at fixed planar components of $n$ replaces $|T_q\cdot Y|$ by $\max(A_0,B_0|\sin\beta|)$ since the transverse part of $Y$ reverses. If $A_0>B_0$, this gives $J\le 2 A_0/\pi$, proving the first alternative.
+
+Otherwise let $\xi=(A_0/B_0)^2$. Averaging the four quadrants, as in R3, Section 5.1a, gives
+\[
+ \frac J{B_0}\le H(\xi)=\frac2\pi\int_0^{\pi/2}
+  \max(\sqrt{1-\rho}\cos\beta,\sqrt\rho\sin\beta)
+  \max(\sqrt\xi,\sin\beta)\,d\beta .
+\]
+Convexity follows since $\pi H'(\xi)$ averages the nondecreasing function $\max(\sqrt{1-\rho},\sqrt\rho\,z/\sqrt{1-z^2})$ on $[0,\sqrt\xi]$. Also
+\[
+ H(1)=2/\pi,\qquad H(0)=
+  \frac{\sqrt{1-\rho}+\sqrt\rho\arcsin\sqrt\rho}{\pi}\le b_e .
+\]
+The latter expression is convex in $\rho$ by its derivative $\arcsin\sqrt\rho/(2\pi\sqrt\rho)$, hence bounded by its endpoint chord and $\rho\le e$. We keep the linear estimate $H\le b_e+c_e\xi$. Thus $J\le b_e B_0+c_e A_0^2/B_0$. Using $1\ge\sqrt{1-\tau^2}\ge\sqrt{1-4u}$ gives (14).
+
+\lead{Endpoint weights} Both $x/y$ and $y/x$ are convex in $x$ here. For the latter the sign of the second derivative is that of $2D^2-3x^2>0$. Thus using the secant of $f_e$ in (13) gives the bound $(m-h)^2(2f_e(h,u)+f_e(m,u))/3$. This retains the weight of the nearer endpoint.
+
+\newpage
+\sect{14.3\quad An ellipsoid and the numerical check}
+Take $T=7.9$, $k=1.77$ and
+\[
+       Q_e(u)=\frac{T-D^2-ku(D+2)^2+ke/4}{T-4}.
+\]
+The following inequality on $0\le u\le .114$ is verified by the supplied \texttt{check\_lower.py},
+\[
+ \frac{(m-h)_+^2}{3}\big(2f_e(h,u)+f_e(m,u)\big)
+                 \le .07920\, r^2 Q_e(u).                       \tag{15}
+\]
+Only $e=0,1$ need checking since the left side is convex in $e$ and the right side affine. Partition the range of $u$ into 5,700 intervals of width $1/50000$. Enclose $D,h$ by endpoints. At $x=h$ use $y=B$, at $x=m$ enclose $y$ by endpoints. Use upper numerators, lower denominators and the right endpoint for the decreasing $Q_e$. In $c_e$ use $(1+e)/\pi-e/2$. Use $3.14159$ below $\pi$ by Machin's formula and enclose square roots by consecutive multiples of $10^{-12}$ by integer square root. The largest upper bounds after division by $r^2 Q_e$ are below $.07311378$ and $.07919197$ respectively.
+
+\lead{Partner integral} For each fixed $q$ take $A=I+k T_q T_q^\top$ and $P=(p-q)^\top A(p-q)$. All relevant partners satisfy $P\le D^2+ku(D+2)^2<T$. R3, equation (6), with squared radius $T$, integrates $T-P+ke/4$ on $P<T$. The excluded arcs $|s|\le\sqrt{T/(1+k)}<\pi$ on the two sides of $q$ contribute at least $4T^{3/2}/(3\sqrt{1+k})$, since $P\le(1+k)s^2$. Consequently, integrating over partners with intrinsic distance at least $\pi$ and $D\le2.114$,
+\[
+ \int Q_e(u)\,dp\le
+ \frac{\frac8{15}(T+1+k/2)^{5/2}-\frac43T^{3/2}}
+      {(T-4)\sqrt{1+k}}<20.05 .
+\]
+Finally $1/(2D)\le1/4$ and the two angular intervals give a factor $2/(2\pi)$. Adding the mean wall count proves
+\[
+ \frac{\alpha}{L}\le\frac1{2a}+\frac1{2B}
+        +\frac{20.05\cdot .07920\, r^2}{4\pi aB}
+ \le\frac{5818681994398379}{10596187983641600}<\frac1{1.82106}.
+\]
+Pass to the infimum as in R3, Section 1. This proves (12).\qed
+
+\small
+\lead{Status} Prepared using AI systems under Andrew Adams Schoen's direction. External AI critiques informed revisions of the global argument. The final proofs, particularly Sections 6--8, and both revised estimates remain subject to independent mathematical review. Problem 22b remains open in this draft.
+\end{document}
