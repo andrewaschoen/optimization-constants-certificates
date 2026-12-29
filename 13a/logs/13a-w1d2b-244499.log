@@ -1,0 +1,2 @@
+[W1D2B-test  1/4] W1     FAIL  401.24s rc=3 END sec 400.76 base 386912 pending 252446 open 6 adaptive visits 730495 LP 12655096 row 183309 tight 256960 split 110667 noinner 2738 paths 179553/776664 intervals 27201282 poses 10490268 maxdepth 72
+[W1D2B-test  2/4] D-2    FAIL  830.08s rc=3 END sec 807.65 base 410962 pending 243018 open 1 adaptive visits 841008 LP 21994231 row 179263 tight 287600 split 155199 noinner 2152 paths 218945/1078840 intervals 43016030 poses 17658138 maxdepth 28

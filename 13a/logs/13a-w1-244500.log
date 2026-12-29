@@ -1,0 +1,2 @@
+[W1-test  1/1] W1     FAIL  408.11s rc=3 END sec 407.12 base 386912 pending 252520 open 4 adaptive visits 732742 LP 12713508 row 183629 tight 257611 split 111387 noinner 2751 paths 180111/781314 intervals 27323020 poses 10540116 maxdepth 72
+=== RETRY COMPLETE: 0/1 PASSED in 408.12s (failed: ['W1']) ===

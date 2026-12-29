@@ -27,6 +27,8 @@ Supporting proof notes, sources, and verification programs for unverified (`*`) 
 - **`22a/`** — Tight knot constant: corrected lower bound $C_{22a} > 6.1156906$ with $\liminf_{c\to\infty} L/c^{3/4} \ge 6.15268$ (addressing issue #1641), and upper bound $C_{22a} < 8.5688308206471$. Replay instructions in `22a/README.md`.
 - **`41b/lean/`** — Ambidextrous moving sofa: Lean proof `SingleZ.lean` of the exact single-Z value $1+4Y^2+\arctan Y$ (axioms `propext`, `Classical.choice`, `Quot.sound`), against vltanh/lean4-ambidextrous-sofa @ `0f24fe4`. Replay instructions in `41b/lean/README.md`.
 
+- **`13a/`** — Moser's convex worm cover constant, no reflections: lower bound $C_{13a} > 0.244475$. Replay instructions in `13a/README.md`.
+
 ## Disclosure
 
 Andrew Adams Schoen directed the research and requested independent checks and submission. AI systems (OpenAI Codex for research/drafts/code, and a second AI system for independent replay of the certificates) produced and replayed these artifacts. No human has independently verified the mathematical proofs or code.

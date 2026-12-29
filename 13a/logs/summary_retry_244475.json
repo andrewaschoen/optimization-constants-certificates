@@ -1,0 +1,23 @@
+{
+  "threshold": 244475,
+  "passed": 1,
+  "total": 1,
+  "elapsed": 643.13,
+  "failed_keys": [],
+  "results": [
+    {
+      "key": "D-2",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 643.12,
+      "sha256_raw": "b443c0ac673b624de45e1afd0efcef4d823d9e380da82accfd579d1b4cddd471",
+      "tail": [
+        "END sec 642.52 base 410962 pending 241385 open 0 adaptive visits 776300 LP 19142056 row 172931 tight 270761 split 132077 noinner 2023 paths 200531/926036 intervals 37858249 poses 15425729 maxdepth 24",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244475/1000000",
+        "PASS 410962 leaves 369710364 lists 321278 clips 15844 inserts 8003 chords 142499266 dropped"
+      ],
+      "stderr": ""
+    }
+  ]
+}

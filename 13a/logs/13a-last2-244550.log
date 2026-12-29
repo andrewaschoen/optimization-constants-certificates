@@ -1,0 +1,3 @@
+[last2  1/2] 8_-3   PASS   32.15s rc=0 PASS 93148 leaves 18211701 lists 21836 clips 144 inserts 5772 chords 6072577 dropped
+[last2  2/2] B0     FAIL 2208.08s rc=3 END sec 2190.75 base 1448005 pending 771889 open 1 adaptive visits 2669294 LP 65917581 row 644161 tight 877695 split 509857 noinner 10323 paths 637580/3371260 intervals 135694130 poses 54829210 maxdepth 35
+=== RETRY COMPLETE: 1/2 PASSED in 2208.16s (failed: ['B0']) ===

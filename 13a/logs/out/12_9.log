@@ -1,0 +1,14 @@
+OPEN 4471 1064 102
+CHECK sec 0.05 base 4471 pending 1064 open 1 adaptive visits 1731 LP 2275 row 1131 tight 492 split 107 noinner 0 paths 0/526 intervals 538 poses 532 maxdepth 72
+OPEN 4475 1067 100
+CHECK sec 0.06 base 4475 pending 1067 open 2 adaptive visits 1833 LP 2682 row 1145 tight 525 split 161 noinner 0 paths 0/832 intervals 844 poses 838 maxdepth 72
+OPEN 10719 2902 93
+CHECK sec 0.10 base 10719 pending 2902 open 3 adaptive visits 4563 LP 5792 row 3014 tight 1313 split 233 noinner 1 paths 0/1210 intervals 1222 poses 1216 maxdepth 72
+OPEN 10726 2908 84
+OPEN 10743 2917 104
+OPEN 23802 5435 138
+OPEN 23815 5445 112
+END sec 0.23 base 35201 pending 7060 open 7 adaptive visits 10987 LP 13758 row 7290 tight 3193 split 496 noinner 1 paths 1/2665 intervals 2861 poses 2751 maxdepth 72
+
+STDERR:
+Reject line 96 after 35201 leaves at -1

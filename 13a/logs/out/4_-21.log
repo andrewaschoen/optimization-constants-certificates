@@ -1,0 +1,5 @@
+PROGRESS sec 1.38 base 19215 pending 8192 open 0 adaptive visits 14075 LP 108851 row 5420 tight 5443 split 220 noinner 8 paths 2992/4240 intervals 263888 poses 92867 maxdepth 10
+PROGRESS sec 2.71 base 37062 pending 16384 open 0 adaptive visits 26780 LP 232347 row 8876 tight 9776 split 310 noinner 8 paths 7818/9679 intervals 613822 poses 202249 maxdepth 10
+END sec 3.07 base 52137 pending 19684 open 0 adaptive visits 32120 LP 261087 row 11674 tight 11732 split 352 noinner 8 paths 8362/10498 intervals 671313 poses 224714 maxdepth 10
+INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000
+PASS 52137 leaves 2508274 lists 2398 clips 306 inserts 3 chords 431935 dropped

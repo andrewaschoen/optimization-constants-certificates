@@ -1,0 +1,3 @@
+END sec 0.02 base 9204 pending 476 open 0 adaptive visits 663 LP 663 row 476 tight 187 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1
+INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000
+PASS 9204 leaves 22426 lists 0 clips 0 inserts 0 chords 1154 dropped

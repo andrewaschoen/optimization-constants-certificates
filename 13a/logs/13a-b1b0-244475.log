@@ -1,0 +1,3 @@
+[B1B0-test  1/2] B-1    PASS 1045.45s rc=0 PASS 761753 leaves 570889593 lists 743989 clips 33715 inserts 18006 chords 218803669 dropped
+[B1B0-test  2/2] B0     PASS 1456.92s rc=0 PASS 1448005 leaves 797207297 lists 1585424 clips 69811 inserts 26476 chords 292058566 dropped
+=== RETRY COMPLETE: 2/2 PASSED in 1456.99s (failed: []) ===

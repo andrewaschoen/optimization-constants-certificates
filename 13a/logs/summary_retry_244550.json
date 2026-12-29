@@ -1,0 +1,37 @@
+{
+  "threshold": 244550,
+  "passed": 1,
+  "total": 2,
+  "elapsed": 2208.16,
+  "failed_keys": [
+    "B0"
+  ],
+  "results": [
+    {
+      "key": "8_-3",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 32.15,
+      "sha256_raw": "cf37aab8d4ecda3689b124ed9a2a0f52519c4bea91da5c16cdc111bb0cfb0a29",
+      "tail": [
+        "END sec 31.98 base 93148 pending 52444 open 0 adaptive visits 99864 LP 1446096 row 26991 tight 36234 split 5593 noinner 50 paths 31046/61334 intervals 3693789 poses 1309397 maxdepth 19",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 93148 leaves 18211701 lists 21836 clips 144 inserts 5772 chords 6072577 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "B0",
+      "letter": "A",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 2208.08,
+      "sha256_raw": "ff7b2f3a57b4c387aeeecb912d44dda3519f07f79ec9212ec698cd575dad67fa",
+      "tail": [
+        "END sec 2190.75 base 1448005 pending 771889 open 1 adaptive visits 2669294 LP 65917581 row 644161 tight 877695 split 509857 noinner 10323 paths 637580/3371260 intervals 135694130 poses 54829210 maxdepth 35"
+      ],
+      "stderr": "Reject line 96 after 1448005 leaves at -1\n"
+    }
+  ]
+}

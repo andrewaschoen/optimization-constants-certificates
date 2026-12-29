@@ -1,0 +1,67 @@
+# Necessary incidences in a least-area hull of finitely many tests
+
+Let a finite family of marked planar polygons or segments \(W_i\) be given. Vertices are labeled by their polygon, and rotations and translations are independent. They may in particular be the convex hulls of unit paths. Include a path and its mirror as separate tests when desired. A least-area convex cover is found by minimizing the area of the hull of all placed vertices. Assume a positive attained minimum. Attainment holds, for example, in the presence of a test of positive minimum width by the diameter bound from transverse width. At a minimum write \(P\) for the hull, \(h\) for the number of its corners and \(N\) for the number of labeled vertices of tests lying on its boundary. A point with several labels counts several times.
+
+Say a test owns a corner if one of its labels is there, and owns it privately if there is no other owner. Prune the system by deleting any test with **no private corner** which admits some placement strictly inside \(P\). The hull stays \(P\), and the remaining placement is a local minimum of area. Indeed all sufficiently small perturbations have hulls still containing the deleted tests in their strict placements, by support comparison and the positive margins. Continue until no such deletion is possible, keeping every deleted test strictly inside the same original globally minimizing hull. All subsequent local comparisons refer to that original problem. Let \(m\) be the remaining count and now use \(N\) for the count after pruning. Every remaining test either has a private corner or cannot be placed strictly inside \(P\).
+
+One can also use this pruning and the interior-center conclusion below for polygons allowed only independent rotations about a common prescribed interior point. Then all placements and strict-fit tests in this paragraph use those rotations only. This applies in particular to minimizing the area of a hull of rotated difference sets.
+
+## Rotation constraints
+
+Fix \(c\) interior to \(P\). Assign a scalar \(\omega_i\) to each polygon. At its vertex \(p\) the proposed velocity is \(\omega_i J(p-c)\), with \(J\) the quarter-turn. Impose the following \(N-h\) scalar equations.
+
+* At any boundary point with multiple labels, equate all their speeds \(\omega_i\) to that of a chosen representative, one equation per additional label.
+* At each distinct point strictly inside a side and carrying a label, take its affine parameter along that side. Require its normal velocity to equal the corresponding linear interpolation of the normal velocities of the two corners.
+
+**Angular rigidity.** The equations have rank \(m-1\). This holds at every local minimum satisfying the condition after pruning. In the full direct-motion problem it also holds with \(c\) any corner of \(P\), if all equal-speed equations at that corner are omitted.
+
+**Proof.** A common speed always solves the equations. For any solution rotate each polygon about \(c\) by \(t\omega_i\). For a sequence of sufficiently small positive times tending to zero, pass to a subsequence with a single cyclic list of labels for the hull corners. Use the same procedure on the negative side. Every limiting list runs around the old boundary in order, includes all old corners and may repeat a point through different labels. Indeed each strict exposing direction of an old corner sees a vertex converging to it. Limit vertices must belong to the old boundary by support compactness. Order follows from radial projection from any fixed interior point, which remains interior.
+
+Compute the area of any such list from its shoelace sum, regarded as a smooth function of \(t\). Its derivative at zero is independent of the list. Repeated points have equal velocities, also at the exceptional center where all velocities vanish. The derivative of the signed area of a triangle made by an intermediate point and the two ends of a side is zero precisely under the interpolation condition. Equivalently the velocity data on each side are the restriction of an affine interpolation plus tangential vectors vanishing at the corners. The interpolated points stay on the moving chord to first order, and tangential errors on a straight side do not contribute to the derivative. Thus the derivative is that of the old corner list alone. Minimality on both signs forces this common derivative to be zero.
+
+Write a limiting cyclic list \(p_j\) with speeds \(\omega(j)\). Its second derivative at zero equals
+\[
+ -\frac12\sum_j \det(p_j-c,p_{j+1}-c)
+                  \big(\omega(j+1)-\omega(j)\big)^2 .                \tag{1}
+\]
+Every term before the minus sign is nonnegative. For an interior center the determinant is strictly positive between different points. Thus the speeds of all corner labels must agree. Indeed if not, some term in (1) gives a strict decrease on the fixed subsequence, since coincident labels agree. For a center at a corner, the two incident sides can have zero determinants throughout. But on the complementary boundary chain through all other corners every determinant between distinct successive points is positive. Thus all speeds at the other corners agree.
+
+Subtract that common speed. Any test now having nonzero speed has no corner except possibly the exceptional center. In particular every other boundary contact of this test lies on a side, with zero normal speed by interpolation. At such a contact \(p\) the vector \(p-c\) must be parallel to the normal. The center cannot lie on this supporting line, since \(p\ne c\). Thus the center is strictly inward of the line and rotating the test a small nonzero amount brings \(p\) strictly inside the line, by strict decrease of the cosine. All other formerly strict inequalities away from the center stay strict. If the center is a corner and the test touches it, translate the rotated test a sufficiently small distance toward an interior point so that this last contact too becomes strict.
+
+For an interior center this contradicts pruning. For a corner center, if the test owned that corner privately, the same argument shows it can be moved strictly inside. This case merits care. The corner disappears when this test moves inward as a whole. For a **global** minimum it would give a strictly smaller hull upon inserting the strict placement while all other tests stay fixed, including the previously deleted ones in their strict placements. Even for a local minimum the strict placement just constructed is arbitrarily close to the old one, giving the same contradiction. The new hull is a proper closed convex subset since that extreme point is missing, so has strictly smaller area. There is no such nonzero speed. \(\square\)
+
+## Exact reduction for rotated chord sets
+
+For every polygonal path hull \(W_i\), the centrally symmetric body \(K-K\) must contain a rotation of \(W_i-W_i\). Minimize the hull area of these rotated sets about their common center zero. Assume their minimizing hull has positive area, as is automatic in the presence of a noncollinear test. Prune as above, using rotations about zero. With \(m\) retained shapes, the rank test implies at least \(m-1\) **independent incidence equations even after identifying opposite copies of each event**. Indeed antipodal rows coincide, up to sign or choice of representative. The segment contributes its two endpoints as labeled vertices. Zero-length tests can be discarded.
+
+This reduces the minimum to a finite set of algebraic candidates for algebraic input. Enumerate subfamilies, boundary label lists, the indicated coincidences and side memberships. Fix one rotation to zero. For a coincidence use an equation of vanishing determinant of the two position vectors. At a true coincidence its derivative is the positive squared radius times the difference of speeds, up to sign. For each intermediate label use the collinearity determinant with its two corners. Its derivative equals the side length times the residual of the normal interpolation, up to sign. Select \(m-1\) equations of full rank. These become polynomial equations in sines and cosines with the \(m-1\) unit-circle equations adjoined. All full-rank real solutions are isolated, and there are only finitely many of them, by finiteness of connected components of a semialgebraic set. The rank check here is on the circle variables restricted to the tangent spaces, or equivalently on the augmented square system.
+
+Take the actual hull at every candidate. Verify containment after a free rotation for each omitted set. This last test consists only of circular half-plane inequalities in the two rotation coordinates, one for each vertex and hull side. It is finite by testing the intersections of their boundary lines with the circle as well as the identity rotation. A nonempty proper closed feasible subset has a boundary point where some inequality is tight. Discard zero-area candidates when the data force positive area. For \(m=1\) the single fixed hull is the only candidate of that subfamily. Every accepted candidate is feasible, and pruning of a global minimum supplies an accepted candidate of equal value. Thus the least accepted value is the required exact minimum. This is a finiteness result for a necessary test on \(K-K\), without any claim that the translations eliminated in forming chord sets are realizable in a given \(K\).
+
+## Parallel translations
+
+For the original finite direct-motion problem take a placement that, among all global minima, maximizes the sum of squared distances between the centroids of all pairs of labeled shapes. Here one may use the average of the vertices as centroid. This maximum exists when the set of minimizing placements is compact modulo translation, for instance in the positive-width situation above. Use all shapes, **without pruning**. Write \(m_0,N_0\) for the corresponding counts and assume \(m_0\ge2\).
+
+For each unit vector \(e\), prescribe velocities \(t_i e\). Impose one equal-speed equation per extra label at each **corner**. Impose one interpolated normal velocity equation per label in an open side, including repeated labels. Then the equations have rank \(m_0-1\). In particular if a side contains \(q\) labeled points in its relative interior, counted with multiplicity,
+\[
+                         N_0-h\ge m_0-1+q.                          \tag{2}
+\]
+Indeed on moving by these parallel translations every collinearity determinant has degree at most one in time, so the first-order side conditions persist exactly, even when both corners move. Interior labels stay between the corresponding corners and every strictly interior point stays interior for small times of either sign. Thus the same corner polygon, moved affinely in time at each corner, remains the hull. Its area is affine in time too, hence constant at a minimum. But the secondary objective is strictly convex in this parameter unless all speeds agree. This is a contradiction. To obtain (2) take \(e\) parallel to the indicated side, so all its \(q\) equations vanish.
+
+**Counting consequence.** Unless the convex hull of a single placed test equals \(P\), we have \(N_0-h\ge m_0\). Otherwise there are exactly \(m_0-1\) extra labels, all at corners by (2). Every test must have a corner because the equality graph joining shapes at common corners must be connected by the translation assertion. Now prune the placement as for angular rigidity. At each deletion at least one corner label is lost, and the hull is unchanged. Thus \(N-h\le m-1\) for the retained shapes. We have \(m\ge2\) by hypothesis. The angular rank at an interior center requires equality and hence some shared corner. Taking that very corner as center omits at least one equation while still requiring rank \(m-1\). This is impossible.
+
+The count concerns placements selected by an extremum among area minima. No finiteness assumption on the active tests of a universal cover follows from it.
+
+### Strengthening at the secondary maximum
+
+The [independent reviewer](../review/rigidity.md) observed that one can count the rotation equations without pruning here. Assume that all tests have positive extent, and let \(s_c\) be the number of labels at corner \(c\), \(q_S\) the number in the relative interior of side \(S\). Then
+\[
+        N_0-h\ge m_0-1+\max\{\max_c(s_c-1),\max_S q_S\}.
+\]
+In particular \(N_0-h\ge m_0\) even if one test spans \(P\).
+
+Take a solution of the original corner-centered equations without pruning, at the secondary maximum. The proof through subtraction of the common speed at every other corner is unchanged. A test \(i\) of nonzero residual speed can now rotate by itself about \(c\) for every sufficiently small angle of either sign. Noncentral boundary contacts move strictly inward, the center remains fixed, and every other corner belongs to some stationary test. The hull is unchanged. With \(C_j\) denoting the average of the labeled vertices of test \(j\), the secondary objective as a function of this angle equals
+\[
+          \text{constant}-2\left(\sum_{j\ne i}(C_j-c)\right)\cdot R_t(C_i-c).
+\]
+Both vectors in parentheses have strictly positive projection onto the reverse of any strictly exposing normal at \(c\). They cannot be antiparallel, which is necessary for a local maximum at zero. This proves the unpruned rank assertion. Count the omitted equations and use (2). At least one of the two maxima is positive since \(m_0\ge2\).

@@ -1,0 +1,5 @@
+check_bin
+replay-out/
+quad_check
+tree
+__pycache__/

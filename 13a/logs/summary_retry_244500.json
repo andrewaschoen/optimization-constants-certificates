@@ -1,0 +1,23 @@
+{
+  "threshold": 244500,
+  "passed": 0,
+  "total": 1,
+  "elapsed": 813.97,
+  "failed_keys": [
+    "D-2"
+  ],
+  "results": [
+    {
+      "key": "D-2",
+      "letter": "A",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 813.95,
+      "sha256_raw": "b443c0ac673b624de45e1afd0efcef4d823d9e380da82accfd579d1b4cddd471",
+      "tail": [
+        "END sec 799.82 base 410962 pending 243087 open 1 adaptive visits 843450 LP 22083453 row 179540 tight 288204 split 156085 noinner 2157 paths 219620/1084376 intervals 43186973 poses 17731174 maxdepth 29"
+      ],
+      "stderr": "Reject line 96 after 410962 leaves at -1\n"
+    }
+  ]
+}

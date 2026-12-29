@@ -1,0 +1,37 @@
+PROGRESS sec 1.37 base 19536 pending 8192 open 0 adaptive visits 13715 LP 124279 row 7173 tight 5011 split 256 noinner 16 paths 1275/2704 intervals 269125 poses 108541 maxdepth 12
+PROGRESS sec 3.09 base 30824 pending 16384 open 0 adaptive visits 28098 LP 256541 row 12910 tight 10058 split 828 noinner 113 paths 4302/8284 intervals 616686 poses 221994 maxdepth 13
+PROGRESS sec 14.05 base 48223 pending 24576 open 0 adaptive visits 53947 LP 638185 row 21054 tight 20467 split 4452 noinner 157 paths 7974/31123 intervals 1373633 poses 530101 maxdepth 17
+PROGRESS sec 104.28 base 57445 pending 32768 open 0 adaptive visits 131066 LP 3199088 row 32007 tight 47980 split 25159 noinner 158 paths 25920/165068 intervals 6844514 poses 2651401 maxdepth 21
+PROGRESS sec 152.72 base 68873 pending 40960 open 0 adaptive visits 177859 LP 4603255 row 40698 tight 64659 split 36120 noinner 217 paths 36382/235649 intervals 9840023 poses 3838593 maxdepth 21
+PROGRESS sec 178.93 base 80410 pending 49152 open 0 adaptive visits 207555 LP 5433209 row 47324 tight 74327 split 42038 noinner 279 paths 43866/274945 intervals 11635058 poses 4551270 maxdepth 21
+PROGRESS sec 194.98 base 94245 pending 57344 open 0 adaptive visits 230966 LP 6079122 row 53464 tight 81138 split 46242 noinner 343 paths 50122/303939 intervals 13044287 poses 5132167 maxdepth 21
+PROGRESS sec 209.23 base 106147 pending 65536 open 0 adaptive visits 253332 LP 6620982 row 58305 tight 88014 split 49891 noinner 399 paths 57122/330533 intervals 14233859 poses 5604251 maxdepth 21
+PROGRESS sec 230.77 base 115724 pending 73728 open 0 adaptive visits 277057 LP 7300058 row 62195 tight 95373 split 53978 noinner 420 paths 65511/361627 intervals 15784735 poses 6185415 maxdepth 21
+PROGRESS sec 269.71 base 126545 pending 81920 open 0 adaptive visits 312048 LP 8458686 row 68354 tight 106358 split 61885 noinner 455 paths 75451/415510 intervals 18345737 poses 7170858 maxdepth 24
+PROGRESS sec 295.51 base 137451 pending 90112 open 0 adaptive visits 341998 LP 9264903 row 74097 tight 115204 split 68341 noinner 494 paths 84356/459767 intervals 20095688 poses 7856741 maxdepth 24
+PROGRESS sec 315.43 base 148673 pending 98304 open 0 adaptive visits 372196 LP 9890394 row 81176 tight 124404 split 74744 noinner 540 paths 91872/501856 intervals 21395647 poses 8376264 maxdepth 24
+PROGRESS sec 332.10 base 159248 pending 106496 open 0 adaptive visits 398538 LP 10397598 row 87115 tight 132148 split 79947 noinner 573 paths 99328/537416 intervals 22477872 poses 8788510 maxdepth 24
+PROGRESS sec 342.96 base 170992 pending 114688 open 0 adaptive visits 420928 LP 10747670 row 94001 tight 138740 split 83750 noinner 633 paths 104437/562878 intervals 23230041 poses 9080457 maxdepth 24
+PROGRESS sec 357.72 base 181605 pending 122880 open 0 adaptive visits 444136 LP 11250150 row 99205 tight 146822 split 87217 noinner 678 paths 110892/587922 intervals 24373394 poses 9506018 maxdepth 24
+PROGRESS sec 371.53 base 194054 pending 131072 open 0 adaptive visits 467455 LP 11727632 row 105752 tight 154939 split 90722 noinner 751 paths 116042/611852 intervals 25406669 poses 9916666 maxdepth 24
+PROGRESS sec 382.31 base 207885 pending 139264 open 0 adaptive visits 489814 LP 12154038 row 112689 tight 162404 split 94073 noinner 816 paths 120648/634825 intervals 26322430 poses 10295323 maxdepth 24
+PROGRESS sec 392.35 base 220932 pending 147456 open 0 adaptive visits 511603 LP 12522922 row 119714 tight 169523 split 97312 noinner 885 paths 125054/656794 intervals 27116313 poses 10617701 maxdepth 24
+PROGRESS sec 402.46 base 231288 pending 155648 open 0 adaptive visits 530331 LP 12879877 row 123808 tight 175931 split 99376 noinner 905 paths 131216/674417 intervals 27943449 poses 10925401 maxdepth 24
+PROGRESS sec 412.87 base 244370 pending 163840 open 0 adaptive visits 551056 LP 13299033 row 129963 tight 183036 split 102090 noinner 994 paths 135967/693907 intervals 28870369 poses 11296973 maxdepth 24
+PROGRESS sec 426.78 base 255242 pending 172032 open 0 adaptive visits 574127 LP 13737516 row 135890 tight 191125 split 105485 noinner 1018 paths 141627/718079 intervals 29791373 poses 11662216 maxdepth 24
+PROGRESS sec 440.60 base 268669 pending 180224 open 0 adaptive visits 603971 LP 14223418 row 143222 tight 202113 split 110817 noinner 1027 paths 147819/752752 intervals 30747794 poses 12049966 maxdepth 24
+PROGRESS sec 462.81 base 280940 pending 188416 open 0 adaptive visits 642540 LP 14972494 row 153630 tight 217320 split 118402 noinner 1202 paths 153188/798203 intervals 32188417 poses 12659119 maxdepth 24
+PROGRESS sec 500.05 base 293756 pending 196608 open 0 adaptive visits 679798 LP 16314710 row 161184 tight 230092 split 126549 noinner 1269 paths 161973/851939 intervals 35051249 poses 13806767 maxdepth 24
+PROGRESS sec 511.17 base 309191 pending 204800 open 0 adaptive visits 705594 LP 16779616 row 169759 tight 238548 split 131123 noinner 1370 paths 166164/880300 intervals 36012358 poses 14214059 maxdepth 24
+PROGRESS sec 525.12 base 321654 pending 212992 open 0 adaptive visits 731901 LP 17325511 row 176422 tight 247573 split 135668 noinner 1443 paths 172238/910853 intervals 37163759 poses 14685150 maxdepth 24
+PROGRESS sec 543.75 base 332219 pending 221184 open 0 adaptive visits 767835 LP 17950809 row 184433 tight 261091 split 142780 noinner 1471 paths 179531/956138 intervals 38349777 poses 15181397 maxdepth 24
+PROGRESS sec 565.84 base 344215 pending 229376 open 0 adaptive visits 799136 LP 18693367 row 192009 tight 271900 split 148930 noinner 1644 paths 186297/995291 intervals 39903383 poses 15802247 maxdepth 24
+PROGRESS sec 588.21 base 359113 pending 237568 open 0 adaptive visits 832376 LP 19657297 row 199955 tight 282686 split 156061 noinner 1717 paths 193674/1041414 intervals 41893125 poses 16645477 maxdepth 24
+PROGRESS sec 621.43 base 372178 pending 245760 open 0 adaptive visits 870516 LP 20831508 row 207254 tight 295752 split 164502 noinner 1822 paths 203008/1096772 intervals 44311865 poses 17645129 maxdepth 24
+PROGRESS sec 641.87 base 392014 pending 253952 open 0 adaptive visits 905779 LP 21802542 row 216177 tight 306573 split 172627 noinner 1991 paths 210402/1147124 intervals 46340919 poses 18521584 maxdepth 24
+PROGRESS sec 659.44 base 405307 pending 262144 open 0 adaptive visits 936170 LP 22472822 row 223439 tight 317354 split 178336 noinner 2067 paths 217041/1184204 intervals 47711553 poses 19089592 maxdepth 24
+PROGRESS sec 675.66 base 417240 pending 270336 open 0 adaptive visits 961194 LP 23084610 row 228987 tight 326536 split 182161 noinner 2111 paths 223510/1211677 intervals 49012659 poses 19614331 maxdepth 24
+PROGRESS sec 692.97 base 429250 pending 278528 open 0 adaptive visits 987692 LP 23718794 row 235433 tight 336154 split 186505 noinner 2200 paths 229600/1241388 intervals 50304579 poses 20147087 maxdepth 24
+END sec 696.38 base 436705 pending 281281 open 0 adaptive visits 994183 LP 23863318 row 237261 tight 338498 split 187202 noinner 2201 paths 231222/1246943 intervals 50629924 poses 20275943 maxdepth 24
+INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000
+PASS 436705 leaves 431293863 lists 408667 clips 15136 inserts 4991 chords 174991769 dropped
