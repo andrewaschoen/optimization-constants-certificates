@@ -1,0 +1,3 @@
+Target 2051/1000
+interval 111 [0.8671875,0.875] CLEAR nodes 1 fails 0 depth 0 cpu 3e-06 leaves 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cover N=128 [111,112) passed 1 / 1 cpu 0.001382

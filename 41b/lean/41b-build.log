@@ -1,0 +1,628 @@
+=== START 41B LEAN BUILD Tue Dec 29 13:26:00 MST 2026 ===
+Cloning into '/Users/andrew/AI-Workspaces/Shared/optconst-takeover-20261229/41b-lean'...
+Note: switching to '0f24fe48b4cadf02a442420e677b45a036136dbf'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 0f24fe4 refactor(proof): derive estimates from geometry and shared bounds
+=== lean-toolchain ===
+leanprover/lean4:v4.35.0-rc3
+=== lakefile ===
+-rw-r--r--  1 andrew  staff  1116 Dec 29 13:26 lakefile.toml
+=== lake exe cache get ===
+info: downloading https://releases.lean-lang.org/lean4/v4.35.0-rc3/lean-4.35.0-rc3-darwin_aarch64.tar.zst
+info: installing /Users/andrew/.elan/toolchains/leanprover--lean4---v4.35.0-rc3
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision 'c55e6e786f49471c72fbddbec5415808896aec1e' from https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision 'c55e6e786f49471c72fbddbec5415808896aec1e'
+info: plausible: materializing new dependency
+info: plausible: fetching revision 'fb13df72ecefd8ddbf9291021d7f33a8673eb57b' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'fb13df72ecefd8ddbf9291021d7f33a8673eb57b'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision '29ff470276c725ae01505d55b17148c18fc7dfd3' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '29ff470276c725ae01505d55b17148c18fc7dfd3'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision '7e81a29bda33a6b257bd37557a6aa6aebe175d96' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '7e81a29bda33a6b257bd37557a6aa6aebe175d96'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision 'c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision 'c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1'
+info: aesop: materializing new dependency
+info: aesop: fetching revision 'a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision 'a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea'
+info: Qq: materializing new dependency
+info: Qq: fetching revision '37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision '37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9'
+info: batteries: materializing new dependency
+info: batteries: fetching revision '3b7c8101932390d60e92a3f3d917901d5b5a773b' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '3b7c8101932390d60e92a3f3d917901d5b5a773b'
+info: Cli: materializing new dependency
+info: Cli: fetching revision '843844fa601dd56767b1eb22b7ada5b64d5e567a' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '843844fa601dd56767b1eb22b7ada5b64d5e567a'
+✔ [3/43] Built Cache.Cli (308ms)
+✔ [6/43] Built Cache.Lean (327ms)
+✔ [7/43] Built Cache.Env (211ms)
+✔ [8/43] Built Batteries.Tactic.OpenPrivate (425ms)
+✔ [9/43] Built Cache.Infra (225ms)
+✔ [10/43] Built Cache.IO (576ms)
+✔ [11/43] Built Cache.Cli:c.o (1.0s)
+✔ [12/43] Built Cache.Lean:c.o (985ms)
+✔ [13/43] Built Cache.Env:c.o (847ms)
+✔ [14/43] Built Cache.Infra:c.o (635ms)
+✔ [15/43] Built Cache.Hashing (438ms)
+✔ [16/43] Built Batteries.Tactic.OpenPrivate:c.o (935ms)
+✔ [17/43] Built Cache.IO:c.o (483ms)
+✔ [18/43] Built Cache.Hashing:c.o (153ms)
+✔ [19/43] Built Cache.Requests (738ms)
+✔ [20/43] Built Cache.Marker (342ms)
+✔ [21/43] Built Cache.Marker:c.o (60ms)
+✔ [22/43] Built Cache.Upload.Dest (422ms)
+✔ [23/43] Built Cache.Query (451ms)
+✔ [24/43] Built Cache.Requests:c.o (790ms)
+✔ [25/43] Built Cache.Upload.Dest:c.o (64ms)
+✔ [26/43] Built Cache.Query:c.o (113ms)
+✔ [27/43] Built Cache.Upload.Curl (434ms)
+✔ [28/43] Built Cache.Upload.Rclone (439ms)
+✔ [29/43] Built Cache.Warning (427ms)
+✔ [30/43] Built Cache.Upload.Curl:c.o (89ms)
+✔ [31/43] Built Cache.Upload.Rclone:c.o (84ms)
+✔ [32/43] Built Cache.Warning:c.o (111ms)
+✔ [33/43] Built Cache.Upload.Azure (406ms)
+✔ [34/43] Built Cache.Upload.S3 (442ms)
+✔ [35/43] Built Cache.Upload.Azure:c.o (69ms)
+✔ [36/43] Built Cache.Upload.S3:c.o (116ms)
+✔ [37/43] Built Cache.Upload.Defs (348ms)
+✔ [38/43] Built Cache.Upload.Defs:c.o (67ms)
+✔ [39/43] Built Cache.Upload (332ms)
+✔ [40/43] Built Cache.Upload:c.o (61ms)
+✔ [41/43] Built Cache.Main (510ms)
+✔ [42/43] Built Cache.Main:c.o (298ms)
+✔ [43/43] Built cache:exe (496ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 8943 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/8943 = 0%, 86 KB/s], Decompressed: 0[KDownloaded: 82 file(s) [attempted 82/8943 = 0%, 789 KB/s], Decompressed: 1[KDownloaded: 140 file(s) [attempted 140/8943 = 1%, 791 KB/s], Decompressed: 82[KDownloaded: 207 file(s) [attempted 207/8943 = 2%, 332 KB/s], Decompressed: 178[KDownloaded: 264 file(s) [attempted 264/8943 = 2%, 2169 KB/s], Decompressed: 235[KDownloaded: 341 file(s) [attempted 341/8943 = 3%, 702 KB/s], Decompressed: 321[KDownloaded: 398 file(s) [attempted 398/8943 = 4%, 696 KB/s], Decompressed: 369[KDownloaded: 465 file(s) [attempted 465/8943 = 5%, 131 KB/s], Decompressed: 456[KDownloaded: 532 file(s) [attempted 532/8943 = 5%, 2083 KB/s], Decompressed: 503[KDownloaded: 590 file(s) [attempted 590/8943 = 6%, 407 KB/s], Decompressed: 572[KDownloaded: 647 file(s) [attempted 647/8943 = 7%, 555 KB/s], Decompressed: 609[KDownloaded: 733 file(s) [attempted 733/8943 = 8%, 343 KB/s], Decompressed: 695[KDownloaded: 791 file(s) [attempted 791/8943 = 8%, 251 KB/s], Decompressed: 752[KDownloaded: 848 file(s) [attempted 848/8943 = 9%, 248 KB/s], Decompressed: 829[KDownloaded: 915 file(s) [attempted 915/8943 = 10%, 394 KB/s], Decompressed: 867[KDownloaded: 973 file(s) [attempted 973/8943 = 10%, 305 KB/s], Decompressed: 925[KDownloaded: 1040 file(s) [attempted 1040/8943 = 11%, 811 KB/s], Decompressed: 992[KDownloaded: 1087 file(s) [attempted 1087/8943 = 12%, 358 KB/s], Decompressed: 1030[KDownloaded: 1154 file(s) [attempted 1154/8943 = 12%, 957 KB/s], Decompressed: 1097[KDownloaded: 1212 file(s) [attempted 1212/8943 = 13%, 243 KB/s], Decompressed: 1179[KDownloaded: 1288 file(s) [attempted 1288/8943 = 14%, 659 KB/s], Decompressed: 1240[KDownloaded: 1355 file(s) [attempted 1355/8943 = 15%, 363 KB/s], Decompressed: 1307[KDownloaded: 1422 file(s) [attempted 1422/8943 = 15%, 66 KB/s], Decompressed: 1383[KDownloaded: 1499 file(s) [attempted 1499/8943 = 16%, 1053 KB/s], Decompressed: 1470[KDownloaded: 1566 file(s) [attempted 1566/8943 = 17%, 53 KB/s], Decompressed: 1527[KDownloaded: 1642 file(s) [attempted 1642/8943 = 18%, 908 KB/s], Decompressed: 1613[KDownloaded: 1709 file(s) [attempted 1709/8943 = 19%, 761 KB/s], Decompressed: 1671[KDownloaded: 1776 file(s) [attempted 1776/8943 = 19%, 168 KB/s], Decompressed: 1747[KDownloaded: 1843 file(s) [attempted 1843/8943 = 20%, 484 KB/s], Decompressed: 1814[KDownloaded: 1919 file(s) [attempted 1919/8943 = 21%, 902 KB/s], Decompressed: 1891[KDownloaded: 1986 file(s) [attempted 1986/8943 = 22%, 1617 KB/s], Decompressed: 1977[KDownloaded: 2053 file(s) [attempted 2053/8943 = 22%, 894 KB/s], Decompressed: 2006[KDownloaded: 2120 file(s) [attempted 2120/8943 = 23%, 701 KB/s], Decompressed: 2092[KDownloaded: 2187 file(s) [attempted 2187/8943 = 24%, 71 KB/s], Decompressed: 2159[KDownloaded: 2260 file(s) [attempted 2260/8943 = 25%, 1668 KB/s], Decompressed: 2235[KDownloaded: 2321 file(s) [attempted 2321/8943 = 25%, 902 KB/s], Decompressed: 2312[KDownloaded: 2388 file(s) [attempted 2388/8943 = 26%, 227 KB/s], Decompressed: 2359[KDownloaded: 2465 file(s) [attempted 2465/8943 = 27%, 82 KB/s], Decompressed: 2426[KDownloaded: 2522 file(s) [attempted 2522/8943 = 28%, 1269 KB/s], Decompressed: 2496[KDownloaded: 2599 file(s) [attempted 2599/8943 = 29%, 241 KB/s], Decompressed: 2560[KDownloaded: 2675 file(s) [attempted 2675/8943 = 29%, 783 KB/s], Decompressed: 2646[KDownloaded: 2744 file(s) [attempted 2744/8943 = 30%, 195 KB/s], Decompressed: 2713[KDownloaded: 2819 file(s) [attempted 2819/8943 = 31%, 362 KB/s], Decompressed: 2790[KDownloaded: 2895 file(s) [attempted 2895/8943 = 32%, 267 KB/s], Decompressed: 2866[KDownloaded: 2962 file(s) [attempted 2962/8943 = 33%, 358 KB/s], Decompressed: 2924[KDownloaded: 3029 file(s) [attempted 3029/8943 = 33%, 594 KB/s], Decompressed: 3010[KDownloaded: 3096 file(s) [attempted 3096/8943 = 34%, 229 KB/s], Decompressed: 3067[KDownloaded: 3163 file(s) [attempted 3163/8943 = 35%, 240 KB/s], Decompressed: 3134[KDownloaded: 3232 file(s) [attempted 3232/8943 = 36%, 3408 KB/s], Decompressed: 3211[KDownloaded: 3297 file(s) [attempted 3297/8943 = 36%, 693 KB/s], Decompressed: 3268[KDownloaded: 3373 file(s) [attempted 3373/8943 = 37%, 1718 KB/s], Decompressed: 3354[KDownloaded: 3440 file(s) [attempted 3440/8943 = 38%, 522 KB/s], Decompressed: 3412[KDownloaded: 3513 file(s) [attempted 3513/8943 = 39%, 209 KB/s], Decompressed: 3488[KDownloaded: 3565 file(s) [attempted 3565/8943 = 39%, 356 KB/s], Decompressed: 3527[KDownloaded: 3631 file(s) [attempted 3631/8943 = 40%, 233 KB/s], Decompressed: 3622[KDownloaded: 3700 file(s) [attempted 3700/8943 = 41%, 172 KB/s], Decompressed: 3679[KDownloaded: 3775 file(s) [attempted 3775/8943 = 42%, 134 KB/s], Decompressed: 3746[KDownloaded: 3832 file(s) [attempted 3832/8943 = 42%, 1747 KB/s], Decompressed: 3804[KDownloaded: 3909 file(s) [attempted 3909/8943 = 43%, 658 KB/s], Decompressed: 3880[KDownloaded: 3960 file(s) [attempted 3960/8943 = 44%, 377 KB/s], Decompressed: 3909[KDownloaded: 4024 file(s) [attempted 4024/8943 = 44%, 465 KB/s], Decompressed: 3995[KDownloaded: 4100 file(s) [attempted 4100/8943 = 45%, 1050 KB/s], Decompressed: 4081[KDownloaded: 4167 file(s) [attempted 4167/8943 = 46%, 947 KB/s], Decompressed: 4138[KDownloaded: 4234 file(s) [attempted 4234/8943 = 47%, 382 KB/s], Decompressed: 4215[KDownloaded: 4311 file(s) [attempted 4311/8943 = 48%, 281 KB/s], Decompressed: 4282[KDownloaded: 4368 file(s) [attempted 4368/8943 = 48%, 587 KB/s], Decompressed: 4334[KDownloaded: 4425 file(s) [attempted 4425/8943 = 49%, 630 KB/s], Decompressed: 4368[KDownloaded: 4502 file(s) [attempted 4502/8943 = 50%, 407 KB/s], Decompressed: 4464[KDownloaded: 4567 file(s) [attempted 4567/8943 = 51%, 739 KB/s], Decompressed: 4521[KDownloaded: 4626 file(s) [attempted 4626/8943 = 51%, 709 KB/s], Decompressed: 4598[KDownloaded: 4700 file(s) [attempted 4700/8943 = 52%, 153 KB/s], Decompressed: 4655[KDownloaded: 4777 file(s) [attempted 4777/8943 = 53%, 926 KB/s], Decompressed: 4722[KDownloaded: 4837 file(s) [attempted 4837/8943 = 54%, 481 KB/s], Decompressed: 4809[KDownloaded: 4894 file(s) [attempted 4894/8943 = 54%, 434 KB/s], Decompressed: 4837[KDownloaded: 4961 file(s) [attempted 4961/8943 = 55%, 115 KB/s], Decompressed: 4942[KDownloaded: 5028 file(s) [attempted 5028/8943 = 56%, 144 KB/s], Decompressed: 4999[KDownloaded: 5095 file(s) [attempted 5095/8943 = 56%, 1058 KB/s], Decompressed: 5057[KDownloaded: 5162 file(s) [attempted 5162/8943 = 57%, 251 KB/s], Decompressed: 5114[KDownloaded: 5229 file(s) [attempted 5229/8943 = 58%, 644 KB/s], Decompressed: 5200[KDownloaded: 5305 file(s) [attempted 5305/8943 = 59%, 735 KB/s], Decompressed: 5267[KDownloaded: 5372 file(s) [attempted 5372/8943 = 60%, 962 KB/s], Decompressed: 5336[KDownloaded: 5439 file(s) [attempted 5439/8943 = 60%, 842 KB/s], Decompressed: 5411[KDownloaded: 5516 file(s) [attempted 5516/8943 = 61%, 56 KB/s], Decompressed: 5477[KDownloaded: 5583 file(s) [attempted 5583/8943 = 62%, 1016 KB/s], Decompressed: 5554[KDownloaded: 5659 file(s) [attempted 5659/8943 = 63%, 759 KB/s], Decompressed: 5631[KDownloaded: 5736 file(s) [attempted 5736/8943 = 64%, 367 KB/s], Decompressed: 5697[KDownloaded: 5812 file(s) [attempted 5812/8943 = 64%, 702 KB/s], Decompressed: 5764[KDownloaded: 5872 file(s) [attempted 5872/8943 = 65%, 501 KB/s], Decompressed: 5831[KDownloaded: 5937 file(s) [attempted 5937/8943 = 66%, 425 KB/s], Decompressed: 5889[KDownloaded: 5993 file(s) [attempted 5993/8943 = 67%, 225 KB/s], Decompressed: 5946[KDownloaded: 6042 file(s) [attempted 6042/8943 = 67%, 730 KB/s], Decompressed: 6004[KDownloaded: 6128 file(s) [attempted 6128/8943 = 68%, 148 KB/s], Decompressed: 6080[KDownloaded: 6195 file(s) [attempted 6195/8943 = 69%, 1927 KB/s], Decompressed: 6157[KDownloaded: 6262 file(s) [attempted 6262/8943 = 70%, 3104 KB/s], Decompressed: 6243[KDownloaded: 6319 file(s) [attempted 6319/8943 = 70%, 816 KB/s], Decompressed: 6281[KDownloaded: 6393 file(s) [attempted 6393/8943 = 71%, 124 KB/s], Decompressed: 6348[KDownloaded: 6443 file(s) [attempted 6443/8943 = 72%, 205 KB/s], Decompressed: 6434[KDownloaded: 6501 file(s) [attempted 6501/8943 = 72%, 768 KB/s], Decompressed: 6463[KDownloaded: 6568 file(s) [attempted 6568/8943 = 73%, 95 KB/s], Decompressed: 6539[KDownloaded: 6625 file(s) [attempted 6625/8943 = 74%, 899 KB/s], Decompressed: 6587[KDownloaded: 6696 file(s) [attempted 6696/8943 = 74%, 114 KB/s], Decompressed: 6654[KDownloaded: 6769 file(s) [attempted 6769/8943 = 75%, 109 KB/s], Decompressed: 6740[KDownloaded: 6837 file(s) [attempted 6837/8943 = 76%, 1691 KB/s], Decompressed: 6816[KDownloaded: 6903 file(s) [attempted 6903/8943 = 77%, 830 KB/s], Decompressed: 6864[KDownloaded: 6960 file(s) [attempted 6960/8943 = 77%, 156 KB/s], Decompressed: 6922[KDownloaded: 7036 file(s) [attempted 7036/8943 = 78%, 415 KB/s], Decompressed: 6998[KDownloaded: 7103 file(s) [attempted 7103/8943 = 79%, 678 KB/s], Decompressed: 7056[KDownloaded: 7161 file(s) [attempted 7161/8943 = 80%, 1485 KB/s], Decompressed: 7113[KDownloaded: 7228 file(s) [attempted 7228/8943 = 80%, 2868 KB/s], Decompressed: 7199[KDownloaded: 7304 file(s) [attempted 7304/8943 = 81%, 186 KB/s], Decompressed: 7276[KDownloaded: 7381 file(s) [attempted 7381/8943 = 82%, 108 KB/s], Decompressed: 7362[KDownloaded: 7448 file(s) [attempted 7448/8943 = 83%, 1155 KB/s], Decompressed: 7419[KDownloaded: 7515 file(s) [attempted 7515/8943 = 84%, 810 KB/s], Decompressed: 7496[KDownloaded: 7591 file(s) [attempted 7591/8943 = 84%, 626 KB/s], Decompressed: 7553[KDownloaded: 7649 file(s) [attempted 7649/8943 = 85%, 348 KB/s], Decompressed: 7601[KDownloaded: 7725 file(s) [attempted 7725/8943 = 86%, 839 KB/s], Decompressed: 7687[KDownloaded: 7794 file(s) [attempted 7794/8943 = 87%, 209 KB/s], Decompressed: 7744[KDownloaded: 7849 file(s) [attempted 7849/8943 = 87%, 821 KB/s], Decompressed: 7811[KDownloaded: 7918 file(s) [attempted 7918/8943 = 88%, 965 KB/s], Decompressed: 7869[KDownloaded: 7974 file(s) [attempted 7974/8943 = 89%, 777 KB/s], Decompressed: 7948[KDownloaded: 8041 file(s) [attempted 8041/8943 = 89%, 612 KB/s], Decompressed: 8012[KDownloaded: 8127 file(s) [attempted 8127/8943 = 90%, 615 KB/s], Decompressed: 8089[KDownloaded: 8194 file(s) [attempted 8194/8943 = 91%, 4682 KB/s], Decompressed: 8184[KDownloaded: 8261 file(s) [attempted 8261/8943 = 92%, 255 KB/s], Decompressed: 8222[KDownloaded: 8328 file(s) [attempted 8328/8943 = 93%, 169 KB/s], Decompressed: 8300[KDownloaded: 8395 file(s) [attempted 8395/8943 = 93%, 538 KB/s], Decompressed: 8356[KDownloaded: 8452 file(s) [attempted 8452/8943 = 94%, 682 KB/s], Decompressed: 8433[KDownloaded: 8490 file(s) [attempted 8490/8943 = 94%, 218 KB/s], Decompressed: 8462[KDownloaded: 8557 file(s) [attempted 8557/8943 = 95%, 4719 KB/s], Decompressed: 8509[KDownloaded: 8624 file(s) [attempted 8624/8943 = 96%, 854 KB/s], Decompressed: 8595[KDownloaded: 8682 file(s) [attempted 8682/8943 = 97%, 160 KB/s], Decompressed: 8654[KDownloaded: 8739 file(s) [attempted 8739/8943 = 97%, 252 KB/s], Decompressed: 8729[KDownloaded: 8815 file(s) [attempted 8815/8943 = 98%, 694 KB/s], Decompressed: 8777[KDownloaded: 8882 file(s) [attempted 8882/8943 = 99%, 85 KB/s], Decompressed: 8863[KDownloaded: 8943 file(s) [attempted 8943/8943 = 100%, 85 KB/s], Decompressed: 8901[K
+Decompressed 8943 file(s)
+Already decompressed 8943 file(s)
+=== lake build (upstream) ===
+✔ [8959/9476] Built AmbidextrousSofa.Analysis.LevelSetDerivative (2.7s)
+✔ [8960/9476] Built MovingSofaOptimality.Basic.Interval (3.0s)
+✔ [8961/9476] Built AmbidextrousSofa.Measure.RealRadonNikodym (3.0s)
+✔ [8962/9476] Built AmbidextrousSofa.ChallengeDefs (3.0s)
+✔ [8963/9476] Built AmbidextrousSofa.Measure.FiniteMeasurePortmanteau (3.1s)
+✔ [8964/9476] Built AmbidextrousSofa.Measure.MonotoneGraphSaturation (3.1s)
+✔ [8965/9476] Built AmbidextrousSofa.Measure.ContactVariation (3.2s)
+✔ [8966/9476] Built AmbidextrousSofa.Measure.GraphDensityDomination (3.2s)
+⚠ [8967/9476] Built Challenge (3.2s)
+warning: Challenge.lean:210:8: declaration uses `sorry`
+warning: Challenge.lean:215:8: declaration uses `sorry`
+warning: Challenge.lean:222:8: declaration uses `sorry`
+warning: Challenge.lean:227:8: declaration uses `sorry`
+warning: Challenge.lean:232:8: declaration uses `sorry`
+warning: Challenge.lean:238:8: declaration uses `sorry`
+warning: Challenge.lean:243:8: declaration uses `sorry`
+warning: Challenge.lean:249:8: declaration uses `sorry`
+warning: Challenge.lean:260:8: declaration uses `sorry`
+✔ [8969/9476] Built MovingSofaOptimality.Basic.Plane (3.6s)
+✔ [8970/9476] Built MovingSofaOptimality.Basic.LebesgueStieltjes (4.0s)
+✔ [8971/9476] Built AmbidextrousSofa.Analysis.PositivePartCalculus (1.8s)
+✔ [8972/9476] Built AmbidextrousSofa.Topology.RegularClosed (4.7s)
+✔ [8973/9476] Built AmbidextrousSofa.Measure.GraphMeasureTransfer (1.0s)
+✔ [8974/9476] Built AmbidextrousSofa.Algebra.Deficit (4.8s)
+✔ [8975/9476] Built AmbidextrousSofa.Geometry.Plane (4.8s)
+✔ [8976/9476] Built MovingSofaOptimality.External.Romik.Calc (2.1s)
+✔ [8977/9476] Built AmbidextrousSofa.Measure.WeightedFiniteMeasure (1.9s)
+✔ [8978/9476] Built AmbidextrousSofa.ExactConstant (4.9s)
+✔ [8979/9476] Built AmbidextrousSofa.Analysis.CommonSourceCoefficients (2.7s)
+✔ [8980/9476] Built MovingSofaOptimality.Basic.ConvexBody (2.0s)
+✔ [8981/9476] Built MovingSofaOptimality.External.Romik.Num (3.9s)
+✔ [8982/9476] Built AmbidextrousSofa.Measure.GraphDensitySaturation (2.3s)
+✔ [8983/9476] Built AmbidextrousSofa.Analysis.CornerTrigonometry (7.6s)
+✔ [8984/9476] Built MovingSofaOptimality.Gerver.Envelope (3.0s)
+✔ [8985/9476] Built AmbidextrousSofa.Geometry.Motions (3.8s)
+✔ [8986/9476] Built AmbidextrousSofa.Geometry.Caps (3.9s)
+✔ [8987/9476] Built AmbidextrousSofa.Measure.Fibers (4.0s)
+✔ [8988/9476] Built MovingSofaOptimality.Basic.SurfaceArea (2.7s)
+✔ [8989/9476] Built AmbidextrousSofa.Reference.Parameters (4.3s)
+✔ [8990/9476] Built AmbidextrousSofa.Analysis.DirichletEnergy (4.2s)
+✔ [8991/9476] Built AmbidextrousSofa.Analysis.ExactEstimates (4.5s)
+✔ [8992/9476] Built MovingSofaOptimality.External.Romik.Fix (3.2s)
+✔ [8993/9476] Built MovingSofaOptimality.Sofa.Defs (2.4s)
+✔ [8994/9476] Built MovingSofaOptimality.External.AreaFormula.Param (2.8s)
+✔ [8995/9476] Built AmbidextrousSofa.Geometry.RigidMotion (4.3s)
+✔ [8996/9476] Built AmbidextrousSofa.Geometry.CapGeometry (4.4s)
+✔ [8997/9476] Built MovingSofaOptimality.Monotone.CapDefs (1.9s)
+✔ [8998/9476] Built AmbidextrousSofa.Topology.VerticalRegion (4.6s)
+✔ [8999/9476] Built AmbidextrousSofa.Measure.Partition (4.8s)
+✔ [9000/9476] Built MovingSofaOptimality.External.AreaFormula (2.4s)
+✔ [9001/9476] Built AmbidextrousSofa.Analysis.TiltedInitialEnergy (5.2s)
+✔ [9002/9476] Built AmbidextrousSofa.Analysis.QuarterFunctions (5.6s)
+✔ [9003/9476] Built AmbidextrousSofa.Analysis.CircleAverage (5.4s)
+✔ [9004/9476] Built AmbidextrousSofa.Reference.Support (5.8s)
+✔ [9005/9476] Built AmbidextrousSofa.Analysis.InitialAngleScalar (5.0s)
+✔ [9006/9476] Built MovingSofaOptimality.Monotone.SupportingHallway (2.6s)
+✔ [9007/9476] Built AmbidextrousSofa.Analysis.TiltedBalanceHeight (6.8s)
+✔ [9008/9476] Built AmbidextrousSofa.Geometry.RigidImage (3.6s)
+✔ [9009/9476] Built AmbidextrousSofa.Analysis.HorizontalLeakageScalar (7.2s)
+✔ [9010/9476] Built AmbidextrousSofa.Geometry.HullCompact (3.6s)
+✔ [9011/9476] Built AmbidextrousSofa.Geometry.Support (3.7s)
+✔ [9012/9476] Built MovingSofaOptimality.Monotone.MonotoneSofa (2.2s)
+✔ [9013/9476] Built AmbidextrousSofa.Analysis.TiltedFirstUnitEnergy (3.9s)
+✔ [9014/9476] Built MovingSofaOptimality.Intro.RotationAngleBound (2.7s)
+✔ [9015/9476] Built AmbidextrousSofa.Analysis.QuadraticEnergy (4.1s)
+✔ [9016/9476] Built AmbidextrousSofa.Analysis.TerminalCircleEndpoints (4.7s)
+✔ [9017/9476] Built MovingSofaOptimality.Monotone.CapNiche (2.1s)
+✔ [9018/9476] Built AmbidextrousSofa.Geometry.Reflection (3.3s)
+✔ [9019/9476] Built AmbidextrousSofa.Analysis.AffineNormal (3.3s)
+✔ [9020/9476] Built AmbidextrousSofa.Geometry.Hallway (3.4s)
+✔ [9021/9476] Built AmbidextrousSofa.Analysis.ShortWidthGeometryConstants (11s)
+✔ [9022/9476] Built AmbidextrousSofa.Analysis.AdaptiveFunctional (3.2s)
+✔ [9023/9476] Built AmbidextrousSofa.Analysis.TiltedFirstUnitMoments (3.5s)
+✔ [9024/9476] Built AmbidextrousSofa.Analysis.TiltedRadiusWidth (7.0s)
+✔ [9025/9476] Built AmbidextrousSofa.Geometry.UpwardSupport (3.8s)
+✔ [9026/9476] Built AmbidextrousSofa.Measure.RigidInvariance (3.8s)
+✔ [9027/9476] Built AmbidextrousSofa.Geometry.Barriers (3.8s)
+✔ [9028/9476] Built AmbidextrousSofa.Reference.Hull (3.9s)
+✔ [9029/9476] Built AmbidextrousSofa.Analysis.TerminalCircleMargin (4.7s)
+✔ [9030/9476] Built AmbidextrousSofa.Measure.StripBounds (3.0s)
+✔ [9031/9476] Built AmbidextrousSofa.Analysis.EulerFlux (3.2s)
+✔ [9032/9476] Built AmbidextrousSofa.Analysis.TiltedMomentumConvolution (3.4s)
+✔ [9033/9476] Built AmbidextrousSofa.Geometry.AngularDomain (3.4s)
+✔ [9034/9476] Built AmbidextrousSofa.Geometry.BarrierAnalysis (3.6s)
+✔ [9035/9476] Built AmbidextrousSofa.Reference.Realization (3.9s)
+✔ [9036/9476] Built AmbidextrousSofa.Analysis.TiltedHarmonicMoments (3.2s)
+✔ [9037/9476] Built AmbidextrousSofa.Analysis.AdaptiveGlobalBoundary (3.6s)
+✔ [9038/9476] Built MovingSofaOptimality.Monotone.CapContainsNiche (9.2s)
+✔ [9039/9476] Built AmbidextrousSofa.Analysis.TiltedInitialEnergyBounds (6.1s)
+✔ [9040/9476] Built AmbidextrousSofa.Measure.CapScore (3.5s)
+✔ [9041/9476] Built AmbidextrousSofa.Analysis.PositiveTent (3.6s)
+✔ [9042/9476] Built AmbidextrousSofa.Analysis.CornerConfinement (3.7s)
+✔ [9043/9476] Built AmbidextrousSofa.Reference.Momenta (3.9s)
+✔ [9044/9476] Built MovingSofaOptimality.Balanced.NefPolygon (2.9s)
+✔ [9045/9476] Built AmbidextrousSofa.Reference.Niche (4.4s)
+✔ [9046/9476] Built AmbidextrousSofa.Analysis.TiltedFoldPayment (4.0s)
+✔ [9047/9476] Built AmbidextrousSofa.Analysis.AdaptiveTranslation (4.1s)
+✔ [9048/9476] Built AmbidextrousSofa.Analysis.AdaptiveGlobalBranches (5.0s)
+✔ [9049/9476] Built AmbidextrousSofa.Analysis.ProperExcessScalar (5.6s)
+✔ [9050/9476] Built AmbidextrousSofa.Analysis.CapTranslation (4.9s)
+✔ [9051/9476] Built AmbidextrousSofa.Analysis.CapOrder (5.1s)
+✔ [9052/9476] Built AmbidextrousSofa.Measure.CapAssembly (5.1s)
+✔ [9053/9476] Built AmbidextrousSofa.Analysis.WideCap (5.2s)
+✔ [9054/9476] Built AmbidextrousSofa.Measure.GraphIntegral (5.2s)
+✔ [9055/9476] Built AmbidextrousSofa.Analysis.AsymmetricTent (5.5s)
+✔ [9056/9476] Built AmbidextrousSofa.Reference.Stationarity (4.9s)
+✔ [9057/9476] Built AmbidextrousSofa.Reference.Faces (4.7s)
+✔ [9058/9476] Built AmbidextrousSofa.Analysis.LowHeightAlgebra (6.2s)
+✔ [9059/9476] Built MovingSofaOptimality.Balanced.PolygonCap (5.5s)
+✔ [9060/9476] Built AmbidextrousSofa.Analysis.AdaptiveGlobalParameters (3.9s)
+✔ [9061/9476] Built AmbidextrousSofa.Analysis.TiltedFirstUnitClosure (5.3s)
+✔ [9062/9476] Built AmbidextrousSofa.Analysis.SmallTiltConstants (10s)
+✔ [9063/9476] Built AmbidextrousSofa.Analysis.Extrusion (4.3s)
+✔ [9064/9476] Built AmbidextrousSofa.Analysis.CapInsertion (4.3s)
+✔ [9065/9476] Built AmbidextrousSofa.Analysis.DiagonalTent (4.4s)
+✔ [9066/9476] Built AmbidextrousSofa.Geometry.MotionReduction (4.5s)
+✔ [9067/9476] Built AmbidextrousSofa.Measure.SymmetricBody (4.5s)
+✔ [9068/9476] Built AmbidextrousSofa.Analysis.RampCutIntegral (4.4s)
+✔ [9069/9476] Built AmbidextrousSofa.Analysis.ProperExcessBudget (6.2s)
+✔ [9070/9476] Built AmbidextrousSofa.Reference.Body (4.3s)
+✔ [9071/9476] Built MovingSofaOptimality.Balanced.CapGeometry (3.9s)
+✔ [9072/9476] Built AmbidextrousSofa.Analysis.AdaptiveGlobalFamily (3.8s)
+✔ [9073/9476] Built AmbidextrousSofa.Analysis.TiltedLateExcessScalar (6.7s)
+✔ [9074/9476] Built AmbidextrousSofa.Analysis.AdaptiveGlobalScalar (3.9s)
+✔ [9075/9476] Built AmbidextrousSofa.Analysis.Chord (3.1s)
+✔ [9076/9476] Built AmbidextrousSofa.Reference.Regularity (3.2s)
+✔ [9077/9476] Built AmbidextrousSofa.Analysis.ReflectedExcessScalar (3.3s)
+✔ [9078/9476] Built MovingSofaOptimality.Balanced.MaxPolygonCapExists (3.4s)
+✔ [9079/9476] Built AmbidextrousSofa.Analysis.AdaptiveGlobalMomenta (3.6s)
+✔ [9080/9476] Built AmbidextrousSofa.Analysis.RoofContinuity (2.8s)
+✔ [9081/9476] Built AmbidextrousSofa.Analysis.NicheWings (2.9s)
+✔ [9082/9476] Built MovingSofaOptimality.Balanced.Polyline (2.5s)
+✔ [9083/9476] Built AmbidextrousSofa.Analysis.AdaptiveGlobalValue (2.9s)
+✔ [9084/9476] Built AmbidextrousSofa.Analysis.SmallTiltScalar (8.9s)
+✔ [9085/9476] Built AmbidextrousSofa.Measure.SupportArea (3.1s)
+✔ [9086/9476] Built AmbidextrousSofa.Analysis.FiniteEnvelope (3.2s)
+✔ [9087/9476] Built AmbidextrousSofa.Analysis.CapCompactness (3.2s)
+✔ [9088/9476] Built AmbidextrousSofa.Analysis.NicheBoxBounds (3.2s)
+✔ [9089/9476] Built MovingSofaOptimality.Balanced.MaximumPolygonCap (4.2s)
+✔ [9090/9476] Built AmbidextrousSofa.Analysis.SupportCurvature (4.1s)
+✔ [9091/9476] Built AmbidextrousSofa.Measure.SignedRoof (4.3s)
+✔ [9092/9476] Built AmbidextrousSofa.Analysis.CapVolumeContinuity (4.3s)
+✔ [9093/9476] Built AmbidextrousSofa.Analysis.CapInteriorRoof (4.3s)
+✔ [9094/9476] Built AmbidextrousSofa.Analysis.FiniteVariation (4.4s)
+✔ [9095/9476] Built AmbidextrousSofa.Analysis.CapNicheContinuity (4.4s)
+✔ [9096/9476] Built AmbidextrousSofa.Measure.SupportAreaAC (4.5s)
+✔ [9097/9476] Built AmbidextrousSofa.Analysis.EndpointTrimming (4.5s)
+✔ [9098/9476] Built AmbidextrousSofa.Analysis.SupportHeightControl (4.6s)
+✔ [9099/9476] Built MovingSofaOptimality.Balanced.BalancedMaximumSofa (3.1s)
+✔ [9100/9476] Built AmbidextrousSofa.Measure.SignedRoofIntegral (3.5s)
+✔ [9101/9476] Built AmbidextrousSofa.Analysis.AxisFaces (3.5s)
+✔ [9102/9476] Built AmbidextrousSofa.Analysis.CapRoofConvergence (3.5s)
+✔ [9103/9476] Built AmbidextrousSofa.Analysis.UniqueWallContact (3.5s)
+✔ [9104/9476] Built AmbidextrousSofa.Analysis.PolygonVariation (3.7s)
+✔ [9105/9476] Built MovingSofaOptimality.Angle.HorizontalSide (2.8s)
+✔ [9106/9476] Built AmbidextrousSofa.Analysis.FirstUnitLateWindowClosure (3.7s)
+✔ [9107/9476] Built AmbidextrousSofa.Analysis.CapScoreContinuity (2.0s)
+✔ [9108/9476] Built AmbidextrousSofa.Measure.SignedRoofIntegralAC (3.3s)
+✔ [9109/9476] Built AmbidextrousSofa.Analysis.PolygonEnvelope (3.0s)
+✔ [9110/9476] Built MovingSofaOptimality.Angle.RightAngle (4.8s)
+✔ [9111/9476] Built AmbidextrousSofa.Analysis.CapMaximum (2.8s)
+✔ [9112/9476] Built AmbidextrousSofa.Analysis.EndpointPolygons (2.9s)
+✔ [9113/9476] Built AmbidextrousSofa.Analysis.PolygonExposure (2.0s)
+✔ [9114/9476] Built AmbidextrousSofa.Reference.Value (3.3s)
+✔ [9115/9476] Built MovingSofaOptimality.Injectivity.ArmLengths (2.0s)
+✔ [9116/9476] Built AmbidextrousSofa.Analysis.SurfaceAreaFacts (1.6s)
+✔ [9117/9476] Built AmbidextrousSofa.Analysis.PartialCapContinuity (2.0s)
+✔ [9118/9476] Built AmbidextrousSofa.Analysis.GridNiche (3.1s)
+✔ [9119/9476] Built AmbidextrousSofa.Analysis.AxisVariation (3.1s)
+✔ [9120/9476] Built AmbidextrousSofa.Analysis.GlobalCapMaximum (3.2s)
+✔ [9121/9476] Built AmbidextrousSofa.Analysis.AdaptiveGlobalComparison (3.7s)
+✔ [9122/9476] Built MovingSofaOptimality.Injectivity.DiscreteIneq (4.5s)
+✔ [9123/9476] Built AmbidextrousSofa.Analysis.TerminalAngleDerivative (3.4s)
+✔ [9124/9476] Built AmbidextrousSofa.Analysis.Circumscription (2.9s)
+✔ [9125/9476] Built AmbidextrousSofa.Analysis.DyadicGrid (3.5s)
+✔ [9126/9476] Built AmbidextrousSofa.Analysis.JointCapMaximum (2.8s)
+✔ [9127/9476] Built AmbidextrousSofa.Analysis.PartialGridNiche (2.9s)
+✔ [9128/9476] Built AmbidextrousSofa.Analysis.FiniteScore (2.9s)
+✔ [9129/9476] Built MovingSofaOptimality.Injectivity.LimitIneq (4.2s)
+✔ [9130/9476] Built AmbidextrousSofa.Analysis.TerminalAngleIntegral (3.2s)
+✔ [9131/9476] Built AmbidextrousSofa.Analysis.CapReflection (3.4s)
+✔ [9132/9476] Built AmbidextrousSofa.Analysis.GridPolygon (3.6s)
+✔ [9133/9476] Built AmbidextrousSofa.Analysis.EndpointPressure (3.6s)
+✔ [9134/9476] Built AmbidextrousSofa.Analysis.TopInsertion (3.6s)
+✔ [9135/9476] Built AmbidextrousSofa.Analysis.LowHeightGeometry (3.7s)
+✔ [9136/9476] Built MovingSofaOptimality.Injectivity.BoundingArms (4.0s)
+✔ [9137/9476] Built AmbidextrousSofa.Analysis.CapNormalization (3.6s)
+✔ [9138/9476] Built MovingSofaOptimality.Convex.ConvexDomain (2.0s)
+✔ [9139/9476] Built AmbidextrousSofa.Analysis.GridSeparation (4.1s)
+✔ [9140/9476] Built AmbidextrousSofa.Analysis.GridScore (4.3s)
+✔ [9141/9476] Built AmbidextrousSofa.Analysis.ErosionVariation (4.3s)
+✔ [9142/9476] Built AmbidextrousSofa.Analysis.InverseCanonicalization (4.3s)
+✔ [9143/9476] Built AmbidextrousSofa.Analysis.InactiveNormals (4.4s)
+✔ [9144/9476] Built AmbidextrousSofa.Analysis.TopFacetEndpoints (4.4s)
+✔ [9145/9476] Built AmbidextrousSofa.Analysis.PartialTopInsertion (4.4s)
+✔ [9146/9476] Built AmbidextrousSofa.Analysis.LowHeightScore (4.5s)
+✔ [9147/9476] Built AmbidextrousSofa.Reference.HorizontalSymmetry (3.4s)
+✔ [9148/9476] Built AmbidextrousSofa.Measure.ActualReferenceRecovery (3.5s)
+✔ [9149/9476] Built MovingSofaOptimality.Convex.CurveArea (3.6s)
+✔ [9150/9476] Built AmbidextrousSofa.Analysis.PartialInactiveNormals (3.5s)
+✔ [9151/9476] Built AmbidextrousSofa.Analysis.PersistentPenalty (3.8s)
+✔ [9152/9476] Built AmbidextrousSofa.Analysis.ExposureMoments (3.8s)
+✔ [9153/9476] Built AmbidextrousSofa.Analysis.FacetPinning (3.8s)
+✔ [9154/9476] Built AmbidextrousSofa.Analysis.TerminalWallBound (3.7s)
+✔ [9155/9476] Built AmbidextrousSofa.Analysis.DiagonalRelaxation (3.9s)
+✔ [9156/9476] Built AmbidextrousSofa.Measure.ReferenceOrbit (3.6s)
+✔ [9157/9476] Built MovingSofaOptimality.Gerver.EnvelopeArea (3.5s)
+✔ [9158/9476] Built AmbidextrousSofa.Analysis.FiniteSpatialVariation (4.4s)
+✔ [9159/9476] Built AmbidextrousSofa.Analysis.DiagonalComparisonScore (4.4s)
+✔ [9160/9476] Built AmbidextrousSofa.Analysis.SelectedSequence (4.5s)
+✔ [9161/9476] Built AmbidextrousSofa.Analysis.ErosionMoments (4.5s)
+✔ [9162/9476] Built AmbidextrousSofa.Analysis.PartialGridPolygon (4.5s)
+✔ [9163/9476] Built AmbidextrousSofa.Analysis.UsedSupportSaturation (4.5s)
+✔ [9164/9476] Built AmbidextrousSofa.Analysis.TerminalScalar (4.6s)
+✔ [9165/9476] Built AmbidextrousSofa.Analysis.PartialFacetPinning (4.7s)
+✔ [9166/9476] Built AmbidextrousSofa.Analysis.TerminalThreeSupports (4.8s)
+✔ [9167/9476] Built MovingSofaOptimality.Convex.ConvexCurve (8.2s)
+✔ [9168/9476] Built AmbidextrousSofa.Analysis.PartialGridScore (3.3s)
+✔ [9169/9476] Built AmbidextrousSofa.Analysis.FiniteRoofVariation (3.5s)
+✔ [9170/9476] Built AmbidextrousSofa.Analysis.FacetCurvature (3.4s)
+✔ [9171/9476] Built AmbidextrousSofa.Analysis.TerminalCubicPayment (3.7s)
+✔ [9172/9476] Built AmbidextrousSofa.Analysis.DiagonalLowHeight (4.6s)
+✔ [9173/9476] Built AmbidextrousSofa.Analysis.InitialAngleRelaxation (4.5s)
+✔ [9174/9476] Built MovingSofaOptimality.Convex.Mamikon (2.9s)
+✔ [9175/9476] Built AmbidextrousSofa.Analysis.PartialSelectedSequence (3.5s)
+✔ [9176/9476] Built AmbidextrousSofa.Analysis.FiniteNicheOscillation (3.5s)
+✔ [9177/9476] Built AmbidextrousSofa.Analysis.SelectedCurvature (3.7s)
+✔ [9178/9476] Built AmbidextrousSofa.Analysis.DiscreteCurvature (3.6s)
+✔ [9179/9476] Built MovingSofaOptimality.Gerver.Defs (1.6s)
+✔ [9180/9476] Built AmbidextrousSofa.Analysis.PartialLowHeight (3.3s)
+✔ [9181/9476] Built AmbidextrousSofa.Analysis.LowHeightMaximizer (3.4s)
+✔ [9182/9476] Built AmbidextrousSofa.Analysis.TerminalCompanionMoment (3.6s)
+✔ [9183/9476] Built AmbidextrousSofa.Analysis.InitialAngleCritical (3.6s)
+✔ [9184/9476] Built MovingSofaOptimality.Gerver.Bounds (1.0s)
+✔ [9185/9476] Built AmbidextrousSofa.Analysis.FiniteGraphGreen (3.7s)
+✔ [9186/9476] Built AmbidextrousSofa.Analysis.PartialSelectedCurvature (4.1s)
+✔ [9187/9476] Built AmbidextrousSofa.Analysis.NeighborWalls (4.4s)
+✔ [9188/9476] Built AmbidextrousSofa.Analysis.MiddleNormalStability (4.3s)
+✔ [9189/9476] Built AmbidextrousSofa.Analysis.UnusedCurvature (4.5s)
+✔ [9190/9476] Built AmbidextrousSofa.Analysis.SelectedEndpointMoments (4.6s)
+✔ [9191/9476] Built AmbidextrousSofa.Analysis.InitialAngleCalibration (5.1s)
+✔ [9192/9476] Built MovingSofaOptimality.Gerver.Frame (4.5s)
+✔ [9193/9476] Built MovingSofaOptimality.External.Romik (4.5s)
+✔ [9194/9476] Built AmbidextrousSofa.Analysis.FiniteGraphLength (3.6s)
+✔ [9195/9476] Built MovingSofaOptimality.Optimality.Domain (7.3s)
+✔ [9196/9476] Built AmbidextrousSofa.Analysis.PartialEndpointMoments (3.4s)
+✔ [9197/9476] Built AmbidextrousSofa.Analysis.NeighborLength (3.7s)
+✔ [9198/9476] Built AmbidextrousSofa.Analysis.TerminalSupportTails (3.7s)
+✔ [9199/9476] Built AmbidextrousSofa.Analysis.SelectedPressureLimit (3.8s)
+✔ [9200/9476] Built MovingSofaOptimality.Gerver.StructureCap (4.9s)
+✔ [9201/9476] Built AmbidextrousSofa.Analysis.InitialAngleRaise (5.6s)
+✔ [9202/9476] Built AmbidextrousSofa.Analysis.DiagonalScalar (23s)
+✔ [9203/9476] Built AmbidextrousSofa.Analysis.NeighborCompanion (5.8s)
+✔ [9204/9476] Built AmbidextrousSofa.Analysis.NegativeCompletion (5.8s)
+✔ [9205/9476] Built MovingSofaOptimality.Gerver.Structure (2.1s)
+✔ [9206/9476] Built AmbidextrousSofa.Analysis.SelectedErosionMoments (5.7s)
+✔ [9207/9476] Built AmbidextrousSofa.Analysis.PartialPressureLimit (5.6s)
+✔ [9208/9476] Built MovingSofaOptimality.Gerver.AreaBounds (7.9s)
+✔ [9209/9476] Built MovingSofaOptimality.Gerver.NicheBounds (7.9s)
+✔ [9210/9476] Built MovingSofaOptimality.Optimality.UpperBound (7.6s)
+✔ [9211/9476] Built AmbidextrousSofa.Analysis.DiagonalDeficit (4.1s)
+✔ [9212/9476] Built AmbidextrousSofa.Analysis.InitialAngleBound (4.6s)
+✔ [9213/9476] Built MovingSofaOptimality.Gerver.Niche (2.2s)
+✔ [9214/9476] Built AmbidextrousSofa.Analysis.ProperTailRegime (3.3s)
+✔ [9215/9476] Built AmbidextrousSofa.Analysis.DyadicNeighbors (3.6s)
+✔ [9216/9476] Built AmbidextrousSofa.Analysis.PartialNeighborWalls (3.7s)
+✔ [9217/9476] Built AmbidextrousSofa.Analysis.PartialErosionMoments (3.5s)
+✔ [9218/9476] Built MovingSofaOptimality.Optimality.Concavity (3.6s)
+✔ [9219/9476] Built AmbidextrousSofa.Analysis.NearDiagonalGeometry (3.5s)
+✔ [9220/9476] Built AmbidextrousSofa.Analysis.InitialAngleWidth (3.4s)
+✔ [9221/9476] Built AmbidextrousSofa.Analysis.TerminalFacet (3.9s)
+✔ [9222/9476] Built AmbidextrousSofa.Analysis.GridCounting (3.9s)
+✔ [9223/9476] Built AmbidextrousSofa.Analysis.PartialNeighborLength (3.8s)
+✔ [9224/9476] Built AmbidextrousSofa.Analysis.NeighborShadowing (3.0s)
+✔ [9225/9476] Built AmbidextrousSofa.Analysis.BoxedSecants (3.0s)
+✔ [9226/9476] Built AmbidextrousSofa.Analysis.MiddleMassLimit (4.1s)
+✔ [9227/9476] Built MovingSofaOptimality.Optimality.Variation (2.9s)
+✔ [9228/9476] Built AmbidextrousSofa.Analysis.NearDiagonalWalls (3.2s)
+✔ [9229/9476] Built AmbidextrousSofa.Analysis.DiagonalCutTriangles (3.6s)
+✔ [9230/9476] Built AmbidextrousSofa.Analysis.InitialAngleExclusion (3.2s)
+✔ [9231/9476] Built AmbidextrousSofa.Analysis.TerminalHistory (3.2s)
+✔ [9232/9476] Built AmbidextrousSofa.Analysis.MiddleFacetBounds (3.4s)
+✔ [9233/9476] Built AmbidextrousSofa.Analysis.PartialSourceMass (3.5s)
+✔ [9234/9476] Built MovingSofaOptimality.Gerver.Properties (4.7s)
+✔ [9235/9476] Built AmbidextrousSofa.Analysis.NichePositiveMiddle (3.5s)
+✔ [9236/9476] Built AmbidextrousSofa.Analysis.ThreeAngleComparison (3.5s)
+✔ [9237/9476] Built AmbidextrousSofa.Analysis.ClippedTailIntegral (3.6s)
+✔ [9238/9476] Built AmbidextrousSofa.Analysis.TerminalExtension (3.4s)
+✔ [9239/9476] Built AmbidextrousSofa.Analysis.TerminalCompanionLocalization (3.5s)
+✔ [9240/9476] Built AmbidextrousSofa.Analysis.DyadicCurvatureMass (3.0s)
+✔ [9241/9476] Built AmbidextrousSofa.Analysis.ShortWidthPayment (5.0s)
+✔ [9242/9476] Built MovingSofaOptimality.Main (2.3s)
+✔ [9243/9476] Built AmbidextrousSofa.Analysis.PartialSourceCounting (2.8s)
+✔ [9244/9476] Built AmbidextrousSofa.Analysis.AxisHeightLimit (2.8s)
+✔ [9245/9476] Built AmbidextrousSofa.Analysis.OrdinarySofaBound (2.6s)
+✔ [9246/9476] Built AmbidextrousSofa.Analysis.ShortTailGeometry (3.8s)
+✔ [9247/9476] Built AmbidextrousSofa.Analysis.EndpointComplementarity (2.8s)
+✔ [9248/9476] Built AmbidextrousSofa.Analysis.WingCurvatureIntervals (2.9s)
+✔ [9249/9476] Built AmbidextrousSofa.Analysis.PartialAxisCurvature (2.0s)
+✔ [9250/9476] Built AmbidextrousSofa.Analysis.OneTurnSurvivor (2.9s)
+✔ [9251/9476] Built AmbidextrousSofa.Analysis.NearDiagonalTail (2.6s)
+✔ [9252/9476] Built AmbidextrousSofa.Analysis.EndpointPositivity (2.8s)
+✔ [9253/9476] Built AmbidextrousSofa.Analysis.WingCurvatureDensity (2.8s)
+✔ [9254/9476] Built AmbidextrousSofa.Analysis.PartialCurvatureIntervals (2.9s)
+✔ [9255/9476] Built AmbidextrousSofa.Analysis.PartialAxisHeightLimit (2.8s)
+✔ [9256/9476] Built AmbidextrousSofa.Analysis.ThreeAngleShortTail (3.3s)
+✔ [9257/9476] Built AmbidextrousSofa.Analysis.MovingSupportSecants (3.3s)
+✔ [9258/9476] Built AmbidextrousSofa.Analysis.FiniteSourceBalance (3.5s)
+✔ [9259/9476] Built AmbidextrousSofa.Analysis.PartialEndpointPositivity (3.2s)
+✔ [9260/9476] Built AmbidextrousSofa.Analysis.SelectedNicheHeight (3.7s)
+✔ [9261/9476] Built AmbidextrousSofa.Analysis.HorizontalEndpointBounds (3.9s)
+✔ [9262/9476] Built AmbidextrousSofa.Analysis.NicheFit (3.0s)
+✔ [9263/9476] Built AmbidextrousSofa.Analysis.ThreeAngleShortWidth (3.6s)
+✔ [9264/9476] Built AmbidextrousSofa.Analysis.PartialEndpointComplementarity (3.3s)
+✔ [9265/9476] Built AmbidextrousSofa.Analysis.PartialSourceBalance (3.4s)
+✔ [9266/9476] Built AmbidextrousSofa.Analysis.SourceVelocity (3.5s)
+✔ [9267/9476] Built AmbidextrousSofa.Analysis.FiniteHorizontalMoment (3.6s)
+✔ [9268/9476] Built AmbidextrousSofa.Analysis.OneTurnArea (3.3s)
+✔ [9269/9476] Built AmbidextrousSofa.Analysis.SelectedGreenLimit (3.9s)
+✔ [9270/9476] Built AmbidextrousSofa.Analysis.ShortWidthExclusion (2.6s)
+✔ [9271/9476] Built AmbidextrousSofa.Analysis.CanonicalOneTurn (2.5s)
+✔ [9272/9476] Built AmbidextrousSofa.Analysis.LocalSourceDensity (2.8s)
+✔ [9273/9476] Built AmbidextrousSofa.Analysis.ShadowSecants (3.0s)
+✔ [9274/9476] Built AmbidextrousSofa.Analysis.FullWidthGap (2.5s)
+✔ [9275/9476] Built AmbidextrousSofa.Analysis.CanonicalWingChord (2.9s)
+✔ [9276/9476] Built AmbidextrousSofa.Analysis.SharpCurvatureDensity (2.9s)
+✔ [9277/9476] Built AmbidextrousSofa.Analysis.PartialSourceVelocity (3.1s)
+✔ [9278/9476] Built AmbidextrousSofa.Analysis.PartialNeighborShadowing (2.0s)
+✔ [9279/9476] Built AmbidextrousSofa.Analysis.TiltedDiagonalRoof (3.1s)
+✔ [9280/9476] Built AmbidextrousSofa.Analysis.OpenWingCurvature (2.7s)
+✔ [9281/9476] Built AmbidextrousSofa.Analysis.SplitWingChord (2.9s)
+✔ [9282/9476] Built AmbidextrousSofa.Analysis.IntermediateTilt (3.1s)
+✔ [9283/9476] Built AmbidextrousSofa.Analysis.RegularCurvatureDomain (2.7s)
+✔ [9284/9476] Built AmbidextrousSofa.Analysis.WideDiagonalScalar (3.8s)
+✔ [9285/9476] Built AmbidextrousSofa.Analysis.PartialCurvatureDensity (2.7s)
+✔ [9286/9476] Built AmbidextrousSofa.Analysis.SupportDensityCalculus (2.9s)
+✔ [9287/9476] Built AmbidextrousSofa.Analysis.SourceOccupation (2.8s)
+✔ [9288/9476] Built AmbidextrousSofa.Analysis.WideDiagonalGeometry (2.9s)
+✔ [9289/9476] Built AmbidextrousSofa.Analysis.PartialSharpSourceDensity (3.2s)
+✔ [9290/9476] Built AmbidextrousSofa.Analysis.NegativeCornerCurvature (3.3s)
+✔ [9291/9476] Built AmbidextrousSofa.Analysis.FiniteGraphFlux (3.3s)
+✔ [9292/9476] Built AmbidextrousSofa.Analysis.HorizontalCutoff (3.3s)
+✔ [9293/9476] Built AmbidextrousSofa.Analysis.ThreeAngleDeficit (3.4s)
+✔ [9294/9476] Built AmbidextrousSofa.Analysis.WideSupportCuts (3.4s)
+✔ [9295/9476] Built AmbidextrousSofa.Analysis.TerminalCompanionCurvature (6.0s)
+✔ [9296/9476] Built AmbidextrousSofa.Analysis.CornerDynamics (3.4s)
+✔ [9297/9476] Built AmbidextrousSofa.Analysis.SourceLocalization (3.3s)
+✔ [9298/9476] Built AmbidextrousSofa.Analysis.HorizontalWindowLimit (3.4s)
+✔ [9299/9476] Built AmbidextrousSofa.Analysis.PartialHorizontalCutoff (3.4s)
+✔ [9300/9476] Built AmbidextrousSofa.Analysis.JointSourceMeasure (3.5s)
+✔ [9301/9476] Built AmbidextrousSofa.Analysis.WideNichePieces (3.1s)
+✔ [9302/9476] Built AmbidextrousSofa.Analysis.CompanionEndpointKernel (3.1s)
+✔ [9303/9476] Built AmbidextrousSofa.Analysis.TerminalCompanionComparison (3.2s)
+✔ [9304/9476] Built AmbidextrousSofa.Analysis.PositiveNicheLimit (3.0s)
+✔ [9305/9476] Built AmbidextrousSofa.Analysis.FloorContactCurvature (3.3s)
+✔ [9306/9476] Built AmbidextrousSofa.Analysis.JointSourceLimit (3.9s)
+✔ [9307/9476] Built AmbidextrousSofa.Analysis.LeftCompanionCap (3.1s)
+✔ [9308/9476] Built AmbidextrousSofa.Analysis.FullTriangleFloor (3.4s)
+✔ [9309/9476] Built AmbidextrousSofa.Analysis.PositivePartialBarrierLimit (3.1s)
+✔ [9310/9476] Built AmbidextrousSofa.Analysis.NonpositiveCornerCurvature (3.1s)
+✔ [9311/9476] Built AmbidextrousSofa.Analysis.SelectedHorizontalMoment (3.3s)
+✔ [9312/9476] Built AmbidextrousSofa.Analysis.WideGainScalar (4.4s)
+✔ [9313/9476] Built AmbidextrousSofa.Analysis.JointSourceMarginal (3.5s)
+✔ [9314/9476] Built AmbidextrousSofa.Analysis.LeftCompanionCurvature (3.7s)
+✔ [9315/9476] Built AmbidextrousSofa.Analysis.CompanionZero (3.7s)
+✔ [9316/9476] Built AmbidextrousSofa.Analysis.ThreeAngleNiche (3.8s)
+✔ [9317/9476] Built AmbidextrousSofa.Analysis.AtomIntervalLimit (3.5s)
+✔ [9318/9476] Built AmbidextrousSofa.Analysis.PartialHorizontalMoment (3.5s)
+✔ [9319/9476] Built AmbidextrousSofa.Analysis.HorizontalTopFacet (3.8s)
+✔ [9320/9476] Built AmbidextrousSofa.Analysis.WideNicheGeometry (3.7s)
+✔ [9321/9476] Built AmbidextrousSofa.Analysis.JointSourceSpatial (3.2s)
+✔ [9322/9476] Built AmbidextrousSofa.Analysis.LeftCompanionDensity (2.9s)
+✔ [9323/9476] Built AmbidextrousSofa.Analysis.ShadowCurvature (3.2s)
+✔ [9324/9476] Built AmbidextrousSofa.Analysis.FullTriangleScalar (7.5s)
+✔ [9325/9476] Built AmbidextrousSofa.Analysis.JointSourceFlux (2.8s)
+✔ [9326/9476] Built AmbidextrousSofa.Analysis.ThreeAngleWideWidth (3.5s)
+✔ [9327/9476] Built AmbidextrousSofa.Analysis.PartialSharpCurvatureDensity (2.9s)
+✔ [9328/9476] Built AmbidextrousSofa.Analysis.TiltedWingSupport (3.8s)
+✔ [9329/9476] Built AmbidextrousSofa.Analysis.CornerEnergy (4.1s)
+✔ [9330/9476] Built AmbidextrousSofa.Analysis.PartialShadowSecants (4.1s)
+✔ [9331/9476] Built AmbidextrousSofa.Analysis.JointSourceContactLimit (3.7s)
+✔ [9332/9476] Built AmbidextrousSofa.Analysis.FullTriangleParameters (4.0s)
+✔ [9333/9476] Built AmbidextrousSofa.Analysis.JointNicheDerivative (3.8s)
+✔ [9334/9476] Built AmbidextrousSofa.Analysis.PartialTriangleScalar (4.8s)
+✔ [9335/9476] Built AmbidextrousSofa.Analysis.PartialRegularDomain (2.9s)
+✔ [9336/9476] Built AmbidextrousSofa.Analysis.TiltedZeroGeometry (3.1s)
+✔ [9337/9476] Built AmbidextrousSofa.Analysis.TangencyLoci (3.1s)
+✔ [9338/9476] Built AmbidextrousSofa.Analysis.TerminalFacetAtom (3.0s)
+✔ [9339/9476] Built AmbidextrousSofa.Analysis.PartialAtomIntervalLimit (3.1s)
+✔ [9340/9476] Built AmbidextrousSofa.Analysis.WideWidthExclusion (3.3s)
+✔ [9341/9476] Built AmbidextrousSofa.Analysis.TiltedTriangleScalar (8.1s)
+✔ [9342/9476] Built AmbidextrousSofa.Analysis.FullTriangleArea (4.2s)
+✔ [9343/9476] Built AmbidextrousSofa.Analysis.DrySourceProjection (3.4s)
+✔ [9344/9476] Built AmbidextrousSofa.Analysis.TangencyMeasurable (3.5s)
+✔ [9345/9476] Built AmbidextrousSofa.Analysis.RegularTangency (3.7s)
+✔ [9346/9476] Built AmbidextrousSofa.Analysis.TangencyEndpoints (3.8s)
+✔ [9347/9476] Built AmbidextrousSofa.Analysis.CompanionFloorShadow (3.8s)
+✔ [9348/9476] Built AmbidextrousSofa.Analysis.PartialShadowCurvature (3.8s)
+✔ [9349/9476] Built AmbidextrousSofa.Analysis.FullWidthCeiling (3.8s)
+✔ [9350/9476] Built AmbidextrousSofa.Analysis.TerminalCorner (4.1s)
+✔ [9351/9476] Built AmbidextrousSofa.Analysis.ThreeAngleTriangleWidth (3.9s)
+✔ [9352/9476] Built AmbidextrousSofa.Analysis.TiltedEndpointBounds (4.3s)
+✔ [9353/9476] Built AmbidextrousSofa.Analysis.TiltedTriangleArea (4.6s)
+✔ [9354/9476] Built AmbidextrousSofa.Analysis.DryTopBalance (3.4s)
+✔ [9355/9476] Built AmbidextrousSofa.Analysis.RegularCorner (3.7s)
+✔ [9356/9476] Built AmbidextrousSofa.Analysis.WallVisibility (3.0s)
+✔ [9357/9476] Built AmbidextrousSofa.Analysis.TangencyOrder (3.9s)
+✔ [9358/9476] Built AmbidextrousSofa.Analysis.HorizontalEndpointKernel (3.9s)
+✔ [9359/9476] Built AmbidextrousSofa.Analysis.ClosedSupportPair (4.5s)
+✔ [9360/9476] Built AmbidextrousSofa.Analysis.PartialNegativeCornerCurvature (3.6s)
+✔ [9361/9476] Built AmbidextrousSofa.Analysis.ThreeAngleWidth (3.5s)
+✔ [9362/9476] Built AmbidextrousSofa.Analysis.TerminalTopProjection (3.9s)
+✔ [9363/9476] Built AmbidextrousSofa.Analysis.NormalTrimming (3.8s)
+✔ [9364/9476] Built AmbidextrousSofa.Analysis.FullTriangleWidth (4.1s)
+✔ [9365/9476] Built AmbidextrousSofa.Analysis.HorizontalLeakageIntegral (3.7s)
+✔ [9366/9476] Built AmbidextrousSofa.Analysis.PositiveWallContacts (3.6s)
+✔ [9367/9476] Built AmbidextrousSofa.Analysis.AngularFluxLimit (3.7s)
+✔ [9368/9476] Built AmbidextrousSofa.Analysis.TiltedEndpointLeakage (3.8s)
+✔ [9369/9476] Built AmbidextrousSofa.Analysis.HorizontalSupportArea (3.5s)
+✔ [9370/9476] Built AmbidextrousSofa.Analysis.PartialWidthBounds (3.7s)
+✔ [9371/9476] Built AmbidextrousSofa.Analysis.CanonicalTiltParameters (3.4s)
+✔ [9372/9476] Built AmbidextrousSofa.Analysis.TerminalExposure (3.7s)
+✔ [9373/9476] Built AmbidextrousSofa.Analysis.TiltedTopProjection (3.8s)
+✔ [9374/9476] Built AmbidextrousSofa.Analysis.JointSourceContacts (3.2s)
+✔ [9375/9476] Built AmbidextrousSofa.Analysis.OpenGraphFlux (3.1s)
+✔ [9376/9476] Built AmbidextrousSofa.Analysis.TiltedLeakageMoment (3.3s)
+✔ [9377/9476] Built AmbidextrousSofa.Analysis.PartialWingSupport (2.0s)
+✔ [9378/9476] Built AmbidextrousSofa.Analysis.TerminalStrictComparison (2.8s)
+✔ [9379/9476] Built AmbidextrousSofa.Analysis.FirstSourceFlux (3.0s)
+✔ [9380/9476] Built AmbidextrousSofa.Analysis.JointSourceDensity (3.1s)
+✔ [9381/9476] Built AmbidextrousSofa.Analysis.VisibleGraphFlux (3.1s)
+✔ [9382/9476] Built AmbidextrousSofa.Analysis.SmallTiltArea (3.3s)
+✔ [9383/9476] Built AmbidextrousSofa.Analysis.TerminalLeftComparison (2.9s)
+✔ [9384/9476] Built AmbidextrousSofa.Analysis.VisibleFluxDensity (2.6s)
+✔ [9385/9476] Built AmbidextrousSofa.Analysis.TerminalActualComparison (2.5s)
+✔ [9386/9476] Built AmbidextrousSofa.Analysis.CornerThreshold (2.3s)
+✔ [9387/9476] Built AmbidextrousSofa.Analysis.CornerCrossing (2.5s)
+✔ [9388/9476] Built AmbidextrousSofa.Analysis.CornerPropagation (2.6s)
+✔ [9389/9476] Built AmbidextrousSofa.Analysis.TiltedSupportPair (2.8s)
+✔ [9390/9476] Built AmbidextrousSofa.Analysis.CornerEndpointEnergy (2.6s)
+✔ [9391/9476] Built AmbidextrousSofa.Analysis.TiltedSupportControls (2.7s)
+✔ [9392/9476] Built AmbidextrousSofa.Analysis.PartialReflectedSupport (2.9s)
+✔ [9393/9476] Built AmbidextrousSofa.Analysis.CompanionEndpointEnergy (2.0s)
+✔ [9394/9476] Built AmbidextrousSofa.Analysis.HorizontalLeakageDynamics (3.7s)
+✔ [9395/9476] Built AmbidextrousSofa.Analysis.TerminalImpulseEnergy (3.1s)
+✔ [9396/9476] Built AmbidextrousSofa.Analysis.PartialReflectedControls (3.1s)
+✔ [9397/9476] Built AmbidextrousSofa.Analysis.TiltedInitialCircle (4.0s)
+✔ [9398/9476] Built AmbidextrousSofa.Analysis.TerminalReflectedParameters (3.6s)
+✔ [9399/9476] Built AmbidextrousSofa.Analysis.TiltedInitialUnitRegions (3.1s)
+✔ [9400/9476] Built AmbidextrousSofa.Analysis.CornerArcCrossing (3.3s)
+✔ [9401/9476] Built AmbidextrousSofa.Analysis.HorizontalLeakageOccupation (4.0s)
+✔ [9402/9476] Built AmbidextrousSofa.Analysis.FirstSourceDensity (3.6s)
+✔ [9403/9476] Built AmbidextrousSofa.Analysis.TiltedCrossingExcess (3.9s)
+✔ [9404/9476] Built AmbidextrousSofa.Analysis.CornerArcExcess (3.2s)
+✔ [9405/9476] Built AmbidextrousSofa.Analysis.FirstUnitCrossings (3.3s)
+✔ [9406/9476] Built AmbidextrousSofa.Analysis.HorizontalLeakageBound (3.4s)
+✔ [9407/9476] Built AmbidextrousSofa.Analysis.TiltedLateExcess (3.3s)
+✔ [9408/9476] Built AmbidextrousSofa.Analysis.TiltedReflectedControls (4.1s)
+✔ [9409/9476] Built AmbidextrousSofa.Analysis.PartialReflectedDynamics (3.3s)
+✔ [9410/9476] Built AmbidextrousSofa.Analysis.FirstUnitPrefixEnergy (3.8s)
+✔ [9411/9476] Built AmbidextrousSofa.Analysis.FirstFloorTrapping (3.9s)
+✔ [9412/9476] Built AmbidextrousSofa.Analysis.HorizontalUnitCurvature (3.8s)
+✔ [9413/9476] Built AmbidextrousSofa.Analysis.FirstUnitSourceSectors (3.9s)
+✔ [9414/9476] Built AmbidextrousSofa.Analysis.HorizontalOrdinaryArea (3.8s)
+✔ [9415/9476] Built AmbidextrousSofa.Analysis.FirstUnitFoldBudget (4.2s)
+✔ [9416/9476] Built AmbidextrousSofa.Analysis.TiltedReflectedLateUnit (3.9s)
+✔ [9417/9476] Built AmbidextrousSofa.Analysis.ProperReflectedEntry (2.8s)
+✔ [9418/9476] Built AmbidextrousSofa.Analysis.HorizontalNicheConfinement (2.6s)
+✔ [9419/9476] Built AmbidextrousSofa.Analysis.HorizontalWidthReduction (2.6s)
+✔ [9420/9476] Built AmbidextrousSofa.Analysis.TiltedTopOverhang (2.8s)
+✔ [9421/9476] Built AmbidextrousSofa.Analysis.ProperExcessEnvelope (3.2s)
+✔ [9422/9476] Built AmbidextrousSofa.Analysis.CornerSignPhases (2.8s)
+✔ [9423/9476] Built AmbidextrousSofa.Analysis.HorizontalNicheGraphs (2.8s)
+✔ [9424/9476] Built AmbidextrousSofa.Analysis.TiltedUnitSelection (2.9s)
+✔ [9425/9476] Built AmbidextrousSofa.Analysis.ProperTerminalExclusion (2.0s)
+✔ [9426/9476] Built AmbidextrousSofa.Analysis.HorizontalSignedArea (2.9s)
+✔ [9427/9476] Built AmbidextrousSofa.Analysis.FirstUnitTangency (3.8s)
+✔ [9428/9476] Built AmbidextrousSofa.Analysis.ProperAngleStrictness (2.4s)
+✔ [9429/9476] Built AmbidextrousSofa.Analysis.HorizontalCalibration (2.8s)
+✔ [9430/9476] Built AmbidextrousSofa.Analysis.FirstUnitNiche (2.4s)
+✔ [9431/9476] Built AmbidextrousSofa.Analysis.HorizontalClassification (2.4s)
+✔ [9432/9476] Built AmbidextrousSofa.Analysis.CompanionBaseline (2.8s)
+✔ [9433/9476] Built AmbidextrousSofa.Analysis.FirstUnitProjection (3.0s)
+✔ [9434/9476] Built AmbidextrousSofa.Analysis.CoreContactGeometry (3.1s)
+✔ [9435/9476] Built AmbidextrousSofa.Analysis.HorizontalRigidity (2.4s)
+✔ [9436/9476] Built AmbidextrousSofa.Analysis.FirstUnitTopOverhang (3.0s)
+✔ [9437/9476] Built AmbidextrousSofa.Analysis.JointSourcePositive (2.0s)
+✔ [9438/9476] Built AmbidextrousSofa.Analysis.FirstFloorVisibility (3.1s)
+✔ [9439/9476] Built AmbidextrousSofa.Analysis.ContactGraphSlope (3.3s)
+✔ [9440/9476] Built AmbidextrousSofa.Analysis.FullCapRecovery (2.6s)
+✔ [9441/9476] Built AmbidextrousSofa.Analysis.FirstUnitGeometricMoments (3.1s)
+✔ [9442/9476] Built AmbidextrousSofa.Analysis.JointSourceAffine (3.1s)
+✔ [9443/9476] Built AmbidextrousSofa.Analysis.FirstUnitPhases (3.1s)
+✔ [9444/9476] Built AmbidextrousSofa.Analysis.JointSourceBranches (3.2s)
+✔ [9445/9476] Built AmbidextrousSofa.Analysis.ContactSlopeBounds (3.4s)
+✔ [9446/9476] Built AmbidextrousSofa.Analysis.JointBranchDensity (2.6s)
+✔ [9447/9476] Built AmbidextrousSofa.Analysis.CoreSourceLowerBounds (2.7s)
+✔ [9448/9476] Built AmbidextrousSofa.Analysis.CoreContactPhase (2.5s)
+✔ [9449/9476] Built AmbidextrousSofa.Analysis.JointBranchProjection (2.9s)
+✔ [9450/9476] Built AmbidextrousSofa.Analysis.JointBranchIntegrals (2.9s)
+✔ [9451/9476] Built AmbidextrousSofa.Analysis.FirstUnitBadEntry (2.9s)
+✔ [9452/9476] Built AmbidextrousSofa.Analysis.JointSourceNicheCalculus (3.0s)
+✔ [9453/9476] Built AmbidextrousSofa.Analysis.FirstTangentExclusivity (2.9s)
+✔ [9454/9476] Built AmbidextrousSofa.Analysis.JointFirstTangentDensity (3.1s)
+✔ [9455/9476] Built AmbidextrousSofa.Analysis.FirstUnitEventSelection (3.2s)
+✔ [9456/9476] Built AmbidextrousSofa.Analysis.FirstFloorOrder (3.4s)
+✔ [9457/9476] Built AmbidextrousSofa.Analysis.JointCompanionTangentDensity (3.6s)
+✔ [9458/9476] Built AmbidextrousSofa.Analysis.JointCoreSourceGeometry (3.8s)
+✔ [9459/9476] Built AmbidextrousSofa.Analysis.JointFirstTangentExclusivity (3.5s)
+✔ [9460/9476] Built AmbidextrousSofa.Analysis.FirstUnitOccupationGeometry (2.4s)
+✔ [9461/9476] Built AmbidextrousSofa.Analysis.JointCoreFlux (3.1s)
+✔ [9462/9476] Built AmbidextrousSofa.Analysis.FirstUnitOccupationClosure (2.8s)
+✔ [9463/9476] Built AmbidextrousSofa.Analysis.JointCoreProjection (2.9s)
+✔ [9464/9476] Built AmbidextrousSofa.Analysis.JointCoreProjectionEquality (2.5s)
+✔ [9465/9476] Built AmbidextrousSofa.Analysis.JointFirstTangentSaturation (3.2s)
+✔ [9466/9476] Built AmbidextrousSofa.Analysis.JointCoreVisibility (3.4s)
+✔ [9467/9476] Built AmbidextrousSofa.Analysis.JointCommonOccupation (3.3s)
+✔ [9468/9476] Built AmbidextrousSofa.Analysis.TiltedCapExclusion (2.2s)
+✔ [9469/9476] Built AmbidextrousSofa.Analysis.FullCapRigidity (2.2s)
+✔ [9470/9476] Built AmbidextrousSofa.Analysis.SharpCapBound (2.4s)
+✔ [9471/9476] Built AmbidextrousSofa.Analysis.SharpCapEquality (2.5s)
+✔ [9472/9476] Built AmbidextrousSofa.Theorems.Optimality (2.2s)
+✔ [9473/9476] Built AmbidextrousSofa.Main (2.3s)
+✔ [9475/9476] Built Solution (2.1s)
+Build completed successfully (9476 jobs).
+=== lake env lean SingleZ.lean ===
+'SingleZ.single_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== DONE 41B LEAN BUILD Tue Dec 29 13:32:08 MST 2026 EXIT=0 ===
