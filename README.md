@@ -4,6 +4,11 @@ Supporting proof notes, sources, and verification programs for unverified (`*`) 
 
 ## Contents
 
+The latest packages for 111a and 22a are linked below. The earlier versions remain available for comparison.
+
+- [111a, twin Koch chain of height 58](111a/k58/) gives $C_{111}>9.083096580428$. From `111a/k58`, run `shasum -a 256 -c SHA256SUMS && sh replay.sh`.
+- [22a, fourteen-strip upper bound](22a/upper_dx8/PROOF_NOTE.md) gives $C_{22a}<8.5688308144112$. From `22a/upper_dx8`, run `sh replay.sh` for a full replay. The note also describes two shorter checks.
+
 - **`22f/`** — Shortest paper Möbius band with knotted boundary:
   - Upper bound: $C_{22f} < 2.78372114242498257877$ (pure Python 3 integer fixed-point interval arithmetic at $2^{160}$ scale). Replay: `cd 22f/upper && python3 -I -B check.py`.
   - Lower bound: $C_{22f} ge 41/20 = 2.050$ (C++17 conservative outward-rounded IEEE-754 binary64 interval arithmetic with $pm(1+|x|)2^{-44}$ inflation, 128/128 intervals, 1,499,604 leaves). Replay:

@@ -1,0 +1,24 @@
+[ok] AST self-audit: 7899 nodes  (8 ms)
+[ok] certificate schema: upper.json  (0 ms)
+[ok] (1 - r) * E == K exactly; E has degree (235, 54) in (r, w)  (721 ms)
+[ok] construction agrees with the r,w formulas at 3 rational points  (83 ms)
+[ok] F > 0 on [0,1]: 4 leaves, depth 2  (0 ms)
+[ok] Phi > 0 on [0,1]^2: 16 leaves, depth 5  (44 ms)
+[ok] E > 0 on [0,1]^2: 44 leaves, depth 13  (2278 ms)
+[ok] A = U = 0 has no solution on [0,1]^2: 11 leaves  (61 ms)
+[ok] U(r,0) has one simple root, in [733/1024, 367/512], with U_r < 0 and A > 0 there  (3 ms)
+[ok] V/pi = 0.833701133067159242...  (1 ms)
+[ok] H_lo/pi = 0.150047513794468663...  (80950 ms)
+[ok] 12 pi_hi (V/pi)^4 < target^4 (H_lo/pi)^3; certified value <= 8.568830824320  (0 ms)
+    [ 1] rejected: non-integer number in the JSON text  <- certificate contains a non-integer number: 0.5
+    [ 2] rejected: truncated row in Q_int  <- Q_int: wrong row length
+    [ 3] rejected: F replaced by -F  <- F: not strictly positive at a box corner
+    [ 4] rejected: Q shifted so that Phi(0,0) < 0  <- Phi: not strictly positive at a box corner
+    [ 5] rejected: K perturbed by one unit (divisibility)  <- K is not divisible by (1 - r)
+    [ 6] rejected: E shifted to vanish at (0,0) (strictness)  <- E: not strictly positive at a box corner
+    [ 7] rejected: A and U with a common interior zero  <- (A,U): common zero found
+    [ 8] rejected: U(r,0) with three sign changes  <- U(r,0): depth limit reached (root not simple/decreasing)
+    [ 9] rejected: corrupted Beta moment  <- Beta moment table disagrees with the closed form
+    [10] rejected: target tightened by one percent  <- final inequality 12 pi V^4 < target^4 H^3 fails
+[ok] 10 of 10 negative controls rejected  (412 ms)
+VERIFIED: C_22a < 8568830824320 / 1000000000000  (previous: 856883943 / 100000000), total 84567 ms

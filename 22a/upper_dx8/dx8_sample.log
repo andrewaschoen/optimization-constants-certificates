@@ -1,0 +1,8 @@
+Manifest verified.
+Rejected altered upper.json for the expected SHA-256 mismatch.
+Matched jy=997, jx=-1, depth=7, cells=7662
+Matched jy=1019, jx=1, depth=8, cells=65536
+Recomputed 2 of 56 boxes. Summing all 56 saved fractions.
+Cells passing the distance test: 1525092. Total gain: 28917456281269/125000000000000000000000.
+Strict ceiling: 8.5688308144112
+At 14 decimal places: 8.56883081441111

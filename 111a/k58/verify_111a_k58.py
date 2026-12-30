@@ -2,15 +2,11 @@
 """
 Standalone zero-float exact verifier for C_111 (111a LB, Maximum number of
 triangulations of a planar point set):
-  C_111 := limsup_{v -> inf} tr_max(v)^(1/v) > 18166193 / 2000000 = 9.0830965
+  C_111 := limsup_{v -> inf} tr_max(v)^(1/v) > 9083096580428 / 10^12 = 9.083096580428
 
-Strictly beats the live JACM 2023 world record 9.083095 ([RW2023] Theorem
-thm:lowerbound, introduction.tex, and Table tab:polytwinkochchain, polytwin.tex,
-from twin-K_21 with m = 2^21 = 2,097,152 chain edges) by certifying the
-twin-K_32 chain (m = 2^32 = 4,294,967,296 chain edges) in pure integer
-arithmetic. Note that [RW2023] Theorem thm:kochlimit only established
-9.082799 <= lim_{s->inf} tr(K_s)^(1/2^s) <= 9.083139 via their O(n^2) DP
-algorithm up to s = 21.
+This certificate uses the twin-K_58 chain (m = 2^58 = 288,230,376,151,711,744
+chain edges) and compares its bound with 9.08309654548 [Ye2026-111a].
+The twin-K_21 bound 9.083095 [RW2023] is a separate positive control.
 
 Pure Python 3 standard library ONLY (ast, copy, fractions, hashlib, json,
 pathlib, struct, sys, time). ZERO float literals, ZERO float() calls,
@@ -62,17 +58,17 @@ Mathematical foundation:
        - Exact integer convolution Q = c * c via Kronecker substitution
          (with explicit carry-free lane-capacity check).
        - Rigorous integer upper bounds H_hi >= H(A_tilde) using:
-           * Exact incremental binomial-ratio walk (s = 0..14, d = 1),
-           * Exact midpoint binomial walk on blocks of size B (s = 15..19, d = 1),
+           * Exact incremental binomial-ratio walk (s = 0..16, d = 1),
+           * Exact midpoint binomial walk on blocks of size B (s = 17..21, d = 1),
            * Exact elementary left-band lemma (G(l, u) <= 1/2 + (u-1-l)/(2*isqrt(3u-2)))
              plus symmetry + rational Hoeffding upper bound
              G(l, u) <= min(1/2, (32*(l+u) / (32*(l+u) + (l-u+2)^2))^16)
-             for coarse blocks (s = 20..31, d >= 2).
+             for coarse blocks (s = 22..57, d >= 2).
        - Coarsening d -> 2*d via c_new[j] = min(c[2*j], c[2*j+1]).
   4. Final target verification:
-     (lam(K_32) * tau(K_32))^{2^32} >= 2^{2*m + e_U + e_L} * S_U * S_L
-     is compared strictly against an exact 200-bit outward-rounded dyadic upper
-     bound on (18166193 / 2000000)^{2^32} obtained via 32 ceiling squarings.
+     (lam(K_58) * tau(K_58))^{2^58} >= 2^{2*m + e_U + e_L} * S_U * S_L
+     is compared strictly against a 256-bit outward-rounded dyadic upper
+     bound on (9083096580428 / 10^12)^{2^58} obtained via 58 ceiling squarings.
   5. Mandatory self-tests (exact K_0..K_8 DP == 1D identity, lossy-mode exact
      dominance on K_4..K_8, exact rational binomial-tail dominance across every
      scheduled F_bits, positive control reproducing [RW2023] 9.083095 at s = 21)
@@ -993,7 +989,7 @@ def run_negative_controls(cert, exact_polys, U_final, L_final, saved_states):
     t_den = cert["target_den"]
     dyadic_bits = cert["dyadic_compare_bits"]
 
-    # NC1: Overtight target above our certified witness floor (and above 9.08309659)
+    # NC1: Overtight target above our certified witness floor (9.08309658043)
     expect_reject("NC1_overtight_target",
                   lambda: check_target(s_target, U_final, L_final, 908309658043, 100000000000, dyadic_bits))
 
@@ -1022,7 +1018,7 @@ def run_negative_controls(cert, exact_polys, U_final, L_final, saved_states):
     expect_reject("NC4_bad_block_divisibility",
                   lambda: validate_state(16, 3, 0, [1, 1, 1]))
 
-    # NC5: K_21 witness cannot certify the new K_32 record 9.0830965
+    # NC5: K_21 witness cannot certify the K_58 target 9.083096580428
     U21, L21 = saved_states[21]
     expect_reject("NC5_k21_cannot_reach_new_record",
                   lambda: check_target(21, U21, L21, t_num, t_den, dyadic_bits))
@@ -1106,7 +1102,7 @@ def main():
     dt4_ms = (time.monotonic_ns() - t4) // 1000000
     print(f"[PASS] Stage 4: Spot-check cross-validation of analytic binomial bounds across F_bits={distinct_fb} ({dt4_ms} ms)")
 
-    # Stage 5: Certified 32-level monotone recursion (K_0 -> K_32)
+    # Stage 5: Certified 58-level monotone recursion (K_0 -> K_58)
     t5 = time.monotonic_ns()
     U_final, L_final, saved_states = run_certified_recursion(cert, s8_states)
     dt5_ms = (time.monotonic_ns() - t5) // 1000000
@@ -1116,14 +1112,14 @@ def main():
     require(check_target(21, U21, L21, 9083095, 1000000, dyadic_bits),
             "Positive control failed: K_21 witness did not reproduce [RW2023] 9.083095")
     ok_target = check_target(s_target, U_final, L_final, t_num, t_den, dyadic_bits)
-    require(ok_target, "Certified K_32 witness failed target inequality!")
+    require(ok_target, "Certified K_58 witness failed target inequality!")
     dec13 = certified_decimal_lb(s_target, U_final, L_final, digits=13, dyadic_bits=dyadic_bits)
     margin = Fraction(t_num, t_den) - Fraction(prev_num, prev_den)
     print(f"[PASS] Stage 5: Twin-K_{s_target} (m = 2^{s_target} = {1 << s_target}) certified ({dt5_ms} ms)")
     print("       Positive control: Twin-K_21 witness reproduces > 9083095/1000000 (9.083095)")
     print(f"       Certified bound: C_111 > {t_num}/{t_den} = {cert['target_decimal']}")
-    print(f"       Certified 13-digit lower bound: {format_fixed(dec13, 13)}")
-    print(f"       Strict margin vs [RW2023] (9.083095): +{margin.numerator}/{margin.denominator}")
+    print(f"       Certified lower bound at 13 decimal places: {format_fixed(dec13, 13)}")
+    print(f"       Improvement over [Ye2026-111a] (9.08309654548): +{margin.numerator}/{margin.denominator}")
 
     # Stage 6: 10 planted-error negative controls
     t6 = time.monotonic_ns()
