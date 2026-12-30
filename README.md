@@ -4,8 +4,10 @@ Supporting proof notes, sources, and verification programs for unverified (`*`) 
 
 ## Contents
 
-The latest packages for 111a and 22a are linked below. The earlier versions remain available for comparison.
+Recent certificates are linked below. The earlier versions remain available for comparison.
 
+- [22b, corrected 64-mode quadrature](22b/upper_k64_m65536/) preserves the ceiling 6.961909317127 using 65,536 midpoints.
+- [22a, polynomial helicity bound](22a/upper_hermite/) gives $C_{22a}<8.56883079851632845$ on the existing field.
 - [111a, twin Koch chain of height 58](111a/k58/) gives $C_{111}>9.083096580428$. From `111a/k58`, run `shasum -a 256 -c SHA256SUMS && sh replay.sh`.
 - [22a, fourteen-strip upper bound](22a/upper_dx8/PROOF_NOTE.md) gives $C_{22a}<8.5688308144112$. From `22a/upper_dx8`, run `sh replay.sh` for a full replay. The note also describes two shorter checks.
 
