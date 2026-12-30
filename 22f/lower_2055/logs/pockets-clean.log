@@ -1,0 +1,11 @@
+2052/1000 root 62: CLEAR
+2052/1000 root 63: CLEAR
+2055/1000 root 61: CLEAR
+2055/1000 root 62: CLEAR
+2055/1000 root 63: CLEAR
+2055/1000 root 64: CLEAR
+2055/1000 root 65: CLEAR
+2055/1000 root 66: CLEAR
+endpoint-containing quadrant: FAIL
+PASS: the intentionally invalid clearance claim exited 1
+EXIT 0
