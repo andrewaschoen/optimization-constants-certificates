@@ -1,0 +1,33 @@
+Build directory ./bottleneck-replay.3FGADM4t
+2060 root-31 deep parent center inherited CLEAR updated CLEAR new predicate
+2060 root-32 deep parent center inherited CLEAR updated CLEAR new predicate
+2065 root-31 reported small box inherited OPEN updated CLEAR new predicate
+2065 root-31 late cut bracket inherited OPEN updated CLEAR new predicate
+2065 sample 1 inherited OPEN updated CLEAR new predicate
+2065 sample 2 inherited OPEN updated CLEAR new predicate
+2065 sample 3 inherited OPEN updated CLEAR new predicate
+2065 sample 4 inherited OPEN updated CLEAR new predicate
+2065 sample 5 inherited OPEN updated CLEAR new predicate
+2065 sample 6 inherited OPEN updated CLEAR new predicate
+2065 sample 7 inherited OPEN updated CLEAR new predicate
+2065 sample 8 inherited OPEN updated CLEAR new predicate
+2070 root-31 reported small box inherited OPEN updated CLEAR new predicate
+2070 root-32 reported small box inherited OPEN updated CLEAR new predicate
+2070 root-33 deep parent center inherited CLEAR updated CLEAR new predicate
+2070 root-63 central roof inherited OPEN updated CLEAR new predicate
+2070 root-62 central roof inherited OPEN updated CLEAR new predicate
+Base endpoint: FAIL
+Upper endpoint: FAIL
+PASS: both endpoint exclusions failed and returned status 1
+2060 root 31 logged subdivision parent
+interval 31 [0.2495117168,0.250000002] CLEAR nodes 1 fails 0 depth 0 cpu 8.2e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2060 root 32 logged subdivision parent
+interval 32 [0.2575683574,0.257812502] CLEAR nodes 1 fails 0 depth 0 cpu 8.6e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 root 32 logged subdivision parent
+interval 32 [0.2517089824,0.251953127] CLEAR nodes 1 fails 0 depth 0 cpu 0.000556 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2070 root 33 logged subdivision parent
+interval 33 [0.2624206523,0.2624359151] CLEAR nodes 1 fails 0 depth 0 cpu 9.4e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2070 root 62 logged subdivision parent
+interval 62 [0.484374998,0.4843750616] CLEAR nodes 1 fails 0 depth 0 cpu 1.3e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2070 root 63 logged subdivision parent
+interval 63 [0.492187498,0.4921875025] CLEAR nodes 1 fails 0 depth 0 cpu 1.1e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1

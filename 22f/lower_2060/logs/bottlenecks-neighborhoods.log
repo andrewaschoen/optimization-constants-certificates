@@ -1,0 +1,55 @@
+Build directory ./bottleneck-replay.Do2Bni7H
+2060 root-31 deep parent center inherited CLEAR updated CLEAR new predicate
+2060 root-32 deep parent center inherited CLEAR updated CLEAR new predicate
+2065 root-31 reported small box inherited OPEN updated CLEAR new predicate
+2065 root-31 late cut bracket inherited OPEN updated CLEAR new predicate
+2065 sample 1 inherited OPEN updated CLEAR new predicate
+2065 sample 2 inherited OPEN updated CLEAR new predicate
+2065 sample 3 inherited OPEN updated CLEAR new predicate
+2065 sample 4 inherited OPEN updated CLEAR new predicate
+2065 sample 5 inherited OPEN updated CLEAR new predicate
+2065 sample 6 inherited OPEN updated CLEAR new predicate
+2065 sample 7 inherited OPEN updated CLEAR new predicate
+2065 sample 8 inherited OPEN updated CLEAR new predicate
+2070 root-31 reported small box inherited OPEN updated CLEAR new predicate
+2070 root-32 reported small box inherited OPEN updated CLEAR new predicate
+2070 root-33 deep parent center inherited CLEAR updated CLEAR new predicate
+2070 root-63 central roof inherited OPEN updated CLEAR new predicate
+2070 root-62 central roof inherited OPEN updated CLEAR new predicate
+Base endpoint: FAIL
+Upper endpoint: FAIL
+PASS: both endpoint exclusions failed and returned status 1
+2060 root-31 deep parent center radius 0.0002
+interval 0 [0.2495558594,0.2499558594] CLEAR nodes 1 fails 0 depth 0 cpu 7.6e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2060 root-32 deep parent center radius 0.0002
+interval 1 [0.2574904297,0.2578904297] CLEAR nodes 1 fails 0 depth 0 cpu 8.9e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 root-31 reported small box radius 0.0002
+interval 2 [0.24979999975,0.25019999975] CLEAR nodes 1 fails 0 depth 0 cpu 0.000318 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 root-31 late cut bracket radius 2e-05
+interval 3 [0.24997999975,0.25001999975] CLEAR nodes 1 fails 0 depth 0 cpu 0.000625 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 sample 1 radius 0.0002
+interval 4 [0.2569090325,0.2573090325] CLEAR nodes 1 fails 0 depth 0 cpu 0.000311 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 sample 2 radius 0.0002
+interval 5 [0.2543075729,0.2547075729] CLEAR nodes 1 fails 0 depth 0 cpu 0.000222 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 sample 3 radius 0.0002
+interval 6 [0.2599291694,0.2603291694] CLEAR nodes 1 fails 0 depth 0 cpu 0.000124 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 sample 4 radius 0.0002
+interval 7 [0.2601294058,0.2605294058] CLEAR nodes 1 fails 0 depth 0 cpu 0.000154 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 sample 5 radius 0.0002
+interval 8 [0.2523372763,0.2527372763] CLEAR nodes 1 fails 0 depth 0 cpu 0.000212 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 sample 6 radius 0.0002
+interval 9 [0.2507037746,0.2511037746] CLEAR nodes 1 fails 0 depth 0 cpu 0.000188 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 sample 7 radius 0.0002
+interval 10 [0.2473989661,0.2477989661] CLEAR nodes 1 fails 0 depth 0 cpu 7.7e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2065 sample 8 radius 0.0002
+interval 11 [0.2504363705,0.2508363705] CLEAR nodes 1 fails 0 depth 0 cpu 0.00014 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2070 root-31 reported small box radius 0.0002
+interval 12 [0.24979999975,0.25019999975] CLEAR nodes 1 fails 0 depth 0 cpu 0.000152 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2070 root-32 reported small box radius 0.0002
+interval 13 [0.25761249975,0.25801249975] CLEAR nodes 1 fails 0 depth 0 cpu 0.000126 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2070 root-33 deep parent center radius 0.0002
+interval 14 [0.2622282837,0.2626282837] CLEAR nodes 1 fails 0 depth 0 cpu 9.9e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2070 root-63 central roof radius 0.0002
+interval 15 [0.4971892835,0.4975892835] CLEAR nodes 1 fails 0 depth 0 cpu 3.8e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+2070 root-62 central roof radius 0.0002
+interval 16 [0.4861006517,0.4865006517] CLEAR nodes 1 fails 0 depth 0 cpu 5.3e-05 leaves 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
