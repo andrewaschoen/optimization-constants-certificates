@@ -37,7 +37,7 @@ The packaged replay (`replay_mb14/packaged_replay_244500.log`) rebuilt the check
 ## Replay
 ```sh
 shasum -a 256 -c SHA256SUMS
-sh replay.sh            # uses ../../verifier for the trees and grid
+sh replay.sh            # uses ../verifier for the trees and grid
 ```
 `replay.sh` builds the checker with `build.sh` (C++20, undefined-behavior sanitizer), checks that W1 at the impossible threshold 300000 is rejected, and replays W1 at 244500 (about 5 minutes on one core). Replaying the other 110 roots takes several core-hours and is not part of the default replay; their logs are in `receipts/`.
 
