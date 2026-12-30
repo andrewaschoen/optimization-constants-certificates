@@ -1,0 +1,5 @@
+[T=244550] W1    FAIL  627.25s rc=3 END sec 624.03 base 386912 pending 256019 open 33 adaptive visits 826534 LP 14603040 row 190814 tight 276078 split 147931 noinner 3048 paths 211678/1648867 intervals 26010253 poses 10868135 maxdepth 72
+[T=244550] D-2   PASS 1289.10s rc=0 PASS 410962 leaves 710216517 lists 321278 clips 15844 inserts 8003 chords 321311628 dropped
+[T=244550] B-1   PASS 1926.80s rc=0 PASS 761753 leaves 1041358695 lists 743989 clips 33715 inserts 18006 chords 465156539 dropped
+[T=244550] B0    PASS 2316.81s rc=0 PASS 1448005 leaves 1265196786 lists 1585424 clips 69811 inserts 26476 chords 566646282 dropped
+=== 13A T=244550 DONE: 3/4 PASSED in 3607.9s (failed=['W1']) ===

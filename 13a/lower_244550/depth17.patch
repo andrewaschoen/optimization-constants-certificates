@@ -1,0 +1,10 @@
+--- adaptive.orig.h	2026-12-29 18:41:40
++++ adaptive.h	2026-12-29 21:17:32
+@@ -52,6 +52,7 @@
+         if(isfinite(score))v.emplace_back(score,i);
+     }
+     int k=min(int(v.size()),effort+(depth>=9?2:0));
++    if(depth>=17)k=int(v.size());
+     partial_sort(v.begin(),v.begin()+k,v.end());
+     for(int i=0;i<k;i++)if(ask(v[i].second))return true;
+     return false;

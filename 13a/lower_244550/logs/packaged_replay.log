@@ -1,0 +1,24 @@
+SHA256SUMS OK
+W1 tree and 79-path list prepared in /var/folders/t3/pjpxh15j5tndfq0m8c0vqf040000gn/T//13a-w1-244550.BgVcKA
+=== Negative control: W1 at T=244600 (must NOT be accepted) ===
+rc=3
+PROGRESS sec 448.42 base 362112 pending 245760 open 1 adaptive visits 946954 LP 17499708 row 198777 tight 304339 split 198430 noinner 3312 paths 245407/1410458 intervals 36498497 poses 14284167 maxdepth 24
+PROGRESS sec 469.09 base 373738 pending 253952 open 1 adaptive visits 979561 LP 18341090 row 205544 tight 315850 split 204882 noinner 3342 paths 253284/1453654 intervals 38176271 poses 14987475 maxdepth 24
+END sec 475.04 base 386912 pending 259276 open 1 adaptive visits 994303 LP 18589210 row 209452 tight 321188 split 206922 noinner 3413 paths 256740/1467829 intervals 38680164 poses 15190200 maxdepth 24
+Reject line 97 after 386912 leaves at 52731603
+NEGATIVE CONTROL REJECTED AS EXPECTED
+=== Positive replay: W1 at T=244550 (check_ubsan) ===
+rc=0
+END sec 355.78 base 386912 pending 256019 open 0 adaptive visits 834910 LP 14436154 row 195355 tight 284515 split 147188 noinner 3048 paths 207852/1016677 intervals 30616060 poses 11885618 maxdepth 23
+INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000
+PASS 386912 leaves 242766876 lists 296299 clips 9978 inserts 15097 chords 85946216 dropped
+W1 PASSED AT 244550 (check_ubsan)
+=== Positive replay: W1 at T=244550 (check_noubsan) ===
+rc=0
+END sec 233.07 base 386912 pending 256019 open 0 adaptive visits 834910 LP 14436154 row 195355 tight 284515 split 147188 noinner 3048 paths 207852/1016677 intervals 30616060 poses 11885618 maxdepth 23
+INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000
+PASS 386912 leaves 242766876 lists 296299 clips 9978 inserts 15097 chords 85946216 dropped
+W1 PASSED AT 244550 (check_noubsan)
+Logs are in /var/folders/t3/pjpxh15j5tndfq0m8c0vqf040000gn/T//13a-w1-244550.BgVcKA
+The other 110 roots are the receipts pinned at 8438e33, copied in receipts_110/.
+sh replay.sh  1061.55s user 5.66s system 99% cpu 17:49.20 total

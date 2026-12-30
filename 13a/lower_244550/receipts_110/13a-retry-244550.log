@@ -1,0 +1,16 @@
+[retry  1/15] 12_15  PASS    0.27s rc=0 PASS 21867 leaves 180434 lists 0 clips 0 inserts 0 chords 59836 dropped
+[retry  2/15] 12_9   PASS    0.51s rc=0 PASS 35201 leaves 373884 lists 0 clips 0 inserts 0 chords 122337 dropped
+[retry  3/15] 10_3   PASS    1.65s rc=0 PASS 40869 leaves 1073752 lists 0 clips 0 inserts 0 chords 393018 dropped
+[retry  4/15] M10_15 PASS    3.55s rc=0 PASS 36538 leaves 2181048 lists 1270 clips 12 inserts 97 chords 922499 dropped
+[retry  5/15] M10_9  PASS    3.90s rc=0 PASS 49597 leaves 2525535 lists 1308 clips 13 inserts 64 chords 1019777 dropped
+[retry  6/15] M8_15  PASS    4.73s rc=0 PASS 53352 leaves 3063062 lists 11279 clips 338 inserts 74 chords 1115152 dropped
+[retry  7/15] 10_-3  PASS    4.45s rc=0 PASS 43023 leaves 2673512 lists 0 clips 0 inserts 0 chords 954755 dropped
+[retry  8/15] M8_9   PASS    7.95s rc=0 PASS 70151 leaves 5199290 lists 8644 clips 146 inserts 600 chords 1641191 dropped
+[retry  9/15] 8_3    PASS   21.29s rc=0 PASS 71275 leaves 12090927 lists 7691 clips 59 inserts 1616 chords 4372037 dropped
+[retry 10/15] w4_-3  PASS   44.04s rc=0 PASS 110456 leaves 24086604 lists 18332 clips 336 inserts 2912 chords 8068693 dropped
+[retry 11/15] j1a    PASS  416.38s rc=0 PASS 233438 leaves 203702260 lists 162888 clips 8336 inserts 7442 chords 79625563 dropped
+[retry 12/15] n2_-3  PASS  621.36s rc=0 PASS 492712 leaves 322624792 lists 284537 clips 11610 inserts 20533 chords 108425508 dropped
+[retry 13/15] W1     FAIL  651.56s rc=3 END sec 648.02 base 386912 pending 256019 open 62 adaptive visits 868751 LP 16800201 row 195690 tight 287026 split 164143 noinner 3048 paths 221830/1142370 intervals 35443801 poses 13818799 maxdepth 72
+[retry 14/15] D-2    FAIL 1187.96s rc=3 END sec 1182.51 base 410962 pending 246453 open 2 adaptive visits 1018802 LP 30247338 row 193115 tight 331405 split 220483 noinner 2445 paths 273796/1520480 intervals 58127574 poses 24128387 maxdepth 29
+[retry 15/15] B-1    FAIL 1784.51s rc=3 END sec 1777.90 base 761753 pending 443016 open 1 adaptive visits 1741676 LP 47594531 row 358685 tight 566556 split 366054 noinner 4356 paths 450380/2491420 intervals 92077043 poses 37956903 maxdepth 32
+=== RETRY COMPLETE: 12/15 PASSED in 1809.74s (failed: ['W1', 'D-2', 'B-1']) ===
