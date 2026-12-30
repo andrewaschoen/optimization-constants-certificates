@@ -1,0 +1,7 @@
+=== Negative control: W1 at the impossible threshold T=300000 (must NOT pass) ===
+[T=300000] W1    FAIL    0.18s rc=3 Reject line 303 after 0 leaves at -1
+=== 13A T=300000 DONE: 0/1 PASSED in 0.2s (failed=['W1']) ===
+NEGATIVE CONTROL REJECTED AS EXPECTED
+=== Positive replay: W1 at T=244510 (about 6 minutes on one core) ===
+[T=244510] W1    FAIL  452.39s rc=3 END sec 451.88 base 386912 pending 253241 open 1 adaptive visits 715506 LP 12169754 row 180551 tight 252095 split 105122 noinner 2799 paths 177737/1389569 intervals 21604834 poses 9115708 maxdepth 140
+=== 13A T=244510 DONE: 0/1 PASSED in 452.4s (failed=['W1']) ===

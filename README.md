@@ -32,3 +32,10 @@ Supporting proof notes, sources, and verification programs for unverified (`*`) 
 ## Disclosure
 
 Andrew Adams Schoen directed the research and requested independent checks and submission. AI systems (OpenAI Codex for research/drafts/code, and a second AI system for independent replay of the certificates) produced and replayed these artifacts. No human has independently verified the mathematical proofs or code.
+
+## Additions, 29 Dec 2026 (later)
+
+- **`111a/`** — Maximum number of triangulations of a planar point set: lower bound $C_{111} > 908309658009/100000000000 = 9.08309658009$ (twin-$K_{45}$ Koch chain, zero-float Python verifier, 10/10 planted-error negative controls rejected). Replay: `cd 111a && shasum -a 256 -c SHA256SUMS && sh replay.sh` (about 3 minutes).
+- **`13a/lower_244500/`** — Moser's convex worm cover, no reflections: lower bound $C_{13a} > 0.244500$. Uses the `adaptive.h` loop change described in its `PROOF_NOTE.md`, and must be built with `build.sh` (`clang++ -O3 -std=c++17`, no sanitizers). Replay: `cd 13a/lower_244500 && shasum -a 256 -c SHA256SUMS && sh replay.sh` (about 5 minutes). An earlier recorded PASS of W1 at 244510 did not reproduce; see the proof note.
+- **`22a/upper_dx7/`** — Tight knot constant: upper bound $C_{22a} < 8.5688308165463$ (exact-rational remainder post-check). Replay: `cd 22a/upper_dx7 && shasum -a 256 -c SHA256SUMS && sh replay.sh`.
+- **`22b/upper_k48/`** — Tight alternating knot constant: upper bound $C_{22b} \le 7838413089272593/2^{50} < 6.961909350587$ (48 Fourier modes, twist 387/25). Replay: `cd 22b/upper_k48 && shasum -a 256 -c SHA256SUMS && sh replay.sh`.

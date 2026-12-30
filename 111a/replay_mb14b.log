@@ -1,0 +1,22 @@
+=== Constant 111a LB Zero-Float Verifier (Twin-K_45) ===
+[PASS] Stage 1: Self-AST audit (0 floats, 0 asserts, 0 math imports, 0 '/' divisions)
+[PASS] Stage 2: Certificate loaded (target 908309658009/100000000000 = 9.08309658009 > 908309654548/100000000000)
+[PASS] Stage 3: Exact K_0..K_8 literal [RW2023] DP == 1D formula == LB + lossy-mode dominance (23 ms)
+[PASS] Stage 4: Spot-check cross-validation of analytic binomial bounds across F_bits=[48, 52] (0 ms)
+[PASS] Stage 5: Twin-K_45 (m = 2^45 = 35184372088832) certified (145705 ms)
+       Positive control: Twin-K_21 witness reproduces > 9083095/1000000 (9.083095)
+       Certified bound: C_111 > 908309658009/100000000000 = 9.08309658009
+       Certified 13-digit lower bound: 9.0830965800938
+       Strict margin vs [RW2023] (9.083095): +3461/100000000000
+[PASS] Stage 6: Planted-error negative controls 10/10 rejected (31 ms)
+       [REJECTED] NC1_overtight_target: returned False
+       [REJECTED] NC2_broken_dp_transition: broken DP transition caught by 1D identity
+       [REJECTED] NC3_negative_coefficient: all entries of c must be nonnegative int
+       [REJECTED] NC4_bad_block_divisibility: d must divide n
+       [REJECTED] NC5_k21_cannot_reach_new_record: returned False
+       [REJECTED] NC6_hoeffding_invalid_domain: g_hoeffding_int requires l > u >= 1
+       [REJECTED] NC7_underestimated_G_bound: Left-band lemma failed dominance at l=0, u=2, F=36
+       [REJECTED] NC8_kronecker_lane_overflow: Kronecker lane overflow: value >= 2^64
+       [REJECTED] NC9_coarsen_max_violates_exact_lb: Lower-bound invariant violated at u=0: state exceeds exact A[u]
+       [REJECTED] NC10_tampered_certificate_digest: polynomial SHA-256 mismatch at s=8
+=== ALL CHECKS PASSED (total 146026 ms) ===

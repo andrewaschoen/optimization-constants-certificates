@@ -1,0 +1,1546 @@
+{
+  "threshold": 244550,
+  "total": 111,
+  "passed": 94,
+  "failed": 17,
+  "elapsed_total": 1818.61,
+  "failed_keys": [
+    "M8_9",
+    "12_9",
+    "M10_15",
+    "10_-3",
+    "D-2",
+    "n2_-3",
+    "w4_-3",
+    "j1a",
+    "W1",
+    "12_15",
+    "M8_15",
+    "10_3",
+    "M10_9",
+    "8_3",
+    "B-1",
+    "B0",
+    "8_-3"
+  ],
+  "results": [
+    {
+      "key": "0_-15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 24.41,
+      "sha256_raw": "b32d94c2fd63a8dee4647cf6f1e6071312406b392c38b83319b5eef815cce655",
+      "tail": [
+        "END sec 24.28 base 204235 pending 125781 open 0 adaptive visits 248563 LP 1402532 row 92743 tight 99326 split 11728 noinner 239 paths 44766/104424 intervals 3242599 poses 1108527 maxdepth 27",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 204235 leaves 17454805 lists 69403 clips 3498 inserts 5519 chords 4902595 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "0_-21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 28.36,
+      "sha256_raw": "d322860a6bbe09274ee191c091d4389151058c159b2cce697a6a59f77a0efecf",
+      "tail": [
+        "END sec 28.19 base 275187 pending 171119 open 0 adaptive visits 264907 LP 1980847 row 77456 tight 82924 split 5432 noinner 1115 paths 99095/122089 intervals 6098847 poses 1701923 maxdepth 15",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 275187 leaves 21201259 lists 145842 clips 17058 inserts 1668 chords 4306741 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "0_-27",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "98b57e4eec3db91c3693b6f792753e54dff2c87f4624488e137913092e461305",
+      "tail": [
+        "END sec 0.03 base 12913 pending 825 open 0 adaptive visits 1097 LP 1097 row 825 tight 272 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 12913 leaves 32671 lists 0 clips 0 inserts 0 chords 1664 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "0_15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 23.19,
+      "sha256_raw": "5559e107fe89d7ed3a3cccf122dced47c0c3a99062f5a8a20ee086b4b53defca",
+      "tail": [
+        "END sec 23.05 base 201227 pending 117583 open 0 adaptive visits 192120 LP 1643304 row 69002 tight 64477 split 5030 noinner 2193 paths 53611/69319 intervals 4464848 poses 1432161 maxdepth 14",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 201227 leaves 18289417 lists 107579 clips 15267 inserts 1154 chords 3805996 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "0_21",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "92736cb7ecc8f2e7a75533badde1950873977cdcc4991a6d78f8669a59fb02d0",
+      "tail": [
+        "END sec 0.02 base 10793 pending 619 open 0 adaptive visits 821 LP 821 row 619 tight 202 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 10793 leaves 27116 lists 0 clips 0 inserts 0 chords 1396 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "10_-15",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.15,
+      "sha256_raw": "4719c9de8b614ec2c2c27ef0a7619b1630f7b420df4c0c2be6e35d543d733861",
+      "tail": [
+        "END sec 0.14 base 39904 pending 6734 open 0 adaptive visits 9401 LP 10206 row 6754 tight 2619 split 24 noinner 0 paths 4/118 intervals 1204 poses 653 maxdepth 7",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 39904 leaves 175577 lists 0 clips 0 inserts 0 chords 25670 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "10_-21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.09,
+      "sha256_raw": "176421492ba0f59f720e98d518fa9c6b732ffae8076a649e62dc25ef628bbba1",
+      "tail": [
+        "END sec 0.09 base 30506 pending 4286 open 0 adaptive visits 5816 LP 5862 row 4294 tight 1514 split 8 noinner 1 paths 0/28 intervals 61 poses 46 maxdepth 6",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 30506 leaves 111738 lists 0 clips 0 inserts 0 chords 12397 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "10_-27",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.04,
+      "sha256_raw": "feb372fe24bc9717fc796cca6c1bb984dca7cf2c5e9d012973f601a32a97f2bf",
+      "tail": [
+        "END sec 0.03 base 16025 pending 1159 open 0 adaptive visits 1582 LP 1582 row 1159 tight 423 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 16025 leaves 43056 lists 0 clips 0 inserts 0 chords 2214 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "10_-3",
+      "letter": "A",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 244.49,
+      "sha256_raw": "c2c8372e41dc758ec3a0a22e345152f3ceed2b91aca9f058947f5a9e1d51c970",
+      "tail": [
+        "END sec 242.88 base 43023 pending 9069 open 764 adaptive visits 726682 LP 12982137 row 19450 tight 77323 split 331076 noinner 0 paths 298069/2634422 intervals 30332541 poses 10458445 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 43023 leaves at -1\n"
+    },
+    {
+      "key": "10_-9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 3.9,
+      "sha256_raw": "a582d106c3d99b05fce44c6ed03cce1842a55c602f7ea4f5ab6ffdd6830fdcad",
+      "tail": [
+        "END sec 3.88 base 40832 pending 7065 open 0 adaptive visits 16163 LP 181077 row 7855 tight 4630 split 2234 noinner 0 paths 1444/15762 intervals 338510 poses 144107 maxdepth 30",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 40832 leaves 2749123 lists 0 clips 0 inserts 0 chords 1023883 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "10_21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.02,
+      "sha256_raw": "63d6f831e3aa784b2dfc6a71d809267f7240b68828cdd83191f85f0d178e3aba",
+      "tail": [
+        "END sec 0.02 base 8246 pending 352 open 0 adaptive visits 471 LP 471 row 352 tight 119 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 8246 leaves 18943 lists 0 clips 0 inserts 0 chords 926 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "10_3",
+      "letter": "B",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 23.77,
+      "sha256_raw": "a86c8c6eb57ddc073c1fb0cca12c07e99d6cbe87e334741fd12c47458edd9085",
+      "tail": [
+        "END sec 23.67 base 40869 pending 8495 open 282 adaptive visits 112049 LP 1521681 row 11851 tight 20795 split 46583 noinner 2 paths 32538/354325 intervals 3558850 poses 1307358 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 40869 leaves at -1\n"
+    },
+    {
+      "key": "12_-15",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.12,
+      "sha256_raw": "7dd50f1a7278cf346bdeee948d51c624c8c02ebeb3fdee610d028e3d0d239ebf",
+      "tail": [
+        "END sec 0.12 base 39044 pending 5708 open 0 adaptive visits 7883 LP 7883 row 5708 tight 2175 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 3",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 39044 leaves 145386 lists 0 clips 0 inserts 0 chords 17471 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "12_-21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.09,
+      "sha256_raw": "834fd0bfd432f61de0243bc8a2d00b2b500d7946daa76d1ba178b6b48effa999",
+      "tail": [
+        "END sec 0.08 base 29694 pending 3932 open 0 adaptive visits 5329 LP 5329 row 3933 tight 1395 split 1 noinner 1 paths 0/0 intervals 0 poses 0 maxdepth 3",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 29694 leaves 105899 lists 0 clips 0 inserts 0 chords 11486 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "12_-27",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.04,
+      "sha256_raw": "ad92e12f6ed2c8b049ac9ef8bbb1451a151dbfaee1836164f638318ed29ed2a1",
+      "tail": [
+        "END sec 0.03 base 15530 pending 1180 open 0 adaptive visits 1582 LP 1582 row 1180 tight 402 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 15530 leaves 42862 lists 0 clips 0 inserts 0 chords 2504 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "12_-3",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.13,
+      "sha256_raw": "235a1345310b4a97d4bb55cf9a9e7f220bafe979ad4fb88ca6fdf43a6ccf2acd",
+      "tail": [
+        "END sec 0.12 base 38293 pending 5535 open 0 adaptive visits 7878 LP 8117 row 5594 tight 2225 split 59 noinner 4 paths 0/224 intervals 236 poses 230 maxdepth 11",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 38293 leaves 146656 lists 0 clips 0 inserts 0 chords 20931 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "12_-9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.12,
+      "sha256_raw": "6e8012178cd54c994fb5e845e58f48e69b5f07d98ad34614a8517e25c928c0d5",
+      "tail": [
+        "END sec 0.12 base 38194 pending 5436 open 0 adaptive visits 7538 LP 7730 row 5446 tight 2080 split 11 noinner 0 paths 1/56 intervals 290 poses 169 maxdepth 7",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 38194 leaves 142149 lists 0 clips 0 inserts 0 chords 18506 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "12_15",
+      "letter": "B",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 0.19,
+      "sha256_raw": "fc110507c92bad0a5f32953c936dc729612d917140a1a366e2c42e57b4f7b36e",
+      "tail": [
+        "END sec 0.18 base 21867 pending 3234 open 12 adaptive visits 5638 LP 9433 row 3378 tight 1588 split 660 noinner 0 paths 0/3746 intervals 3833 poses 3790 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 21867 leaves at -1\n"
+    },
+    {
+      "key": "12_21",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.02,
+      "sha256_raw": "699c7b5055ac86d5e497ae00414a993dc32392f3906b9ab61009731507403494",
+      "tail": [
+        "END sec 0.01 base 7970 pending 301 open 0 adaptive visits 391 LP 391 row 301 tight 90 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 7970 leaves 17876 lists 0 clips 0 inserts 0 chords 799 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "12_3",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.12,
+      "sha256_raw": "d783529e293884d8df4b77a8be928f78f0fce4c9a3160f8918a191ba07090b41",
+      "tail": [
+        "END sec 0.12 base 36649 pending 5835 open 0 adaptive visits 8261 LP 8463 row 5883 tight 2330 split 48 noinner 1 paths 0/188 intervals 200 poses 194 maxdepth 9",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 36649 leaves 149301 lists 0 clips 0 inserts 0 chords 23384 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "12_9",
+      "letter": "A",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 0.24,
+      "sha256_raw": "ac5a3948fa6d7e341357123c6e628ff3b777cc7fe9aaddfbf0fd4445a9173def",
+      "tail": [
+        "END sec 0.23 base 35201 pending 7060 open 7 adaptive visits 10987 LP 13758 row 7290 tight 3193 split 496 noinner 1 paths 1/2665 intervals 2861 poses 2751 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 35201 leaves at -1\n"
+    },
+    {
+      "key": "14_-15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.1,
+      "sha256_raw": "7cd577c4a649365fe9e6eee00ee157a35411f87356be8b336fc04f65466c26cd",
+      "tail": [
+        "END sec 0.09 base 38028 pending 5075 open 0 adaptive visits 5984 LP 5984 row 5075 tight 909 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 2",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 38028 leaves 121004 lists 0 clips 0 inserts 0 chords 7811 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "14_-21",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.07,
+      "sha256_raw": "d7fce80da3e919e6e24f419d2149f3ddcb8f6f9e0c996f54b5ce17236924ee28",
+      "tail": [
+        "END sec 0.06 base 27830 pending 3518 open 0 adaptive visits 4128 LP 4132 row 3519 tight 608 split 1 noinner 0 paths 0/4 intervals 4 poses 4 maxdepth 2",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 27830 leaves 87527 lists 0 clips 0 inserts 0 chords 4930 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "14_-27",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "3507f8a992dd90b3e3e82f63f43ba9023ae0bf18bb84cf99ed59acbaf3e48cf7",
+      "tail": [
+        "END sec 0.03 base 16370 pending 1231 open 0 adaptive visits 1411 LP 1411 row 1231 tight 180 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 16370 leaves 41797 lists 0 clips 0 inserts 0 chords 1017 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "14_-3",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.08,
+      "sha256_raw": "5a1c172f1654eb4807707268f0f0f020fc43ab9459a9db04262e9c1d70957571",
+      "tail": [
+        "END sec 0.07 base 35894 pending 4445 open 0 adaptive visits 5142 LP 5150 row 4447 tight 693 split 2 noinner 0 paths 0/8 intervals 8 poses 8 maxdepth 2",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 35894 leaves 106373 lists 0 clips 0 inserts 0 chords 5872 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "14_-9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.09,
+      "sha256_raw": "f9b84786f8f38bcc565442f1485ce9541882f44f4f53f3d47f5df2202bbb1272",
+      "tail": [
+        "END sec 0.08 base 37870 pending 4758 open 0 adaptive visits 5434 LP 5447 row 4761 tight 670 split 3 noinner 0 paths 0/12 intervals 12 poses 12 maxdepth 5",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 37870 leaves 113517 lists 0 clips 0 inserts 0 chords 5925 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "14_15",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.05,
+      "sha256_raw": "0959d1f411cb7aed71b3d24225d536f58f42a2e3ff72cf3e5b9ce7506dafa9fe",
+      "tail": [
+        "END sec 0.04 base 18205 pending 1888 open 0 adaptive visits 2228 LP 2228 row 1888 tight 340 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 2",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 18205 leaves 51866 lists 0 clips 0 inserts 0 chords 3579 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "14_21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.02,
+      "sha256_raw": "31381534163b52069c386131c14d2068518f0d624867302d9a7ba7c7c0fc684d",
+      "tail": [
+        "END sec 0.01 base 7968 pending 317 open 0 adaptive visits 356 LP 356 row 317 tight 39 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 7968 leaves 16862 lists 0 clips 0 inserts 0 chords 301 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "14_3",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.07,
+      "sha256_raw": "c8e3d89144fed335d0b5ff469c032dec064553672077f91b983b06bc2a6ea22c",
+      "tail": [
+        "END sec 0.07 base 32859 pending 4359 open 0 adaptive visits 5055 LP 5060 row 4360 tight 694 split 1 noinner 0 paths 0/4 intervals 4 poses 4 maxdepth 2",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 32859 leaves 101577 lists 0 clips 0 inserts 0 chords 6283 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "14_9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.08,
+      "sha256_raw": "3bc86da9631479606195811e567652251ccb05a716cdded105463966649b8227",
+      "tail": [
+        "END sec 0.07 base 29438 pending 4450 open 0 adaptive visits 5303 LP 5335 row 4458 tight 837 split 8 noinner 0 paths 0/32 intervals 32 poses 32 maxdepth 8",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 29438 leaves 99965 lists 0 clips 0 inserts 0 chords 8583 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "16_-15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.05,
+      "sha256_raw": "29a378ac1f0dfff8c29eead3123f88d054f5da180748ee9407e4eaa3b1c867a0",
+      "tail": [
+        "END sec 0.05 base 35482 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 35482 leaves 80971 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "16_-21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.04,
+      "sha256_raw": "3c194553685afd061b51b1815261280671596f9df4be847f94e6b3b584619193",
+      "tail": [
+        "END sec 0.04 base 27544 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 27544 leaves 63329 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "16_-27",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "99ba1847a82e6df4928c471b1fe0750fd992bc36a2a963670eee8de3f67c50ca",
+      "tail": [
+        "END sec 0.02 base 15867 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 15867 leaves 33641 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "16_-3",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.05,
+      "sha256_raw": "79fc5db44172e94ee66bd730dc094fdb926308d6f1c114deaa4ca3a999b6cb8d",
+      "tail": [
+        "END sec 0.05 base 34640 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 34640 leaves 75098 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "16_-9",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.06,
+      "sha256_raw": "b049dee0fd4ed0edd5daa80f81bf7cc37b8045cdcd6a30b2a9633e44d4d35a30",
+      "tail": [
+        "END sec 0.05 base 37267 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 37267 leaves 82823 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "16_15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "071df6f4d7098aa702dc4d7ab5fbd14036ab17d64aa2d91c216dc512b55d3467",
+      "tail": [
+        "END sec 0.02 base 17116 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 17116 leaves 35766 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "16_21",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.02,
+      "sha256_raw": "5fc9c844aa12c0ed290e38d3be702dcb40f5890dc8edf5b3c103162f90192fab",
+      "tail": [
+        "END sec 0.01 base 7812 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 7812 leaves 14856 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "16_3",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.05,
+      "sha256_raw": "0475167e90562adce0fdee0cddde995c1cd9429b7567c7fd333cee068014d29e",
+      "tail": [
+        "END sec 0.04 base 31442 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 31442 leaves 68372 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "16_9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.04,
+      "sha256_raw": "af46f7adbbb008c0ec5072d53e867db32bba2f3eeb5c87dba1fda1c117ab5586",
+      "tail": [
+        "END sec 0.04 base 26159 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 26159 leaves 57864 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "18_-15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.05,
+      "sha256_raw": "6edcde448742ca6ce88117d88a2e0293d44749b2d4d24b4cfd9968d8d99e15b7",
+      "tail": [
+        "END sec 0.05 base 33304 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 33304 leaves 75320 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "18_-21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.05,
+      "sha256_raw": "2abd4192c840634255cdd5d87481d764b5f22f7611b2246ff8a8890731e8182b",
+      "tail": [
+        "END sec 0.04 base 26706 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 26706 leaves 61160 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "18_-27",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "145a5da8ece8b81addc5bdf987b8d82ab27da013b7252b15a982355fc189e807",
+      "tail": [
+        "END sec 0.02 base 16365 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 16365 leaves 35336 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "18_-3",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.05,
+      "sha256_raw": "4cd7c258d68d59624fd57a412eec7d485b2885eedaa92424ebdd66c17b98b1fe",
+      "tail": [
+        "END sec 0.04 base 32231 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 32231 leaves 69303 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "18_-9",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.06,
+      "sha256_raw": "f27565ad9f60d70b342a0edd05820e17f1579710f0891132146cb641335cf4f9",
+      "tail": [
+        "END sec 0.05 base 36255 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 36255 leaves 79184 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "18_15",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "7d803469ccb7f01597f61ad0f11b46ef1c7b3bb34fea3bfde180ce6e56dba4ad",
+      "tail": [
+        "END sec 0.02 base 15060 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 15060 leaves 30400 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "18_21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.02,
+      "sha256_raw": "ee8a54bb7cbf5038c9de7c5a3bfa5233a96a6f3001e26294b5516f60e236d1e0",
+      "tail": [
+        "END sec 0.01 base 7478 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 7478 leaves 14112 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "18_3",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.05,
+      "sha256_raw": "edd48eb489b6457720cc71c3a6e8294b7e8eeea7377883a43a49689de22b49d2",
+      "tail": [
+        "END sec 0.04 base 29815 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 29815 leaves 63848 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "18_9",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.04,
+      "sha256_raw": "1a120ae7c2fff35ba3ad3ca768d6de323ae239bc2dd14758dcec1ca584745407",
+      "tail": [
+        "END sec 0.04 base 24351 pending 0 open 0 adaptive visits 0 LP 0 row 0 tight 0 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 0",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 24351 leaves 52910 lists 0 clips 0 inserts 0 chords 0 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "2_-15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 31.54,
+      "sha256_raw": "b7b913c6d63716c05a630a53d8a1ec5ee77f22a09a59c3c23e88ee28cce01ff0",
+      "tail": [
+        "END sec 31.39 base 295617 pending 182890 open 0 adaptive visits 305342 LP 2315831 row 96357 tight 106302 split 8075 noinner 609 paths 94608/133545 intervals 6533064 poses 1978293 maxdepth 18",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 295617 leaves 23697497 lists 127202 clips 10806 inserts 1037 chords 5389191 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "2_-21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 24.88,
+      "sha256_raw": "932c4311e6dd78fdadc390f5b2819952b5587816dc2e5c29f31b0b99b9d6f692",
+      "tail": [
+        "END sec 24.70 base 278436 pending 150423 open 0 adaptive visits 240918 LP 1734857 row 86070 tight 76967 split 6764 noinner 1649 paths 71117/97637 intervals 5083733 poses 1479926 maxdepth 13",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 278436 leaves 19245623 lists 188064 clips 9601 inserts 4352 chords 3829329 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "2_-27",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "a212df52f57eccb354205db19913010c75feaa4c34807f3a7c26e7989c3f7c41",
+      "tail": [
+        "END sec 0.02 base 13119 pending 819 open 0 adaptive visits 1112 LP 1112 row 819 tight 293 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 13119 leaves 32656 lists 0 clips 0 inserts 0 chords 1488 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "2_15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 10.76,
+      "sha256_raw": "e1968faeeb63f1ff4d50d0f1d45a239e4f2d780dfe5672eac19ccff4319eaebd",
+      "tail": [
+        "END sec 10.70 base 94866 pending 54276 open 0 adaptive visits 93204 LP 684375 row 32796 tight 33960 split 2484 noinner 76 paths 23964/37011 intervals 1870353 poses 574052 maxdepth 13",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 94866 leaves 8509581 lists 24825 clips 1964 inserts 2501 chords 2798939 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "2_21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "457e7f963dcb85abcd4de6f097a7d6215846a633536055c325ef5f5583d3a53b",
+      "tail": [
+        "END sec 0.02 base 10198 pending 634 open 0 adaptive visits 846 LP 846 row 634 tight 212 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 10198 leaves 26113 lists 0 clips 0 inserts 0 chords 1460 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "4_-15",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 9.01,
+      "sha256_raw": "3cb81512d02dd22b4d5f6da8312749bdd413e8760cb3833cd4def7ec3d2538ab",
+      "tail": [
+        "END sec 8.90 base 86576 pending 42747 open 0 adaptive visits 74882 LP 719496 row 23181 tight 29281 split 1427 noinner 2 paths 20993/28995 intervals 1816236 poses 627619 maxdepth 12",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 86576 leaves 7080969 lists 1289 clips 111 inserts 33 chords 1502028 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "4_-21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 3.09,
+      "sha256_raw": "c5b94a873ee43d858e8ecd497294269515a1d8828d27bfcab8140dae24b4f94d",
+      "tail": [
+        "END sec 3.07 base 52137 pending 19684 open 0 adaptive visits 32120 LP 261087 row 11674 tight 11732 split 352 noinner 8 paths 8362/10498 intervals 671313 poses 224714 maxdepth 10",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 52137 leaves 2508274 lists 2398 clips 306 inserts 3 chords 431935 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "4_-27",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "e0bdb0c29ae2836e97c9d307086ec8e251056ffbbc938c9d6ffb68b583c7df94",
+      "tail": [
+        "END sec 0.03 base 14983 pending 1016 open 0 adaptive visits 1362 LP 1362 row 1016 tight 346 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 14983 leaves 38914 lists 0 clips 0 inserts 0 chords 1853 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "4_15",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 13.71,
+      "sha256_raw": "a5dd7c65f24f255a885c6286f961949c2927a2c06efc1619806ee2d776f68ee1",
+      "tail": [
+        "END sec 13.62 base 79282 pending 46215 open 0 adaptive visits 86420 LP 938170 row 27859 tight 31683 split 4261 noinner 81 paths 22617/45143 intervals 2230095 poses 820616 maxdepth 13",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 79282 leaves 11038219 lists 8646 clips 700 inserts 250 chords 3516889 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "4_21",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.02,
+      "sha256_raw": "258fbb75bfec67193e1f3ed31d29bdcbee8877d4754bb605c65e969cdcec33b8",
+      "tail": [
+        "END sec 0.02 base 9544 pending 531 open 0 adaptive visits 697 LP 697 row 531 tight 166 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 9544 leaves 23781 lists 0 clips 0 inserts 0 chords 1197 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "6_-15",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 1.18,
+      "sha256_raw": "bc34bd95267dd3e88679f4b4deb2b0fb9a4eceada5f77127103463d713526c9a",
+      "tail": [
+        "END sec 1.01 base 48348 pending 11979 open 0 adaptive visits 18930 LP 64580 row 11505 tight 6467 split 242 noinner 0 paths 716/2020 intervals 101560 poses 42412 maxdepth 9",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 48348 leaves 910296 lists 35 clips 4 inserts 0 chords 240899 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "6_-21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.21,
+      "sha256_raw": "8cb8cc2c0cd6cc6ff1a4ed81f8e1bc00f1f3826c0eb24edb78f3d7e877798492",
+      "tail": [
+        "END sec 0.21 base 34638 pending 6434 open 0 adaptive visits 9678 LP 14991 row 6495 tight 3004 split 120 noinner 0 paths 59/655 intervals 10602 poses 4962 maxdepth 9",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 34638 leaves 228169 lists 0 clips 0 inserts 0 chords 42791 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "6_-27",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.04,
+      "sha256_raw": "a51e001977cdd26f3d701b948636d5efd2066b508b722d75effd3dac2a084c10",
+      "tail": [
+        "END sec 0.03 base 15267 pending 1099 open 0 adaptive visits 1455 LP 1455 row 1099 tight 356 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 15267 leaves 40445 lists 0 clips 0 inserts 0 chords 2082 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "6_-9",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 11.29,
+      "sha256_raw": "a0d00526d75e7e59f04c319b32cdfa41eaff41e1bcbb99b75bf6b42b6db0b4b2",
+      "tail": [
+        "END sec 11.23 base 65647 pending 28066 open 0 adaptive visits 52974 LP 663701 row 17402 tight 19656 split 2626 noinner 24 paths 13290/27875 intervals 1606850 poses 579985 maxdepth 15",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 65647 leaves 7877300 lists 5439 clips 25 inserts 2183 chords 2238529 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "6_15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 12.48,
+      "sha256_raw": "c851756aadb23b1b432232954e6ef80049bda375c39e68bcb8bc62ccd38dc949",
+      "tail": [
+        "END sec 12.42 base 68898 pending 39748 open 0 adaptive visits 76324 LP 735852 row 24163 tight 28678 split 3949 noinner 57 paths 19534/40518 intervals 1906449 poses 630965 maxdepth 17",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 68898 leaves 9586673 lists 9111 clips 160 inserts 2842 chords 3172122 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "6_21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.03,
+      "sha256_raw": "9479130406bca6de8ddfac02f0cc33dceddfd2b646c8bbff91dccf491f140135",
+      "tail": [
+        "END sec 0.02 base 9204 pending 476 open 0 adaptive visits 663 LP 663 row 476 tight 187 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 9204 leaves 22426 lists 0 clips 0 inserts 0 chords 1154 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "6_9",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 170.5,
+      "sha256_raw": "53dbc2fa08ddbd1566d4aadebfb0c67d740af9ece54902d1bb38e26a8ae55873",
+      "tail": [
+        "END sec 169.42 base 494719 pending 385761 open 0 adaptive visits 742052 LP 10272585 row 146553 tight 246031 split 55130 noinner 2990 paths 294338/576420 intervals 29633659 poses 9432751 maxdepth 16",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 494719 leaves 110095026 lists 333025 clips 4687 inserts 75260 chords 28569036 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "8_-15",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.25,
+      "sha256_raw": "4d198f0a9d350b454427edc72dd8d5b1f09b44e0988a01e80362936f696f9462",
+      "tail": [
+        "END sec 0.25 base 44043 pending 8498 open 0 adaptive visits 12184 LP 16490 row 8520 tight 3580 split 53 noinner 0 paths 31/311 intervals 7310 poses 3679 maxdepth 7",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 44043 leaves 272015 lists 0 clips 0 inserts 0 chords 57142 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "8_-21",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.11,
+      "sha256_raw": "85b3ea36ad16de1055d025cca92e78444865df3bd7dc73beaeb0b0517db702ce",
+      "tail": [
+        "END sec 0.10 base 32545 pending 5059 open 0 adaptive visits 7035 LP 7121 row 5069 tight 1956 split 10 noinner 1 paths 0/36 intervals 102 poses 77 maxdepth 7",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 32545 leaves 125369 lists 0 clips 0 inserts 0 chords 13962 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "8_-27",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.04,
+      "sha256_raw": "c93480e5517c28cf99dafa7a032c478c914f390ad6cd8370f1b808fb456cf34b",
+      "tail": [
+        "END sec 0.03 base 15907 pending 1125 open 0 adaptive visits 1508 LP 1508 row 1125 tight 383 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 15907 leaves 42255 lists 0 clips 0 inserts 0 chords 2209 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "8_-3",
+      "letter": "A",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 1610.69,
+      "sha256_raw": "cf37aab8d4ecda3689b124ed9a2a0f52519c4bea91da5c16cdc111bb0cfb0a29",
+      "tail": [
+        "END sec 1603.49 base 93148 pending 52444 open 7704 adaptive visits 5647328 LP 89257367 row 92378 tight 507358 split 2676299 noinner 50 paths 2363588/21186238 intervals 208289009 poses 70257149 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 93148 leaves at -1\n"
+    },
+    {
+      "key": "8_-9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 9.68,
+      "sha256_raw": "53478ca238547c16b744ab9e5fe312c435f0be941987c14ba3ad77d2541111be",
+      "tail": [
+        "END sec 9.63 base 47866 pending 11880 open 0 adaptive visits 28111 LP 479608 row 11384 tight 9217 split 3507 noinner 0 paths 4003/23597 intervals 894619 poses 399353 maxdepth 30",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 47866 leaves 7591234 lists 424 clips 3 inserts 81 chords 2838999 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "8_21",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 0.02,
+      "sha256_raw": "ef71ef39c7360f293262a57b3941d9ca21b950eff43d02fffc4ef6baf76ebb98",
+      "tail": [
+        "END sec 0.02 base 8913 pending 483 open 0 adaptive visits 644 LP 644 row 483 tight 161 split 0 noinner 0 paths 0/0 intervals 0 poses 0 maxdepth 1",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 8913 leaves 21523 lists 0 clips 0 inserts 0 chords 1133 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "8_3",
+      "letter": "B",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 258.91,
+      "sha256_raw": "c3b29606e9036fd46a21407de567014028b78946e5ee38088938c39710f89fa0",
+      "tail": [
+        "END sec 257.88 base 71275 pending 33583 open 13103 adaptive visits 1647993 LP 16322147 row 58822 tight 277219 split 963612 noinner 13 paths 335237/6877470 intervals 29997639 poses 12976440 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 71275 leaves at -1\n"
+    },
+    {
+      "key": "B-1",
+      "letter": "A",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 1507.4,
+      "sha256_raw": "0790e553a4862e68e56380f9cf4e219c21e427ad573fcdc54c0a621656531a58",
+      "tail": [
+        "END sec 1500.42 base 761753 pending 443016 open 1 adaptive visits 1735572 LP 44646980 row 358750 tight 565128 split 363718 noinner 4356 paths 447975/2472422 intervals 86088776 poses 35500094 maxdepth 29"
+      ],
+      "stderr": "Reject line 96 after 761753 leaves at -1\n"
+    },
+    {
+      "key": "B0",
+      "letter": "A",
+      "ok": false,
+      "rc": 8,
+      "elapsed": 1809.04,
+      "sha256_raw": "ff7b2f3a57b4c387aeeecb912d44dda3519f07f79ec9212ec698cd575dad67fa",
+      "tail": [],
+      "stderr": ""
+    },
+    {
+      "key": "D-2",
+      "letter": "A",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 1028.44,
+      "sha256_raw": "b443c0ac673b624de45e1afd0efcef4d823d9e380da82accfd579d1b4cddd471",
+      "tail": [
+        "END sec 1022.94 base 410962 pending 246453 open 2 adaptive visits 1036026 LP 29264856 row 194849 tight 335444 split 227071 noinner 2445 paths 278659/1558922 intervals 56909322 poses 23463456 maxdepth 29"
+      ],
+      "stderr": "Reject line 96 after 410962 leaves at -1\n"
+    },
+    {
+      "key": "D-3",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 494.14,
+      "sha256_raw": "c307b6476e26f0b5830fba08c4ed8f7cc539bd3d5221f7d4dda9dbfbaceb3fd9",
+      "tail": [
+        "END sec 491.19 base 148592 pending 94838 open 0 adaptive visits 496678 LP 14292008 row 94751 tight 175434 split 113203 noinner 617 paths 113290/754192 intervals 27028280 poses 11407669 maxdepth 26",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 148592 leaves 286914936 lists 68344 clips 2391 inserts 1131 chords 112490355 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "D-4",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 150.96,
+      "sha256_raw": "2eaabe8b8c8aa8f2fb95ef49ea26a425229bf114eb1bd4b4d4129355da32985d",
+      "tail": [
+        "END sec 150.25 base 103595 pending 59521 open 0 adaptive visits 273021 LP 5182106 row 65524 tight 101582 split 55959 noinner 126 paths 49955/362471 intervals 10093638 poses 4164846 maxdepth 23",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 103595 leaves 103253455 lists 38646 clips 1796 inserts 581 chords 42342812 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "D-5",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 99.45,
+      "sha256_raw": "f83d1e2a703e3673e860678577cb9f256ea82e955e54563db39f398a0a6c9f92",
+      "tail": [
+        "END sec 99.04 base 168290 pending 97716 open 0 adaptive visits 277628 LP 3555351 row 79123 tight 101428 split 39242 noinner 832 paths 57835/270928 intervals 7333733 poses 2843461 maxdepth 23",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 168290 leaves 66631032 lists 116901 clips 7259 inserts 1022 chords 27313609 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "D-6",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 24.52,
+      "sha256_raw": "2b0abdffc5a9eb1fbab414ff363abbf72a39986313f877d71a035f773988e323",
+      "tail": [
+        "END sec 24.37 base 185946 pending 102560 open 0 adaptive visits 197300 LP 1146726 row 77654 tight 73296 split 10722 noinner 761 paths 35628/88515 intervals 2692784 poses 878475 maxdepth 20",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 185946 leaves 16416471 lists 142722 clips 6917 inserts 572 chords 4881716 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "D-9",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 24.21,
+      "sha256_raw": "2678c3829b41898d24de3c253917201cb57461132e6f72f5c0e22a6ce4447573",
+      "tail": [
+        "END sec 24.06 base 122583 pending 65250 open 0 adaptive visits 144384 LP 1036224 row 50179 tight 58050 split 10542 noinner 317 paths 25613/80267 intervals 2389040 poses 830729 maxdepth 17",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 122583 leaves 15998185 lists 65601 clips 4563 inserts 1503 chords 5762295 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "D5",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 284.4,
+      "sha256_raw": "2e3d50d84a32a2e5a0fdee653af6167411097a0c4075484c1b5612f64adf36c6",
+      "tail": [
+        "END sec 282.62 base 423617 pending 266598 open 0 adaptive visits 710212 LP 10252401 row 200172 tight 262356 split 90629 noinner 3148 paths 157055/629489 intervals 22771171 poses 8587155 maxdepth 28",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 423617 leaves 184559955 lists 348917 clips 16403 inserts 7141 chords 74765773 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "D6",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 103.86,
+      "sha256_raw": "57ba364b8a1c84abf4cca3b8227cfc558e3070bd13f0da94e980776912cb1bb3",
+      "tail": [
+        "END sec 103.21 base 210352 pending 137724 open 0 adaptive visits 325505 LP 3859706 row 93077 tight 127021 split 30380 noinner 931 paths 75027/233728 intervals 8826684 poses 3174220 maxdepth 19",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 210352 leaves 67586325 lists 105398 clips 3750 inserts 3832 chords 26380820 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "G-7",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 28.81,
+      "sha256_raw": "ce34ac1fc61a76e596f352588c5c1a5e800c883a933e7ef3cf0aa72d7aacb199",
+      "tail": [
+        "END sec 28.56 base 284580 pending 157269 open 0 adaptive visits 284412 LP 1491954 row 111378 tight 101559 split 12792 noinner 1889 paths 58683/116689 intervals 3776008 poses 1131484 maxdepth 20",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 284580 leaves 20899957 lists 259717 clips 16515 inserts 639 chords 6291753 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "G-8",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 39.26,
+      "sha256_raw": "954471df67feb18ae5b07a5e876bfc5b3227b358a5968d5bdf2bd4bfd3b277a9",
+      "tail": [
+        "END sec 39.03 base 507758 pending 253633 open 0 adaptive visits 433112 LP 2295447 row 199349 tight 148823 split 15328 noinner 2977 paths 69612/135071 intervals 5620681 poses 1791685 maxdepth 15",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 507758 leaves 29039718 lists 492905 clips 26120 inserts 1277 chords 7233237 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "G4",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 700.49,
+      "sha256_raw": "e9f739182bae8aa9fec951a3b75c3e620405aad2babdf86cb581759d6979e998",
+      "tail": [
+        "END sec 696.38 base 436705 pending 281281 open 0 adaptive visits 994183 LP 23863318 row 237261 tight 338498 split 187202 noinner 2201 paths 231222/1246943 intervals 50629924 poses 20275943 maxdepth 24",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 436705 leaves 431293863 lists 408667 clips 15136 inserts 4991 chords 174991769 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "G7",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 62.55,
+      "sha256_raw": "e70a55cc4be327551c2d99a54774a78a56f1ee231067a35f1f13c62721de68a1",
+      "tail": [
+        "END sec 62.12 base 265335 pending 178060 open 0 adaptive visits 347514 LP 3225249 row 102016 tight 131540 split 18957 noinner 1075 paths 95001/190446 intervals 8437310 poses 2741174 maxdepth 19",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 265335 leaves 43567378 lists 145000 clips 6167 inserts 9769 chords 13977445 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "G8",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 45.84,
+      "sha256_raw": "315056f61b79e7343a2d86910193b9d7cf2893330345614c998d9404a701e7fd",
+      "tail": [
+        "END sec 45.62 base 306178 pending 193894 open 0 adaptive visits 351064 LP 2625751 row 134295 tight 132620 split 12275 noinner 2212 paths 71874/125711 intervals 6728844 poses 2194208 maxdepth 14",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 306178 leaves 33412393 lists 226586 clips 6722 inserts 5081 chords 9824539 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "M10_15",
+      "letter": "A",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 67.57,
+      "sha256_raw": "f4da11fc44604be87840666147544955594f6a3647b89176c901cfa29d35c2eb",
+      "tail": [
+        "END sec 67.16 base 36538 pending 14476 open 1002 adaptive visits 232489 LP 2918264 row 17686 tight 26297 split 114130 noinner 1 paths 73374/816339 intervals 5342644 poses 2087649 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 36538 leaves at -1\n"
+    },
+    {
+      "key": "M10_9",
+      "letter": "B",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 40.04,
+      "sha256_raw": "9f2d00153ccb3bd6ee71cbbc101ee2e8c37bdf772e2b250e8d515efbb2936c2d",
+      "tail": [
+        "END sec 39.86 base 49597 pending 17001 open 1710 adaptive visits 238819 LP 2169073 row 24473 tight 36804 split 126762 noinner 0 paths 49070/901614 intervals 3808200 poses 1530216 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 49597 leaves at -1\n"
+    },
+    {
+      "key": "M8_15",
+      "letter": "B",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 26.26,
+      "sha256_raw": "e731ee0c49460105e9449042e10dea9262683ab3b8d67e79a34e8c73979e27aa",
+      "tail": [
+        "END sec 26.14 base 53352 pending 23458 open 105 adaptive visits 112913 LP 1167650 row 23886 tight 28917 split 31947 noinner 45 paths 28058/216658 intervals 2195302 poses 881561 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 53352 leaves at -1\n"
+    },
+    {
+      "key": "M8_9",
+      "letter": "A",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 89.09,
+      "sha256_raw": "aaff171530e1761e6983ec09caf054c09bff44010538e3d38dd60ad63d9b90b4",
+      "tail": [
+        "END sec 88.46 base 70151 pending 30801 open 2189 adaptive visits 439584 LP 4181636 row 40174 tight 67483 split 209377 noinner 76 paths 120361/1505043 intervals 8236090 poses 2980197 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 70151 leaves at -1\n"
+    },
+    {
+      "key": "P3",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 663.35,
+      "sha256_raw": "2ec7b2ca852a51515da0fe82e5664d5daac7a7a7803a78bf98f48a1bbfdc91c2",
+      "tail": [
+        "END sec 659.35 base 636808 pending 412284 open 0 adaptive visits 1353038 LP 23944658 row 353186 tight 463852 split 238451 noinner 3031 paths 297549/1571731 intervals 50944223 poses 20174450 maxdepth 23",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 636808 leaves 395105899 lists 605976 clips 19707 inserts 14538 chords 140664927 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "W1",
+      "letter": "B",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 419.09,
+      "sha256_raw": "a47d3dc752852e2c114be53205d1a041a80a341d4d48ef34a1cadababf096288",
+      "tail": [
+        "END sec 417.29 base 386912 pending 256019 open 18 adaptive visits 841338 LP 14599356 row 195393 tight 284673 split 150686 noinner 3048 paths 210568/1039858 intervals 31020752 poses 12022605 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 386912 leaves at -1\n"
+    },
+    {
+      "key": "W2",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 427.23,
+      "sha256_raw": "c98645ebbd2f9d1548f21405284fca3135d77bb9cbd62a973a80c999ea354389",
+      "tail": [
+        "END sec 425.41 base 472497 pending 302844 open 0 adaptive visits 923343 LP 15589378 row 261664 tight 336343 split 142078 noinner 2750 paths 183258/944054 intervals 32808025 poses 13008235 maxdepth 23",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 472497 leaves 269254029 lists 369029 clips 12520 inserts 5010 chords 95851158 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "best4_9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 14.93,
+      "sha256_raw": "997c3d6e020a3bd3c66a7d6ca27ecc1942909c63c8d7f2581064354df6489129",
+      "tail": [
+        "END sec 14.83 base 224493 pending 115874 open 0 adaptive visits 199689 LP 913662 row 98555 tight 75575 split 4120 noinner 791 paths 21439/39206 intervals 2063819 poses 687646 maxdepth 14",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 224493 leaves 11680909 lists 131779 clips 4962 inserts 0 chords 3099291 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "j1a",
+      "letter": "B",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 249.04,
+      "sha256_raw": "64c933c7dc0695f2afa7726a241af4308a4c2669a55cade391a2de3210f310ec",
+      "tail": [
+        "END sec 247.97 base 233438 pending 149705 open 72 adaptive visits 537297 LP 9170648 row 131170 tight 181614 split 104107 noinner 2253 paths 120334/701846 intervals 19659423 poses 7596857 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 233438 leaves at -1\n"
+    },
+    {
+      "key": "j1b",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 269.84,
+      "sha256_raw": "3c9e2181a1bac167e7b9186ff87c1d8c142461b241a5538dfa3150b399a52653",
+      "tail": [
+        "END sec 268.68 base 281274 pending 187096 open 0 adaptive visits 591889 LP 9432824 row 146590 tight 204937 split 99928 noinner 2148 paths 140434/683249 intervals 20710314 poses 7770323 maxdepth 23",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 281274 leaves 170170268 lists 199887 clips 8753 inserts 11814 chords 68008326 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "j2",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 550.84,
+      "sha256_raw": "c3d91c5836e8f0325c5498be5101e3e2f37de7f5d88a165206beb42a6b25b184",
+      "tail": [
+        "END sec 548.50 base 543376 pending 384986 open 0 adaptive visits 1124950 LP 18251470 row 259692 tight 397508 split 171228 noinner 4029 paths 296522/1217129 intervals 41311087 poses 15157761 maxdepth 25",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 543376 leaves 352034450 lists 355110 clips 15793 inserts 29199 chords 151011738 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "j3",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 145.56,
+      "sha256_raw": "21ab54135a07527573355a09ddea6d79a21e991f25f9c04067e22b07981af63d",
+      "tail": [
+        "END sec 144.62 base 549214 pending 349813 open 0 adaptive visits 741508 LP 6139053 row 246720 tight 276003 split 57846 noinner 6654 paths 160939/436712 intervals 15068908 poses 4986451 maxdepth 25",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 549214 leaves 98612896 lists 405138 clips 15836 inserts 17801 chords 38003634 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "k2",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 19.51,
+      "sha256_raw": "446c120a391f24ef908c4c20e475b1dc87d9d81d6a354cd90acbd36bf4c63815",
+      "tail": [
+        "END sec 19.39 base 259923 pending 131283 open 0 adaptive visits 230089 LP 1211250 row 111579 tight 83162 split 7822 noinner 1372 paths 27526/61102 intervals 2715170 poses 947945 maxdepth 13",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 259923 leaves 14755300 lists 238171 clips 8675 inserts 234 chords 3652057 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "k3",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 11.6,
+      "sha256_raw": "f727f6b2329b2fdf858a1b0f23616761280de99eb44f8b9115c986297ec118b3",
+      "tail": [
+        "END sec 11.51 base 99188 pending 54780 open 0 adaptive visits 100358 LP 721836 row 31711 tight 38728 split 3425 noinner 213 paths 26494/44327 intervals 1836351 poses 583134 maxdepth 17",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 99188 leaves 8097183 lists 30902 clips 796 inserts 3879 chords 2282526 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "n2_-3",
+      "letter": "B",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 467.8,
+      "sha256_raw": "a7608a3a11c7cc0f9f7a64090a1fbd01f4cd976ac0915ed5c1b1ab09aadf1397",
+      "tail": [
+        "END sec 465.82 base 492712 pending 331177 open 142 adaptive visits 957721 LP 20436674 row 224058 tight 340081 split 146437 noinner 2108 paths 247003/1058728 intervals 44786136 poses 17608174 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 492712 leaves at -1\n"
+    },
+    {
+      "key": "n4_3",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 140.39,
+      "sha256_raw": "95353ee1630c31f1fe417f8e132bbb06754a201fab0993117dc252c87f479a60",
+      "tail": [
+        "END sec 139.49 base 358887 pending 233390 open 0 adaptive visits 577095 LP 5643579 row 214882 tight 194501 split 74602 noinner 1371 paths 93110/491224 intervals 12701145 poses 4625104 maxdepth 25",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 358887 leaves 93910964 lists 171339 clips 4259 inserts 5853 chords 37972683 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "n6_3",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 40.02,
+      "sha256_raw": "c1296fca99424b8da11e5f95275076acb6fbddc40ea80afecfa51bbe108f8db3",
+      "tail": [
+        "END sec 39.82 base 293002 pending 180407 open 0 adaptive visits 325849 LP 2116088 row 139283 tight 108268 split 18587 noinner 1473 paths 59711/150111 intervals 5449276 poses 1738115 maxdepth 16",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 293002 leaves 27717602 lists 160219 clips 3439 inserts 8098 chords 8812839 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "p1",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 9.41,
+      "sha256_raw": "cdebe68310cc91e865c8333f163205cc37698630513121bc4877d2874bf4ce94",
+      "tail": [
+        "END sec 9.36 base 67573 pending 31252 open 0 adaptive visits 62541 LP 416273 row 25033 tight 23959 split 3665 noinner 130 paths 9884/29207 intervals 903806 poses 328950 maxdepth 17",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 67573 leaves 6843023 lists 23093 clips 1568 inserts 365 chords 2805921 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "p2",
+      "letter": "A",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 42.49,
+      "sha256_raw": "d98a7f6fc700befb2b8ba511331f46a18d9a662dc982c5e47fe3b748a867a881",
+      "tail": [
+        "END sec 42.21 base 93600 pending 45935 open 0 adaptive visits 117230 LP 1495506 row 38521 tight 43139 split 14078 noinner 559 paths 21492/95497 intervals 3021121 poses 1268296 maxdepth 25",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 93600 leaves 28085514 lists 42850 clips 2598 inserts 131 chords 12251475 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "w4_-3",
+      "letter": "B",
+      "ok": false,
+      "rc": 3,
+      "elapsed": 33.98,
+      "sha256_raw": "0ab53f24c1194575c3401d5681f8fc54273ff2df9c49890cd6b55629a5eb4e65",
+      "tail": [
+        "END sec 33.82 base 110456 pending 57399 open 20 adaptive visits 137377 LP 1652312 row 43782 tight 47815 split 16537 noinner 100 paths 29223/126130 intervals 3677570 poses 1354225 maxdepth 72"
+      ],
+      "stderr": "Reject line 96 after 110456 leaves at -1\n"
+    },
+    {
+      "key": "w6_-3",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 6.85,
+      "sha256_raw": "cf06d58ba84839fd13477f2ec82815adf52a0736d6a46aed531d1e6aaa225a23",
+      "tail": [
+        "END sec 6.81 base 91078 pending 38003 open 0 adaptive visits 67269 LP 392027 row 32921 tight 23922 split 2672 noinner 239 paths 7754/20757 intervals 872820 poses 308089 maxdepth 16",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 91078 leaves 5142062 lists 22541 clips 683 inserts 267 chords 1561649 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "x0_9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 83.77,
+      "sha256_raw": "ff30abdab7381cea1ecc59b42fe704a79529c9ef5041599e59000b5b32276789",
+      "tail": [
+        "END sec 83.38 base 372870 pending 257342 open 0 adaptive visits 491419 LP 4574093 row 151309 tight 198933 split 17572 noinner 870 paths 123605/214351 intervals 11671625 poses 3936703 maxdepth 16",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 372870 leaves 59310643 lists 167197 clips 8515 inserts 7926 chords 18241105 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "x2_9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 222.61,
+      "sha256_raw": "bfe2e3d064ec8128defdc60ccc5800fb776d3e21f6eb10e8a925b671ad7f5000",
+      "tail": [
+        "END sec 221.08 base 891582 pending 605560 open 0 adaptive visits 1231785 LP 10534825 row 347871 tight 473005 split 76610 noinner 6038 paths 334299/705726 intervals 27283952 poses 8785062 maxdepth 21",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 891582 leaves 152367350 lists 686754 clips 21514 inserts 45283 chords 54895624 dropped"
+      ],
+      "stderr": ""
+    },
+    {
+      "key": "x4_9",
+      "letter": "B",
+      "ok": true,
+      "rc": 0,
+      "elapsed": 217.94,
+      "sha256_raw": "017df4ae7677b040d26eeaf577f97f6d2663e22e7d0b2fcab80153d112a62843",
+      "tail": [
+        "END sec 216.43 base 1105129 pending 745166 open 0 adaptive visits 1416534 LP 12010638 row 382270 tight 513748 split 78810 noinner 10502 paths 441706/800037 intervals 34460871 poses 10280702 maxdepth 20",
+        "INDEPENDENT ADAPTIVE ACCEPTED 244550/1000000",
+        "PASS 1105129 leaves 145238901 lists 941654 clips 31085 inserts 94861 chords 45919740 dropped"
+      ],
+      "stderr": ""
+    }
+  ]
+}

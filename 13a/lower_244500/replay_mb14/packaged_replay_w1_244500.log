@@ -1,0 +1,2 @@
+[T=244500] W1    PASS  289.06s rc=0 PASS 386912 leaves 253938855 lists 296299 clips 9978 inserts 15097 chords 113443092 dropped
+=== 13A T=244500 DONE: 1/1 PASSED in 289.1s (failed=[]) ===

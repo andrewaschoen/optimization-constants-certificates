@@ -1,0 +1,2 @@
+Negative control: remainder_strip_dx7.py with the pinned SHA-256 digest of upper.json changed in its last hex digit.
+Result: exit code 1, ArithmeticError: check failed. Rejected as expected.

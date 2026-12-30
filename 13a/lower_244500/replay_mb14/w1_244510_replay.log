@@ -1,0 +1,2 @@
+[T=244510] W1    FAIL  309.50s rc=3 END sec 306.89 base 386912 pending 253241 open 1 adaptive visits 715305 LP 12171772 row 180525 tight 252000 split 105069 noinner 2799 paths 177710/1390040 intervals 21608914 poses 9117568 maxdepth 140
+=== 13A T=244510 DONE: 0/1 PASSED in 309.5s (failed=['W1']) ===

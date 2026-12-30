@@ -1,0 +1,104 @@
+--- /Users/andrew/AI-Workspaces/Shared/optconst-takeover-20261229/13A/full-244550/adaptive.h	2026-12-29 13:33:01
++++ adaptive.h	2026-12-29 17:26:23
+@@ -61,25 +61,30 @@
+             s,double(clock())/CLOCKS_PER_SEC,leaves,adaptive,opened,visited,lp_calls,rejected,contracted,branched,nospace,covered,tries,arc_count,pose_calls,depth_peak);
+     fflush(stdout);
+ }
+-static bool clear_box(const Space& b,const Seeds& hints,int depth){
+-    ++visited;
+-    if(depth>72||visited-initial>maxwork)return false;
+-    depth_peak=max(depth_peak,(long long)depth);
+-    Relax l(b);
+-    if(l.contradiction(hints)){++rejected;return true;}
+-    Seeds next;int j=l.update(next);
+-    Space r=b;int a=l.tighten(r);
+-    if(a<0)return true;
+-    if(a>0){++contracted;return clear_box(r,next,depth+1);}
+-    if(challenge(l,next,depth))return true;
+-    need(j>=0&&j<b.d);
+-    if(b.x[j].r<=2)return false;
+-    ++branched;
+-    r=b;
+-    auto& t=r.x[j];t.r=(t.r+1)/2;t.c-=t.r;
+-    if(!clear_box(r,next,depth+1))return false;
+-    t.c+=2*t.r;
+-    return clear_box(r,next,depth+1);
++static bool clear_box(const Space& b0,const Seeds& hints0,int depth){
++    Space b=b0;
++    Seeds hints=hints0;
++    for(int cstep=0;cstep<2000;cstep++){
++        ++visited;
++        if(depth>140||visited-initial>maxwork)return false;
++        depth_peak=max(depth_peak,(long long)depth);
++        Relax l(b);
++        if(l.contradiction(hints)){++rejected;return true;}
++        Seeds next;int j=l.update(next);
++        Space r=b;int a=l.tighten(r);
++        if(a<0)return true;
++        if(a>0){++contracted;b=r;hints=next;continue;}
++        if(challenge(l,next,depth))return true;
++        need(j>=0&&j<b.d);
++        if(b.x[j].r<=2)return false;
++        ++branched;
++        r=b;
++        auto& t=r.x[j];t.r=(t.r+1)/2;t.c-=t.r;
++        if(!clear_box(r,next,depth+1))return false;
++        t.c+=2*t.r;
++        return clear_box(r,next,depth+1);
++    }
++    return false;
+ }
+ static void test_leaf(const Space& b,const Seeds& hints){
+     ++adaptive;initial=visited;
+--- /Users/andrew/AI-Workspaces/Shared/optconst-takeover-20261229/round2/13a/adaptive.h	2026-12-29 17:13:44
++++ adaptive.h	2026-12-29 17:26:23
+@@ -61,25 +61,30 @@
+             s,double(clock())/CLOCKS_PER_SEC,leaves,adaptive,opened,visited,lp_calls,rejected,contracted,branched,nospace,covered,tries,arc_count,pose_calls,depth_peak);
+     fflush(stdout);
+ }
+-static bool clear_box(const Space& b,const Seeds& hints,int depth){
+-    ++visited;
+-    if(depth>140||visited-initial>maxwork)return false;
+-    depth_peak=max(depth_peak,(long long)depth);
+-    Relax l(b);
+-    if(l.contradiction(hints)){++rejected;return true;}
+-    Seeds next;int j=l.update(next);
+-    Space r=b;int a=l.tighten(r);
+-    if(a<0)return true;
+-    if(a>0){++contracted;return clear_box(r,next,depth+1);}
+-    if(challenge(l,next,depth))return true;
+-    need(j>=0&&j<b.d);
+-    if(b.x[j].r<=2)return false;
+-    ++branched;
+-    r=b;
+-    auto& t=r.x[j];t.r=(t.r+1)/2;t.c-=t.r;
+-    if(!clear_box(r,next,depth+1))return false;
+-    t.c+=2*t.r;
+-    return clear_box(r,next,depth+1);
++static bool clear_box(const Space& b0,const Seeds& hints0,int depth){
++    Space b=b0;
++    Seeds hints=hints0;
++    for(int cstep=0;cstep<2000;cstep++){
++        ++visited;
++        if(depth>140||visited-initial>maxwork)return false;
++        depth_peak=max(depth_peak,(long long)depth);
++        Relax l(b);
++        if(l.contradiction(hints)){++rejected;return true;}
++        Seeds next;int j=l.update(next);
++        Space r=b;int a=l.tighten(r);
++        if(a<0)return true;
++        if(a>0){++contracted;b=r;hints=next;continue;}
++        if(challenge(l,next,depth))return true;
++        need(j>=0&&j<b.d);
++        if(b.x[j].r<=2)return false;
++        ++branched;
++        r=b;
++        auto& t=r.x[j];t.r=(t.r+1)/2;t.c-=t.r;
++        if(!clear_box(r,next,depth+1))return false;
++        t.c+=2*t.r;
++        return clear_box(r,next,depth+1);
++    }
++    return false;
+ }
+ static void test_leaf(const Space& b,const Seeds& hints){
+     ++adaptive;initial=visited;

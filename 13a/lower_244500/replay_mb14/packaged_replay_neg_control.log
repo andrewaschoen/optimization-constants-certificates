@@ -1,0 +1,2 @@
+[T=300000] W1    FAIL    0.13s rc=3 Reject line 303 after 0 leaves at -1
+=== 13A T=300000 DONE: 0/1 PASSED in 0.1s (failed=['W1']) ===

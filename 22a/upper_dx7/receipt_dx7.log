@@ -1,0 +1,13 @@
+jy=1023: cells=61849 row_gain=1.996214e-11
+jy=1021: cells=61340 row_gain=4.131232e-11
+jy=1019: cells=60231 row_gain=5.371945e-11
+jy=1017: cells=59444 row_gain=3.889919e-11
+jy=1015: cells=14361 row_gain=1.262255e-11
+jy=1013: cells=10802 row_gain=1.964231e-12
+jy=1011: cells=9477 row_gain=1.328182e-12
+jy=1009: cells=10837 row_gain=4.253635e-12
+jy=1007: cells=11306 row_gain=7.427021e-12
+TOTAL: cells=299647, gain=1.814887e-10
+Merged PR #1643:    8.568830824320
+Codex remainder:    8.5688308233495
+NEW strict ceiling: 8.5688308165463
