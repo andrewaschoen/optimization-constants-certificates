@@ -1,7 +1,7 @@
 #!/bin/sh
 # Replay for C_13a > 0.244500. Needs the 13a data directory of the certificate repository
 # (13a/verifier, which holds grid, p5, points, *.paths and cert/<root>.zst).
-# Usage: sh replay.sh [DATA_DIR]      (default: ../../verifier)
+# Usage: sh replay.sh [DATA_DIR]      (default: ../verifier)
 # Requires a C++20 compiler and Python 3.14+ (compression.zstd). Run Python without -O.
 set -eu
 # Checker parameters (run_w1_loop.py arguments: THRESHOLD jobs SECONDS13 LIMIT EFFORT SPAN):
@@ -9,7 +9,7 @@ set -eu
 #   positive replay:  244500 1 1800 50000 10 128
 # SECONDS13 is a CPU-time budget (the checker compares clock() against SECONDS13).
 cd "$(dirname "$0")"
-DATA_DIR="${1:-../../verifier}"
+DATA_DIR="${1:-../verifier}"
 DATA_DIR="$(cd "$DATA_DIR" && pwd)"
 sh build.sh check_bin
 HERE="$(pwd)"
