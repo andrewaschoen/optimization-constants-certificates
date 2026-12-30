@@ -1,0 +1,9 @@
+PASS: 1252 angular intervals, maximum bisection depth 10
+Switch distance squared < 3.999982030
+Minimum certified extra debit per side = 101/250
+Partner cost < 21223367/125000000
+Certified lower bound = 2121064200658120590739097/1164193319461383226880000 > 1.8219175159
+Negative control rejected (switch escape)
+Negative control rejected (late-exit debit)
+Negative control rejected (angular cover at u in [0, 29/327680000])
+Negative control rejected (claimed lower bound)

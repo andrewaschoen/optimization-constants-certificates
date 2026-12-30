@@ -1,0 +1,13 @@
+[part1] jy=1023 jx=-3 d=8 cells=60918 gain=4.561335e-12 (539.6s, tot=539.6s)
+[part1] jy=1023 jx=-1 d=8 cells=65294 gain=1.077909e-11 (223.6s, tot=763.2s)
+[part1] jy=1023 jx= 1 d=8 cells=65038 gain=3.727606e-12 (228.9s, tot=992.1s)
+[part1] jy=1023 jx= 3 d=8 cells=62219 gain=1.453446e-12 (477.3s, tot=1469.3s)
+[part1] jy=1021 jx=-3 d=8 cells=61126 gain=4.091707e-12 (576.4s, tot=2045.7s)
+[part1] jy=1021 jx=-1 d=8 cells=64909 gain=6.220884e-12 (263.2s, tot=2308.9s)
+[part1] jy=1021 jx= 1 d=8 cells=65536 gain=2.590893e-11 (263.8s, tot=2572.7s)
+[part1] jy=1021 jx= 3 d=8 cells=60751 gain=6.133570e-12 (553.4s, tot=3126.1s)
+[part1] jy=1019 jx=-3 d=8 cells=60526 gain=1.184353e-12 (561.6s, tot=3687.7s)
+[part1] jy=1019 jx=-1 d=8 cells=64721 gain=8.073626e-12 (222.8s, tot=3910.5s)
+[part1] jy=1017 jx=-3 d=8 cells=58810 gain=1.416536e-13 (557.0s, tot=4467.5s)
+[part1] jy=1017 jx=-1 d=8 cells=64988 gain=8.604057e-12 (245.5s, tot=4712.9s)
+[part1] DONE in 4712.9s

@@ -1,0 +1,23 @@
+PASS  all eight turns, including det(E2,E3) = det(E6,E7) = -2 t^3
+PASS  20 nonadjacent pairs, four distinct transverse double points
+PASS  16 positive sides, 56 directed separations, 28 disjoint closed pairs
+PASS  16 intermediate panels, U0 O1 U3 U2 O2 O0 U1 O3, signs (-1, -1, 1, -1), Fox count 9
+PASS  16 intermediate panels, O0 U1 O3 O2 U2 U0 O1 U3, signs (1, 1, -1, 1), Fox count 9
+PASS  squared lengths: extra 2 t^4 on 2,3,6,7 only; nominal slope 12+8 sqrt(2)
+PASS  (L - (2+2 sqrt(2)))/t in [23313635286020838698809372076085232519, 23313781712197509701338226579398861343] / 10^36
+PASS  L(10^-12) in [4828427124769503, 4828427124769504] / 10^15
+REJECT  stage 1 passed to stage 2 length identity (identity: squared length of edge 2)
+REJECT  unshifted stage 1 (turn: collinearity at vertex 3)
+REJECT  only V3 moved (turn: collinearity at vertex 7)
+REJECT  only V7 moved (turn: collinearity at vertex 3)
+REJECT  limit t=0 (separation: cannot separate fold 1 from line 0)
+REJECT  coincident closed segments (separation: cannot separate fold 3 from line 0)
+REJECT  collapsed side (rim: panel 0, side 1)
+REJECT  duplicate ranks (ranks: ranks must be a permutation)
+REJECT  swap ranks 0 and 1 (layer: failed (fold, panel) checks [(0, 2), (2, 7), (4, 1), (6, 0)])
+REJECT  valid layers with trivial knot (coloring: expected nine Fox 3-colorings)
+REJECT  all crossings first met under (coloring: expected nine Fox 3-colorings)
+REJECT  false excess below 23t (length: excess bound)
+PASS  stage 2 for every 0 < t <= 10^-6, both mirrors, all controls
+PASS  annular sweep at 7/3, rational margins 8265961324217/355387464000000 1046075793677/102529496000000 271361667704797/14027165816855040
+REJECT  same three secants at 12/5 (insufficient margin)
