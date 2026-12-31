@@ -1,0 +1,39 @@
+c984a9dc4295f64ca356651c123e65073cfd629baa481e16bd43b95f99cada68  524435.txt
+243056ef54dba628f6d318af706f31583ba2de7a8eeadc1c994a4d958038481f  bernstein_oracle.cpp
+4aeec660dd78a1ab98def75e41e00da26a97e21e15e1f3210b50739854497bcd  check.cpp
+fc8a09f4604fa2f3f839afebf690a926f3012bf77d79fe61e47f1f57c0480c75  replay.cpp
+p=524435/1000000  r=80788094/100000000  q=8191/10000 UPPER
+words 3879876 triples 4520 sixes 644386
+cofacial states 1961256 orbits 328066
+d   min (units of 2^-45)   floor(10^12 normalized)   word (hex)
+0 497680 14144 330103343332
+1 7931969 25048 987635140332
+2 90333959 71317 987635140332
+3 218743855 74012 100000000
+4 334580700 75471 100000000
+5 337293996 76083 100000000
+6 223493574 75619 100000000
+7 93544958 73852 100000000
+8 22341803 70554 100000000
+9 2304487 65497 100000000
+COFACIAL PASS 524435
+p 524435 side -1 orbits 648906 cofacial 328066 six-image minima (units 1e-13 after dividing by dv)
+30282536 26812408 76338318 158445588 161567448 162877688 161886020 158103546 151042776 140217592
+COFACIAL REPLAY PASS 524435.txt
+negative test 1s/8191/8000/
+FAIL control.txt failed check
+negative test 1s/80788094/80600000/
+FAIL control.txt failed check
+negative test 3d
+FAIL control.txt failed check
+negative test 2p
+FAIL control.txt failed check
+negative test 2s/^[^ ]*/0000000000/
+FAIL control.txt failed check
+negative test 2s/ [^ ]* / 2000000000 /
+FAIL control.txt failed check
+negative test 2,$s/ .*/ 0 0 0/
+FAIL control.txt failed check
+negative test 2,$s/ -\{0,1\}[0-9][0-9]* \(-\{0,1\}[0-9][0-9]*\) / 0 \1 /
+FAIL control.txt failed check
+All controls passed
