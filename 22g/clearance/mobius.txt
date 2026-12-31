@@ -1,0 +1,36 @@
+INT 0.06 (91, 46, 8)
+INT 0.064 (217, 109, 8)
+INT 0.065 (367, 184, 8)
+INT 0.066 (407, 204, 8)
+INT 0.067 (415, 208, 8)
+INT 0.068 (429, 215, 8)
+INT 0.069 (577, 289, 10)
+INT 0.07 (691, 346, 10)
+INT 0.071 (769, 385, 10)
+INT 0.072 (833, 417, 10)
+INT 0.073 (1065, 533, 10)
+INT 0.074 (1259, 630, 10)
+INT 0.075 (1561, 781, 12)
+INT 0.076 (2749, 1375, 12)
+INT 0.077 (8839, 4420, 16)
+REJECT incomplete cover and excessive width
+PASS DEC30 gap through 0.06 nodes 29 leaves 15
+PASS DEC30 gap through 0.064 nodes 15 leaves 8
+PASS DEC30 gap through 0.065 nodes 11 leaves 6
+PASS DEC30 gap through 0.066 nodes 15 leaves 8
+PASS DEC30 gap through 0.067 nodes 15 leaves 8
+PASS DEC30 gap through 0.068 nodes 15 leaves 8
+PASS DEC30 gap through 0.069 nodes 17 leaves 9
+PASS DEC30 gap through 0.07 nodes 21 leaves 11
+PASS DEC30 gap through 0.071 nodes 21 leaves 11
+PASS DEC30 gap through 0.072 nodes 23 leaves 12
+PASS DEC30 gap through 0.073 nodes 27 leaves 14
+PASS DEC30 gap through 0.074 nodes 33 leaves 17
+PASS DEC30 gap through 0.075 nodes 37 leaves 19
+PASS DEC30 gap through 0.076 nodes 71 leaves 36
+PASS DEC30 gap through 0.077 nodes 133 leaves 67
+PASS angular lower endpoint 3360074752950515437 scale 1000000000000000000
+PASS 32 cells 384 centers 202220 boxes, joint width 389061
+REJECT excessive center and emptied list
+PASS vertical sections 47012 in 32 cells, rational directions 389113 angular 3.36007475295051563537382957798
+PASS Möbius finite exclusions
