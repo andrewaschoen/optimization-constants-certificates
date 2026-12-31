@@ -132,7 +132,7 @@ $$
  Q_a\le Q(m):=(1/2-2m)_+^2/3 . \tag{7}
 $$
 
-In fact each arriving footprint at depth at most $t$ is in one of two edge strips of width at most $(t-2m)_+$. If two different arrivals realize the widest strips in the two orientations, their widths sum to at most the absolute difference of the depths by (1) and the common signs. That difference is at most $t-2m$. The union therefore has area at most $2(t-2m)_+$, proving (7). In particular when $m\le1/4$ we have
+In fact each arriving footprint at depth at most $t$ is in one of two edge strips of width at most $`(t-2m)_+`$. If two different arrivals realize the widest strips in the two orientations, their widths sum to at most the absolute difference of the depths by (1) and the common signs. That difference is at most $t-2m$. The union therefore has area at most $`2(t-2m)_+`$, proving (7). In particular when $m\le1/4$ we have
 
 $$
  \lambda bc+Q_a\le\lambda m(2-m)+Q(m)\le1/12 \tag{8}

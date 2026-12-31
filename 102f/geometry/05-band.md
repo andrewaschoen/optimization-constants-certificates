@@ -2,7 +2,7 @@
 
 [Contents](README.md) · [Previous](04-inactive.md) · [Next](06-pairs.md)
 
-This proof concerns two *different* faces. The six signed faces are active. Set $U=8/27$, $D=4/27$, $\lambda=1/6$, $Q(t)=(1/2-2t)_+^2/3$, $B(t)=\min(0.07,(1/2-t)_+^2/3)$. All decimals in inequalities are exact rationals.
+This proof concerns two *different* faces. The six signed faces are active. Set $U=8/27$, $D=4/27$, $\lambda=1/6$, $`Q(t)=(1/2-2t)_+^2/3`$, $`B(t)=\min(0.07,(1/2-t)_+^2/3)`$. All decimals in inequalities are exact rationals.
 
 Let $a,b,c>0$ be the lengths, $a+b+c\le2$. The faces with normals on $a,b$ both use the area estimate of Part 1, (5). On each of these faces all early arrivals assigned to the present corner have footprints at most one. Include the actual net charge $Z$ of the third face only, including its own $J$ subtraction if marked here. We seek to bound
 
@@ -67,7 +67,7 @@ $$
 
 If $s\le0.5$ and $b\ge0.06$ the bound is at most $D+Q(0.06)+3/32+1/8<0.421$. For $b<0.06$ use $D+1/12+0.045+1/8$, since $(2-s)b(s-b)\le1.5(0.06)(0.5)$.
 
-For $s\ge1$, Part 3, §3.1 gives $J_c\ge0.12+2(7/12-0.4)(s-1)$, using $c\le2-s$. Thus take $s=1$ in the polynomial since its derivative is at most $b^2$. For $0.5<s\le1$, Part 3, §3.1 gives $J_c\ge j(2-2s)$, where $j(t)=\min(0.07,(1-t)_+^2/6)+(0.04-0.1t)_+$. If the clipped constant is used then $s\ge0.82$ and $J_c\ge0.074$. In both the $s\ge1$ and clipped cases (1) is at most
+For $s\ge1$, Part 3, §3.1 gives $J_c\ge0.12+2(7/12-0.4)(s-1)$, using $c\le2-s$. Thus take $s=1$ in the polynomial since its derivative is at most $b^2$. For $0.5<s\le1$, Part 3, §3.1 gives $J_c\ge j(2-2s)$, where $`j(t)=\min(0.07,(1-t)_+^2/6)+(0.04-0.1t)_+`$. If the clipped constant is used then $s\ge0.82$ and $J_c\ge0.074$. In both the $s\ge1$ and clipped cases (1) is at most
 
 $$
  D+Q(b)+b(1-b)+1/6-0.074\le N(b)+0.095 .
