@@ -1,0 +1,15 @@
+# Second implementation
+
+The primary program is self-contained. This separate check uses the combinatorial tables from Jason Pantano's [pinned source](https://github.com/Jallocates/math-records-dec2026/blob/eb83c720883c5aa49ab004cde17e7e6d3aced46e/c115a_kagome/bernstein_oracle.cpp). Retrieve that file as bernstein_oracle.cpp beside replay.cpp. Remove the omp.h include and OpenMP pragmas from this local copy to make serial.hpp. The adapter uses the noncrossing generator by recursive gaps, cell gluing tables and splitting maps. It takes a different order through the cells and moves each deletion inward to the first stage where its port is present. This commutation is valid because an untouched cut edge is not incident to any of the subsequent additions. Its exterior leaf can be detached before or after the other joins, leaving the relationships among all other legs unchanged. Losing the last contact of a mark in the process gives zero.
+
+The replay uses the geometric identification in PROOF.md and independently evaluates the sign on the inputs. It divides by the positive increment $\Delta v$ and keeps **normalized** Bernstein coefficients of degree $d$. Appending a cell or adjacent cell pair with mass $a(1-t)+bt$ replaces the contribution at index $j$ by
+
+$$
+\frac{d+1-j}{d+1}a h_j+\frac{j}{d+1}b h_{j-1}.
+$$
+
+For a constant step just use its constant mass without changing degree. The correction at degree five is the average of the three degree-two data when drawing two items without replacement from five, of which $j$ are of the second type. After the final steps the replay sums all six images of each orbit, counting a short orbit twice.
+
+Every number on this scale is truncated to an integer multiple of $1/R$, with $R=10^{13}$. The two one-cell mass vectors each lose less than $5/R$ in total. A pair loses at most $10/R$ before truncation of the 25 products and less than $35/R$ afterwards, uniformly at each endpoint. All approximate coefficients of the probability operators are nonnegative with row sums at most one. Their exact counterparts have row sums at most one because the cemetery contributes zero. The exact normalized score is bounded by two throughout, since $0<2\Delta u<\Delta v$, the correction data have magnitude at most one and each stage takes convex averages with possible killing.
+
+Hence the maximum absolute error grows by at most $71/R$ per gluing stage, including the final division at that stage. The initial score, the correction and each detachment introduce at most $1/R$ apiece. There are 15 gluing stages, so a six-image sum has error at most $6(15\cdot71+14)/R<20000/R$. For the martini test, using the truncated $u,v$ gives error at most $8/R$ and the code requires more than $10/R$. All products use signed 128-bit intermediates, with $10^{24}R=10^{37}<2^{123}$. Stored normalized coefficients have magnitude at most $2R$. Normalized transfer numerators are bounded by $2\cdot9 R^2$, well below the same limit. The replay is an algorithmic cross-check by the authoring agent. It does not constitute independent human review.
