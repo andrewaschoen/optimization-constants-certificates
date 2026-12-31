@@ -1,5 +1,5 @@
 """Rigorous four-angle alternating pose check for unit-width strict annuli.
-Integer interval replay at L = 3.3167. See est/ANNULUS.md for the reduction.
+Integer interval replay at L = 3.335. See est/ANNULUS.md for the reduction.
 See also the depth inequalities in the accompanying notes.
 """
 import signal,sys
@@ -9,10 +9,10 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).parent))
 from fixed import PI,HALF,Q,at,up
 from time import monotonic
-signal.alarm(180)
+signal.alarm(300)
 start=monotonic()
-target=33167*Q//10000
-radius=1525*Q//1000
+target=3335*Q//1000
+radius=1533*Q//1000
 span=2*radius
 N=16
 rates=(3,5,1,7,2,4,6)
@@ -131,6 +131,87 @@ def raised(s,t,k):
     if min(s,t)<0:return z
     return max(z,min(210265779*(s+t)//100000000-2*excess(min(s,t)),3378*Q//1000))
 
+Z0_STEP = Q // 2000
+
+@lru_cache(maxsize=250000)
+def m_z0(r, z0):
+    """Endpoint price proved in est/VARIABLE.md, rounding C down first."""
+    if r >= HALF.l or z0 <= 0 or z0 >= r:
+        return 0
+    sr, cr = at(r)
+    C = max(0, cr.l)
+    if C <= 0:
+        return 0
+    sz0, _ = at(z0)
+    sz = max(0, sz0.l)
+    if sz <= 0:
+        return 0
+    a_max = (HALF.l - r) // 2
+    if a_max <= 0:
+        return C
+    def check_a(a):
+        sa, ca = at(a)
+        if ca.l <= 0: return False
+        s_ra, c_ra = at(r + a - z0)
+        if c_ra.u <= 0: return False
+        return C * sa.u * c_ra.u <= sz * ca.l * ca.l
+    if check_a(a_max):
+        a = a_max
+    else:
+        lo, hi = 0, a_max
+        for _ in range(18):
+            mid = (lo + hi) // 2
+            if check_a(mid): lo = mid
+            else: hi = mid
+        a = lo
+    if a <= 0:
+        return C
+    sa, ca = at(a)
+    if ca.l <= 0 or sa.l <= 0:
+        return C
+    fa_lo = (C * Q) // ca.u
+    R_lo = (C * sa.l * Q) // (ca.u * ca.u)
+    R_hi = up(C * sa.u * Q, ca.l * ca.l)
+    if R_lo <= 0:
+        return C
+    wlo, whi = r + a, HALF.l - 1
+    def check_w(W0):
+        sw, cw = at(W0)
+        if cw.l <= 0: return False
+        tan_hi = up(sw.u * Q, cw.l)
+        return R_hi * tan_hi <= fa_lo * Q + R_lo * (W0 - r - a)
+    if not check_w(wlo):
+        return C
+    for _ in range(18):
+        wm = (wlo + whi) // 2
+        if check_w(wm): wlo = wm
+        else: whi = wm
+    _, cw = at(wlo)
+    if cw.u <= 0:
+        return C
+    return max(C, (R_lo * Q) // cw.u)
+
+@lru_cache(maxsize=250000)
+def phase_z0_pair(l, r, n, o):
+    lim = min(l, n)
+    if lim <= Z0_STEP or max(r, o) >= HALF.l:
+        return 0
+    best = 0
+    lo, hi = 1, (lim - 1) // Z0_STEP
+    # Search order only. Every individual trial gives a valid lower bound.
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        z0 = mid * Z0_STEP
+        a_lb = l + n - 2 * z0
+        p_lb = m_z0(r, z0) + m_z0(o, z0)
+        v = a_lb if a_lb < p_lb else p_lb
+        if v > best: best = v
+        if a_lb > p_lb:
+            lo = mid + 1
+        else:
+            hi = mid - 1
+    return best
+
 @lru_cache(maxsize=180000)
 def edge(a,b,c,d):
     # Inputs are lower and upper endpoints of the two inclinations.
@@ -147,6 +228,7 @@ def edge(a,b,c,d):
     l,r=absbounds(a,b)
     n,o=absbounds(c,d)
     u=max(u,min(l+n-2*excess(min(l,n)),cost(r)+cost(o)))
+    u=max(u,phase_z0_pair(l,r,n,o))
     if max(r,o)<HALF.l and min(l,n)>=3*Q//4 and l+n>=178*Q//100:
         u=max(u,3346*Q//1000-up(11026*(r+o),10000))
     if (a>=0 and d<=0) or (b<=0 and c>=0):
@@ -391,7 +473,7 @@ def check():
         depth=max(depth,k)
         if nodes%50000==0:
             print('progress',nodes,stats,len(stack),depth,monotonic()-start,flush=True)
-        if nodes>boxlimit or (nodes%512==0 and monotonic()-start>160):
+        if nodes>boxlimit or (nodes%512==0 and monotonic()-start>280):
             print('UNFINISHED',nodes,len(stack),box)
             return False
         box=stop(box)

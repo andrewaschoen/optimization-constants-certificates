@@ -45,10 +45,10 @@ def annulus(target, radius):
     assert 2*debit < r('.04299283')
     assert 4*debit < r('.08598565')
     assert k*pi_lower/2 - r('.04299283') > r('1.689')
-    assert F(target,Q) == r('3.3167') and F(radius,Q) == r('1.525')
+    assert F(target,Q) == r('3.335') and F(radius,Q) == r('1.533')
 
 if __name__ == '__main__':
     if not __debug__:
         raise SystemExit('Run without optimization')
-    annulus(33167*Q//10000, 1525*Q//1000)
+    annulus(3335*Q//1000, 1533*Q//1000)
     print('PASS rational annulus constants')

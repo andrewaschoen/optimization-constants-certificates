@@ -12,5 +12,5 @@ import check_constants as c
 c.annulus(a.target, a.radius)
 print('PASS annulus cutoff constants')
 assert a.check()
-assert sum(a.stats)==502373 and a.depth==53
+assert sum(a.stats)==471646 and a.depth==37
 print('PASS both finite exclusions')
