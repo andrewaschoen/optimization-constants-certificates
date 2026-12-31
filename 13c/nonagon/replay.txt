@@ -1,0 +1,16 @@
+check.py: OK
+shape.txt: OK
+certificate.txt.gz: OK
+area 1078205969685661081974360693864741272656950142924579444570548103/4424103443913277179163443252617973811502617215275476401523200000
+checked 50000
+checked 100000
+checked 150000
+checked 200000
+checked 250000
+PASS {'direct': 23138, 'reflected': 20895, 'order': 8159, 'cuts': 30222545, 'leaves': 299150} families 48
+
+Controls on the same checker and certificate
+REJECT duplicate branch
+REJECT changed determinant
+REJECT missing comparison
+REJECT inflated multiplier
