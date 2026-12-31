@@ -1,0 +1,15 @@
+Tail from 32768 lower bound [-19312017672.30563735842205 +/- 8.08e-15]
+covered 0 8 total leaves 51 evaluations 30282
+covered 8 16 total leaves 71 evaluations 42170
+covered 16 32 total leaves 116 evaluations 68260
+covered 32 64 total leaves 207 evaluations 119904
+covered 64 128 total leaves 308 evaluations 174772
+covered 128 256 total leaves 534 evaluations 301250
+covered 256 512 total leaves 891 evaluations 483738
+covered 512 1024 total leaves 1559 evaluations 834396
+covered 1024 2048 total leaves 2723 evaluations 1408408
+covered 2048 4096 total leaves 4835 evaluations 2361930
+covered 4096 8192 total leaves 8151 evaluations 3773974
+covered 8192 16384 total leaves 12523 evaluations 5270120
+covered 16384 32768 total leaves 20718 evaluations 6289548
+PASS H >= -19725641835

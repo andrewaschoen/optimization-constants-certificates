@@ -1,0 +1,29 @@
+Probe 0 triangles 48 absolute budget 1911101644305
+Probe 1 triangles 46 absolute budget 1693960283494
+Probe 2 triangles 38 absolute budget 1560334284453
+Transfers 468 + 48 new entries 566789
+K 1000000000003 G -19724771957 A -19725641835 spectral terms 294
+B 535450557068 bound 546224934957 / 1000000000000 margin numerator 591821609011091476424422
+Probe 0 upper allowance 2555111880 tested 216422 maximum 183638719769 witness 60011596715
+Probe 1 upper allowance 4942260434 tested 1423030 maximum 183038512874 witness 23918841075
+Probe 2 upper allowance 2931530038 tested 1510589 maximum 168773324425 witness 4216549094
+PASS finite and clearing. Check radial.py separately.
+Probe 0 triangles 48 absolute budget 1911101644305
+Probe 1 triangles 46 absolute budget 1693960283494
+Probe 2 triangles 38 absolute budget 1560334284453
+Transfers 468 + 48 new entries 566789
+K 1000000000003 G -19724771957 A -19725641835 spectral terms 294
+rejected repeated site ordered sites
+rejected wrong ordered match distance mismatch
+rejected bit out of range pattern index
+rejected repeated key table
+rejected overflow risk int64 budget
+rejected fractional transfer weights
+rejected bad clearing endpoint clearing
+Probe 0 triangles 48 absolute budget 1911101644305
+Probe 1 triangles 46 absolute budget 1693960283494
+Probe 2 triangles 38 absolute budget 1560334284453
+Transfers 468 + 48 new entries 566789
+rejected spectral coefficient spectral coefficients
+rejected lower cap Counterexample 0 mask 60011596715 score 183638719769
+PASS 9 rejection controls

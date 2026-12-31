@@ -1,0 +1,100 @@
+# Restarted optimization of overlap inequalities for unit equilateral triangle avoidance
+
+Andrew Adams Schoen, 31 December 2026. Computational result pending independent third-party verification.
+
+For a Lebesgue-measurable subset of the plane containing no unit equilateral triangle, the proposed upper bound on its upper Banach density is
+
+$$
+d^* \leq \frac{546224934957}{10^{12}}=0.546224934957.
+$$
+
+The conjectured value is $1/2$. This improves [the previous upper endpoint](https://github.com/andrewaschoen/optimization-constants-certificates/tree/bc0b837656334703d9a811672311ee9b00c81ea1/100a) by 0.000015640828. It keeps the finite probes and spectral polynomial from [Nakul Tiruviluamala’s 25 December certificate](https://github.com/theslyprofessor/opt-certs-2026-12/tree/2c23ad9e8aaf3cea253842fe8b0950d6d6e2f8d3/C_100a_ub_v4). The new integer tables **replace** the previous 48 overlap tables. The two gains cannot be added. Restarting the optimization with a larger set of masks improves the finite maxima on all three probes.
+
+## Reproduction
+
+Use Python 3.10 or later, python-flint (tested with version 0.9.0), a C++17 compiler and curl. Run `sh replay.sh` in this directory. To replay offline, use `sh replay.sh /path/to/certificate.json` with the file from the commit above. Both verification steps require its SHA-256 to be `f6f2e5ebb6895cd4970864f42106628ad3bd7c2df4b2381d444ac28b4d383c6f`. Only data are read from that repository. The verification programs here are separate implementations. The input file is not redistributed.
+
+See [search notes and witnesses](Search.md) for the discovery method. The numerical search is unnecessary for verification. The 48 replacement integer tables are in [overlaps.json](overlaps.json). The three maxima and the rational endpoint are in [claim.json](claim.json). [check.py](check.py) reconstructs the geometry, integer tables, auxiliary inequalities and coefficients. [check.cpp](check.cpp) maximizes without identifying symmetric masks. [controls.py](controls.py) exercises rejection cases. [radial.py](radial.py) checks the entire frequency axis with Arb and an analytic tail estimate.
+
+## 1. Transfer to the plane
+
+First take a Borel periodic avoiding set of square period $P$ with indicator $f$ and density $d$. Observe any finite ordered tuple $(v_j)$ by the bits $f(X+Rv_j)$, where $X$ is uniform modulo the period lattice and $R$ is independent Haar-uniform on $O(2)$, including reflections. Congruent ordered tuples have the same full law. Indeed replacing $v_j$ by $u+Qv_j$ changes the random parameters to $(X+Ru,RQ)$, whose joint law is unchanged by translation invariance conditional on $R$ and right invariance of Haar measure. Pair probabilities thus depend only on distance, and we write them as $p(r)$.
+
+The periodic conclusion suffices. In any square $u+[0,L]^2$, take a compact subset of the given measurable set in the square, losing at most one unit of area by inner regularity. Periodize that subset with square period $L+2$. Distinct copies have distance at least two, so no new forbidden triangle arises. If all such periodic densities are at most $D$, the original area in every such square is at most $D(L+2)^2+1$. Divide by $L^2$, take the supremum in $u$, and then the upper limit. This also avoids any pointwise constraint on a representative changed on a null set.
+
+## 2. The finite inequality
+
+Number the three probes from zero in the order X36, D36, D19_refl33. A coordinate $[a,b,c,e]$ represents
+
+$$
+\frac1{36}\big(a+b\sqrt{33},\sqrt{3}(c+e\sqrt{33})\big).
+$$
+
+Check distinctness and all unit triples from squared distances in $\mathbb Q(\sqrt{33})$. The probe sizes are 36, 36, 33, and the triple counts are 48, 46, 38. A mask is admissible when it includes no such triple. For an ordered sublist $u$ of indices and a mask $m$ let $[m]_u=\sum_j 2^j m_{u_j}$ starting at $j=0$. All tables below take value zero at unlisted keys.
+
+Start the score $F_i(m)$ with its listed singleton and pair terms from the pinned input. Each input transfer represents the function $h$ whose keys and values alternate in `entries_flat`. Add $w_u h([m]_u)$ for every list on side `pa` and subtract $w_v h([m]_v)$ for every list on side `pb`. Equal total multiplicities and congruent lists make the sum of expected contributions zero.
+
+In the new file a row $[i,j,x,y,k,v]$ defines $h(k_s)=v_s$. Write $\sigma_i$ for the checked distance-preserving permutation in `FLIP[i]`. Make the following further changes, including both lines when $i=j$.
+
+$$
+\begin{aligned}
+ F_i(m)&\gets F_i(m)-h([m]_x)-h([m]_{\sigma_i x}),\\
+ F_j(m)&\gets F_j(m)+h([m]_y)+h([m]_{\sigma_j y}).
+\end{aligned}
+$$
+
+All four ordered lists have identical squared distance matrices. This suffices for congruence even in lower affine dimension, since the matrices determine the Gram matrices relative to the first point and a linear isometry of spans extends to an orthogonal map. The new terms therefore also cancel in expectation, regardless of their signs or of any overlaps. No independence of patterns is used.
+
+The claimed integer maxima on admissible masks are as follows.
+
+| Probe | Original maximum | Decrease | New maximum |
+|---|---:|---:|---:|
+| X36 | 183650914838 | 12195069 | 183638719769 |
+| D36 | 183050708031 | 12195157 | 183038512874 |
+| D19_refl33 | 168785519333 | 12194908 | 168773324425 |
+| Sum | 535487142202 | 36585134 | 535450557068 |
+
+Here is the completeness argument for the finite verifier. Partition the indices of each probe into consecutive blocks of sizes $(14,11,11)$, $(10,13,13)$ and $(5,14,14)$ respectively. Fix the first block, the core. Every original term meets at most one remaining block, as checked from its support. Thus the old score is $b+a(l)+c(r)$, with $b$ counting the terms wholly inside the core. The two lists of extensions independently omit only masks that already contain a forbidden triple. Order both by decreasing partial score. Let $U$ be the sum over every signed new term of the maximum of zero and all its signed entries. This is an upper bound on the added score, including for terms using both blocks. For target $B_i$, an entire row or a suffix can be skipped when even the largest remaining original score plus $U$ is strictly less than $B_i$. Every other pair of extensions is tested for all forbidden triples and scored with all the new terms. The maximum must equal the target, so this also produces a witness. Signed 64-bit arithmetic suffices because the sum of the absolute table maxima including multiplicities is checked below $2^{60}$ per probe, and code indices use at most 30 bits.
+
+For each of the 49 auxiliary rows in the pinned input, let $S=\sum b_j f(X+Rv_j)$ with integer signs $b_j=\pm1$. Subtract the nonnegative quantity $\lambda S(S-1)/2$ from the total score. This subtracts $\lambda$ for each occupied negatively signed site and $\lambda b_j b_k$ for each occupied unordered pair. The grid coordinates are divided by the listed denominator. For the triangular rows use the origin and the two triples of points $r(2,0),r(-1,\sqrt3),r(-1,-\sqrt3)$ divided by twice that denominator, for the two listed integers $r$. Taking expectations gives
+
+$$
+K d + \sum_r w_r p(r)\le B,\qquad
+ K=1000000000003,\quad B=535450557068.
+$$
+
+The 294 radial terms are specified by `bessel_radii` and `bessel_weights` in the pinned input. The verifier checks their sums by exact squared distance, with $G=\sum_r w_r=-19724771957$.
+
+## 3. Continuum certificate
+
+Put $H(t)=\sum_r w_r J_0(rt)$ and $A=-19725641835$. The assertion is $H(t)\ge A$ for **all** $t\ge0$. The details below justify the interval bounds in the code.
+
+Write $c=\sqrt{2/\pi}$ and $y(x)=\sqrt{x}J_0(x)$ for $x>0$. By [Bessel's equation](https://dlmf.nist.gov/10.2.E1), $y''+qy=0$ for $q=1+1/(4x^2)$. The energy $y^2+(y')^2/q$ has derivative $-q'(y')^2/q^2\ge0$ and tends to $2/\pi$ by the [large-argument expansions](https://dlmf.nist.gov/10.17) for $J_0$ and its derivative. Thus $|J_0(x)|\le c/\sqrt{x}$ and $|J_0'(x)|\le c(\sqrt q+1/(2x))/\sqrt{x}$. For $x>5$, the identity $J_0'''=(2/x^2-1)J_0'+J_0/x$ gives $|J_0'''(x)|\le 5c/(2\sqrt{x})$. At every real argument $|J_0'''|\le1$ by differentiating the [integral representation](https://dlmf.nist.gov/10.9.E1).
+
+On each interval in a block starting at $a$, the checker may use only a prefix of the terms. The omitted absolute contribution is at most $\sum_{\rm omitted} c|w_r|/\sqrt{ra}$, and no term is omitted when $a=0$. For the retained sum minus $A$, let $M$ bound its absolute third derivative using the bounds above with factors $|w_r|r^3$. Interpolate at both endpoints and the midpoint of an interval of half-width $h$. The absolute remainder is at most $Mh^3/(9\sqrt{3})\le Mh^3/15$, since $\max_{|u|\le1}|u(u^2-1)|=2/(3\sqrt3)$. If the three values are $l,m,r'$, the quadratic has Bernstein coefficients $l,2m-(l+r')/2,r'$. All three must strictly exceed the remainder bound plus the omitted contribution. Otherwise the checker tries more terms or bisects. The only binary floating-point conversion orders terms for efficiency. Acceptance uses Arb enclosures and exact dyadic endpoints.
+
+The check covers $[0,32768]$ in 20,718 accepted intervals. For all $t\ge32768$ the same energy estimate gives
+
+$$
+H(t)\ge -\sum_r \frac{c|w_r|}{\sqrt{32768r}} > -19312017673 > A.
+$$
+
+## 4. Fourier conclusion
+
+With Fourier coefficients normalized by the area of the period cell, Parseval gives $\sum_{k\in\mathbb Z^2}|\widehat f(k)|^2=d$ and $\widehat f(0)=d$. Taking the inner product with a translate and averaging its direction gives
+
+$$
+p(r)=\sum_{k\in\mathbb Z^2}|\widehat f(k)|^2 J_0(2\pi |k|r/P).
+$$
+
+The series is absolutely summable, so averaging and the finite signed sum over radii commute with it. The zero mode contributes $Gd^2$ and the remaining modes contribute at least $A(d-d^2)$. Consequently
+
+$$
+869878d^2+980274358168d\le535450557068.
+$$
+
+The left side is increasing for $d\ge0$. At the proposed endpoint the left side minus the right side is $591821609011091476424422/10^{24}>0$. The periodic approximation in Section 1 gives the claimed non-strict bound for arbitrary measurable sets.
+
+## Credits and scope
+
+The framework builds on [Czifra, Dúcz, Madarasi, Varga and Zsámboki](https://arxiv.org/abs/2611.23097) and on earlier work of Ambrus, Csiszárik, Matolcsi, Varga and Zsámboki. The three probes and prior transfers come through Tiruviluamala's v4 data, including the work of André Röhrig, G. Du, Sonny, Devin Wright, Ahraz Arifuddin and Nakul Tiruviluamala, as detailed in the [100a history](https://teorth.github.io/optimizationproblems/constants/100a.html). The new tables, proof and checking code were developed using OpenAI GPT-6.3 Astra in Codex under Andrew Adams Schoen's direction. Gemini examined the hexagon wheel and two midpoint inequalities. Neither suggestion enters this certificate. The source JSON is read separately from the pinned repository. See [licensing and provenance](LICENSE.md). All checks here are on the submitter's side. Third-party replay is welcome.
