@@ -6,6 +6,7 @@ Supporting proof notes, sources, and verification programs for unverified (`*`) 
 
 Recent certificates are linked below. The earlier versions remain available for comparison.
 
+- [29a, independent replay of Tomar’s bound](29a/tomar43/) checks $\tau_5\le 43$ from the rounded certificate. The scripts verify all 60 zonal kernels, 138 matrices and four polynomial residual bounds.
 - [13c, Moser’s convex worm with reflections](13c/nonagon/) proposes $C_{13c}<0.243711744844$ using a rational nonagon. The exact Python checker covers all 299,150 leaves of the compressed certificate.
 - [22g, disjoint projected folds](22g/lower/) proposes $C_{22g}\ge 3.34$ for both annuli and Möbius strips, across all nontrivial knot types under (L1)–(L3).
 - [22f, lower bound 2.062](22f/lower_2062/) gives $C_{22f}\ge 1031/500$ and includes the 190-piece replay.
