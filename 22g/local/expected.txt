@@ -1,0 +1,8 @@
+page-compatible 2832 crossing test survivors 16
+PASS 40320 permutations, 16 specified orders in 3 classes, 18 comparisons
+2 PASS 16 vertex derivatives, 14 positive prices, rank 13, all 14 single-term deletions detected
+0 PASS 16 vertex derivatives, 14 positive prices, rank 13, all 14 single-term deletions detected
+1 PASS 16 vertex derivatives, 14 positive prices, rank 13, all 14 single-term deletions detected
+2 PASS packet comparisons and remaining prices > 1/1000
+0 PASS packet comparisons and remaining prices > 1/1000
+1 PASS packet comparisons and remaining prices > 1/1000
