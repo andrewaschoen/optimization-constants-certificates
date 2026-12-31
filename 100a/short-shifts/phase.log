@@ -1,0 +1,13 @@
+input 3960 1003960 8 16 8000000 294 absolute 3495848615550 errors 15666895907 7077636177 149921
+lowest finite (4088, 4104, -13187485233, 1030) tail lower -3488947326
+complex PASS 62500 blocks, 23 record minima, smallest slack in millionths and location (34844225746655, 61720, 61736) tail millionths 163235638
+scalar cosine audit 3960 1003960 5 20 5000000 error 34088862172 absolute 3495848615549
+scalar PASS 50000 closed blocks and tail, upper rounding per term 1/100000000
+rejected missing rotation records
+rejected unbounded rotation
+rejected wrong scalar block
+rejected unbounded scalar phase
+rejected bad spectral input
+rejected insufficient tail
+rejected insufficient block
+rejected positive low-frequency endpoint
