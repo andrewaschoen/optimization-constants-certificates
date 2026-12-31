@@ -54,6 +54,7 @@ def evaluate(J,k,alpha):
         # R includes angular integration of one named far neighbor.
         # Its radial integral is 1/2. The free internal p also contributes 1/2.
         increment/=2
+        assert isinstance(increment,F)
         print('n =', n, 'lower expression as decimal', float(increment))
         total+=increment
         if n>=2:
@@ -63,7 +64,7 @@ def evaluate(J,k,alpha):
         gam*=b
     print("Extra angles", float(extra))
     return total,extra
-a,u=evaluate(endpoint,2,F('.586'))
+a,u=evaluate(endpoint,F(2),F('.586'))
 b,v=evaluate(center,F(13,6),F(2,3))
 print('Component increments', float(a),float(b),float(a+b))
 assert a>F(5069,10**8) and b>F(5615,10**8)

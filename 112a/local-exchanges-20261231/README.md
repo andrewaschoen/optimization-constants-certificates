@@ -2,6 +2,10 @@
 
 Andrew Adams Schoen · 31 December 2026 · AI-assisted, unrefereed
 
+**Updated bounds.** [Up to seven witnesses](SEVEN.md) gives **0.649392128** conditional on Gupta’s second program, or **0.649485128** with the saving supported by both programs. See the [transfer note](TRANSFER.md) for the inputs. Run check_seven.py and audit_seven.py with the same flags as below. This version also corrects a floating-point division in the original check_triples.py. The separate rational audit and corrected check both support the original estimate.
+
+## Earlier four-witness calculation
+
 The [main proof](PROOF.md) proposes **0.64948591** as an upper bound for the random Euclidean Steiner tree constant [112a](https://teorth.github.io/optimizationproblems/constants/112a.html). It compares a new rule to the actual saving of M. Gupta's dominant-corner rule on the same point set. At unit intensity the expected additional saving per unit area is greater than 0.00013839.
 
 ## Accounting for the gain
@@ -14,7 +18,7 @@ The [main proof](PROOF.md) proposes **0.64948591** as an upper bound for the ran
 | [Four-point paths, two outer-longest cases](PATH.md) | 0.00000010 |
 | Total | 0.00013839 |
 
-The first two rows alone give 0.64949202. The full comparison gives 0.656894 − 0.0072697 − 0.00013839 = 0.64948591. Both endpoints are conditional on the earlier numerical estimates by Coleman and Gupta. See [the sources and assumptions](SOURCES.md). The five-point examples supply separate illustrations and contribute nothing to the table. The individual notes include intermediate bounds with fewer terms. Only the rows above enter the final sum.
+The first two rows alone give 0.64949202. The full comparison gives 0.656894 − 0.0072697 − 0.00013839 = 0.64948591. Both endpoints are conditional on the earlier numerical estimates by Coleman and Gupta. See [the sources and assumptions](SOURCES.md). The five-point examples supply separate illustrations and contribute nothing to the table. The individual notes include intermediate bounds with fewer terms. Only the rows above enter the earlier sum.
 
 ## Verification
 
