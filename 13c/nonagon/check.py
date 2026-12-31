@@ -41,7 +41,7 @@ area=F(0)
 for a,b,h in Q:
     p,q = [(x-A[0],y-A[1]) for x,y in verts if 100*(a*x+b*y)==h]
     area += abs(cross(p,q))/2
-assert area < F(243711744844,10**12)
+assert area < F(243696575697,10**12)
 print("area",area,flush=True)
 counts=Counter()
 trials=[]
@@ -196,7 +196,7 @@ with (gzip.open if cert.endswith('.gz') else open)(cert,'rb') as f:
     assert all(chord[i*n+(i+1)%n]==Q[i] for i in range(n))
     node(f)
     assert not f.read().strip()
-assert counts['leaves']==299150 and counts['order']==8159
-assert counts['reflected']==20895 and counts['direct']==23138
+assert counts['leaves']==350074 and counts['order']==9408
+assert counts['reflected']==23945 and counts['direct']==27357
 assert family.cache_info().currsize==48
 print('PASS',dict(counts),'families',family.cache_info().currsize)

@@ -8,15 +8,15 @@ $$
 Xx+Yy\le H/100.
 $$
 
-**Claim.** Every rectifiable plane curve of length at most one admits an isometric copy in $Q$, allowing a reflection. The area is strictly below $0.243711744844$. Its exact value is
+**Claim.** Every rectifiable plane curve of length at most one admits an isometric copy in $Q$, allowing a reflection. The area is strictly below $0.243696575697$. Its exact value is
 
 ```text
-1078205969685661081974360693864741272656950142924579444570548103
+1078138859806585633692200196191543092243504897608627982406774023
 divided by
 4424103443913277179163443252617973811502617215275476401523200000
 ```
 
-This is a separate reproducible certificate for a rounded variant of [Junhui Choi’s nonagon](https://doi.org/10.5281/zenodo.25560179). Choi reports a smaller area, and the [13c notes](https://github.com/teorth/optimizationproblems/blob/main/constants/13c.md#additional-comments-and-links) mention still smaller claims. No priority or record is claimed. The proof below uses the finite hull, antipodal edge and cut arguments of the cover literature, in particular [Joost de Winter’s work on the orientation-preserving problem](https://github.com/JoostdeWinter/moser-worm-cover/tree/09fc254907539ae87712e818f818b82c758f740e). The trials here can have either determinant. This particular certificate has no claimed Lean formalization.
+This is a separate reproducible certificate for a modification of [Junhui Choi’s nonagon](https://doi.org/10.5281/zenodo.25560179). The [13c notes](https://github.com/teorth/optimizationproblems/blob/main/constants/13c.md#additional-comments-and-links) mention smaller reported covers. No priority or record is claimed. The proof below uses the finite hull, antipodal edge and cut arguments of the cover literature, in particular [Joost de Winter’s work on the orientation-preserving problem](https://github.com/JoostdeWinter/moser-worm-cover/tree/09fc254907539ae87712e818f818b82c758f740e). The trials here can have either determinant. This particular certificate has no claimed Lean formalization.
 
 ## Reproduction
 
@@ -28,9 +28,9 @@ python3 -IB check.py
 python3 -IB controls.py
 ```
 
-The last command is optional. It tests four deliberately damaged copies and needs about 80 MB of temporary disk space. The checker refuses optimized mode because it uses assertions. The certificate is a gzip-compressed text tree. The check uses unbounded integers and rational arithmetic, with no tolerance or fixed precision.
+The last command is optional. It tests four deliberately damaged copies and needs about 100 MB of temporary disk space. The checker refuses optimized mode because it uses assertions. The certificate is a gzip-compressed text tree. The check uses unbounded integers and rational arithmetic, with no tolerance or fixed precision.
 
-The [replay log](replay.txt) records 48 polygons, 23,138 direct and 20,895 reflected trials, 8,159 order splits, 299,150 leaves and 30,222,545 tested cuts. The search heuristics and the program generating the tree are unnecessary for checking it.
+The [replay log](replay.txt) records 48 polygons, 27,357 direct and 23,945 reflected trials, 9,408 order splits, 350,074 leaves and 36,507,535 tested cuts. The search heuristics and the program generating the tree are unnecessary for checking it.
 
 ## From curves to a polygonal visiting path
 
@@ -104,6 +104,10 @@ $$
 $$
 
 This contradicts the strict leaf inequality. Every hypothetical counterexample would select a branch at every trial and comparison, and every branch terminates in a checked leaf.
+
+## Earlier version
+
+The [previous polygon and certificate](https://github.com/andrewaschoen/optimization-constants-certificates/tree/4691ae79c4e12a8a7cbc022ac9c36157110da555/13c/nonagon) prove the weaker bound $0.243711744844$. The new polygon keeps all nine normals and changes the offsets. The checker uses the same proof and arithmetic, with updated area and tree counts.
 
 ## Provenance
 
