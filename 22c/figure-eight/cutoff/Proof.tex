@@ -1,0 +1,130 @@
+\subsection*{Changing the last cutoff}
+The statement below concerns the proof and the numerical files
+of \href{https://doi.org/10.5281/zenodo.25746537}{version 1.0.0}.
+Use the correction on p.~361 of the supplement recorded in the
+Notes there. In row $q$ of Proposition S121, if $\alpha'\ge\pi/2$,
+then $W'^2\ge t^2+R'^2\ge2$. Keeping the term $E(W')$ gives
+$\lambda\ge2.299+\pi+k+\pi/2+E(\sqrt2)>7.91$. This proves
+$\alpha'<\pi/2$ throughout the required range.
+
+\begin{lemma}
+Let $7.82\le b\le 7.822$, and take $c=b/2$.
+In the tests of Propositions S160 and S161 and Theorem S162
+replace the upper bounds $7.82$ and $3.91$ by $b$ and $c$.
+If all the indicated tests succeed, $R(4_1)>4\pi+b$.
+\end{lemma}
+
+\begin{proof}
+Suppose otherwise and take a limiting active flipped tuple
+on a minimizing curve, choosing $p+v\le c$.
+Propositions S151 and S147 apply directly. The first gives
+$z\in B$. We detail which parts of the later estimates
+need no recomputation.
+
+\paragraph{The first hit.}
+Keep the original (RT3) and its additional eight entries
+with the check (RT6) of Proposition S160, using $b$ in
+the two estimates at $W=2.40$. In the preliminary argument
+of Proposition S157 use the weaker budgets $7.85,3.925$ as
+before. Indeed (WA3) still gives $W<2.40$, and
+\[
+ p+v-\beta\le\min(3.925-\beta,7.85-B_1)\le3.275,
+ \qquad E(4.10)+k>3.275 .
+\]
+The table suffices to $\beta=.65$, and the first entry of
+the minimum suffices beyond. Thus $r<4.10$.
+A lower bound $\pi$ on this minimum requires
+$.55<\beta<.79$, and a lower bound strictly greater than
+$3.25$ requires $.65<\beta<.675$.
+Consequently the angular exclusions, including
+$\alpha<\pi/2$, persist.
+When $p+v>3.65$ we have $q+u<4.172<4.20$.
+In particular in the obtuse case with $z'\in P$,
+$q+u-\pi-k<.346<.374$. The acute or right case would
+give $q+u>4.225$. For $z'\in A$ the bound $\beta'>.65$
+uses $4.60-.65>3.925$. This verifies the hypotheses for
+the old auxiliary tables. Now use the common test and
+(ZF5), (ZF6) with $b,c$ and the full entries of (RT6).
+They give the conclusion of Proposition S160.
+
+\paragraph{The second hit.}
+As in Theorem S155 there is now a second hit with distinct
+lifted labels on the incoming side. Use Proposition S158
+up to the scalar tests, since the preliminary estimates there
+use $7.85,3.925$. For $Z_m\ge1$ the upper bound $H<3.80$
+uses $2.90+c(3.80)+3.80+1>7.85$, with $c(H)$ the angular
+term of that argument. For $Z_m<1$ use $H<W+1$.
+In excluding $m\in\gamma_{xc}$ we have $s<1.124<1.35$.
+Thus the row with lower bound $3.91$ still applies. This
+and all other \emph{lower} bounds in the tables stay fixed.
+By the tests of Proposition S161 at $b,c$ we obtain $m\in A$.
+
+For clarity, in the rounded window gain of \code{inside782.cpp}
+put $N=2^{31}$, $c_0=2\lfloor{\tt pl}/3\rfloor/N$.
+The function $4\sin(x/2)-x$ has its maximum on $[0,\pi]$
+at $2\pi/3$, within $2\cdot10^{-9}$ of $c_0$. Its second
+derivative has modulus at most one. The loss from using $c_0$
+is therefore below $2\cdot10^{-18}$. Since
+\[
+ 2941422338.6<N(2\sqrt3-2\pi/3)<2941422338.8
+\]
+by bounding $\pi,\sqrt3$ to $10^{-12}$, upward rounding
+on this grid already covers that loss. This justifies the
+clipping even at the maximum. The Python test has a further
+sine allowance.
+
+\paragraph{The transverse cut.}
+Keep (RT3) as in Theorem S155 in this part.
+The initial box and the scan of (ZA7) are valid since
+\[
+ 2.90+2+2E(2.90)>7.822,\qquad 2.90+5+1>7.822,\qquad
+ \frac{(7.822-\sin(1)-.75-G(1.30))/2+.75}{\sin(.75)}<5 .
+\]
+For the tilt after (ZA9) use $\pi/2+2+.35>3.911$.
+The two remaining checks with $\Lambda=b$ and cap $c$
+exclude $m\in A$, the last possibility.
+\end{proof}
+
+\begin{theorem}
+In diameter-one rope,
+\[
+                    R(4_1)>4\pi+7.822=20.388370614\ldots .
+\]
+\end{theorem}
+\begin{proof}
+Take $b=7.822$ and $c=3.911$ in the lemma.
+The table, first hit, second hit and transverse cut tests all
+succeed. Here are the details to reproduce the exclusion.
+
+\paragraph{First hit.}
+The program \code{rt782.py} tests (RT6) with unchanged table
+entries. The common first test and (ZF5) in \code{post782.py}
+visit $3113$ and $82361$ boxes. For the location test near
+$a$, use \code{locations.py 782200} with the same initial
+box as in \code{post782.py} of the archived version.
+The two budgets are the input divided by $10^5$ and $2\cdot10^5$,
+respectively, rounded upwards on the arithmetic grid.
+Use fifteen bisections instead of nine in \code{Ecap}.
+In \code{shrink} use fourteen bisections instead of six
+when the current width of the $r$ interval is less than
+$.002$ rounded down. These changes repeat the same valid
+upper endpoint tests. In particular if a midpoint cannot
+be rejected, the upper endpoint is retained. The full
+location test takes $357177$ boxes. In (ZF6)
+\code{pre782.cpp} takes $412089$ boxes.
+
+\paragraph{Second hit and transverse cut.}
+In the order of Proposition S161, the three scalar tests
+take $3323,5259,57$ boxes. The three tests on $Q$ with
+$Y\ge1$ take $5419,3495,3453$ boxes. These are in
+\code{s782.py}. The two tests in \code{pb782.cpp} take
+$3007,2151$ boxes, and \code{inside782.cpp} takes $34635$.
+Use \code{-DLIMIT=7822} in all three C++20 programs,
+including \code{pre782.cpp}. Use \code{-DBUDGET=78220}
+in \code{smark780.cpp} and retain the split at $W=1.75$.
+The two runs take $692031,32171$ boxes with $3824671,140947$
+inner iterations respectively. This exhausts the tests of
+the lemma. The command \code{sh replay.sh} in the accompanying
+\code{cutoff} directory gives the complete sequence of
+checks for the changed budgets.
+\end{proof}

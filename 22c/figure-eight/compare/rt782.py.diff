@@ -1,0 +1,9 @@
+--- general/rt782.py
++++ rt782.py
+@@ -106,4 +106,4 @@
+     first()
+-assert pl+N-u(920)+l(2400)+2*E(l(2400))+ml(l(2400),cosl(u(920)))-pu//2+l(920)>u(7820)
+-assert pl+N-u(400)+ml(l(2400),cosl(u(400)))+2*E(l(2400))>u(7820)
++assert pl+N-u(920)+l(2400)+2*E(l(2400))+ml(l(2400),cosl(u(920)))-pu//2+l(920)>u(7822)
++assert pl+N-u(400)+ml(l(2400),cosl(u(400)))+2*E(l(2400))>u(7822)
+ assert il(L(N,u(1650)))+il(L(N,u(2400)))>u(920)

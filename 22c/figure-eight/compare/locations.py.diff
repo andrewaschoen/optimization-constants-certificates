@@ -1,0 +1,213 @@
+--- general/post782.py
++++ locations.py
+@@ -2,3 +2,8 @@
+ from fastangles import *
+-Lim,CMax=7820,3910
++import sys
++cut=int(sys.argv[1])
++assert 782000<cut<=782200
++Lim=U(cut,100000)
++CMax=U(cut,200000)
++print('Testing',cut,'/ 100000',flush=True)
+ if not __debug__:raise RuntimeError('enable assertions')
+@@ -24,5 +29,5 @@
+ def cap(a,b):
+-    v=u(CMax)-a
++    v=CMax-a
+     for z,B in [(100,4990),(150,4980),(200,4960),(250,4940),(300,4910),(350,4880),(400,4850),(450,4820),(500,4780),(550,4710),(600,4650),(620,4660),(635,4645),(650,4630),(660,4620),(670,4610),(680,4600),(690,4590),(700,4580),(750,4510),(800,4450),(850,4390),(900,4330),(920,4300)]:
+-        if b<=l(z):return min(v,u(Lim-B))
++        if b<=l(z):return min(v,U(cut-100*B,100000))
+     return v
+@@ -123,3 +128,3 @@
+     lo=N;hi=2*N
+-    for _ in range(9):
++    for _ in range(15):
+         mid=(lo+hi)//2
+@@ -206,3 +211,3 @@
+         aq=min(qe,q0+2*extra)
+-        if aq+Q+angle+Y>u(Lim)+up(pu,2)+k:return True
++        if aq+Q+angle+Y>Lim+up(pu,2)+k:return True
+         for d0 in (500,620,750,570,670,430):
+@@ -218,3 +223,3 @@
+             gain=2*d-Sn(up(A,2))+sn(A//2-2*d)+sn(delt)-delt
+-            if aq+Q+angle+Y+gain>u(Lim)+up(pu,2)+k:return True
++            if aq+Q+angle+Y+gain>Lim+up(pu,2)+k:return True
+     return False
+@@ -226,3 +231,3 @@
+     x,y=r;s,t=R;v,z=w
+-    for _ in range(6):
++    for _ in range(14 if (y-x)<l(2) else 6):
+         m=(low+hi)//2
+@@ -237,3 +242,3 @@
+             gain=max(gain,b0-m+2*dw-Sn(up(a0,2))+sn(a0//2-2*dw))
+-        if Q+q0+max(jmin,m+gain)+N+hh>u(Lim)+up(pu,2):hi=m;continue
++        if Q+q0+max(jmin,m+gain)+N+hh>Lim+up(pu,2):hi=m;continue
+         if hh>=-N//2 and m<pl and m>=l(720) and c>0:
+@@ -263,3 +268,3 @@
+                 gain=max(gain,sn(e)-e+2*dw-Sn(up(a0,2))+sn(a0//2-2*dw))
+-        if Q+q0+max(jmin,m+gain)+N+hh>u(Lim)+up(pu,2):hi=m
++        if Q+q0+max(jmin,m+gain)+N+hh>Lim+up(pu,2):hi=m
+         else:low=m
+@@ -277,3 +282,2 @@
+     return t<l(2820) and h<l(1650) and b<l(2700) and d<l(1280) and d-D(t)<l(670) and x>mu(h,Co(a))
+-near_ok=box("near a",[(0,pu),(N,u(4100)),(N,u(2400))],coarse)
+ 
+@@ -299,3 +303,3 @@
+     e=radial(w,g)
+-    V=min(cap(a,b)+b,u(CMax))
++    V=min(cap(a,b)+b,CMax)
+     bgt=cap(a,b)-alpha-N-e-E(r)
+@@ -333,3 +337,3 @@
+     if c>0:q0=max(q0,2*c+2*min(pl//4,c)+co(2*min(pl//4,c)))
+-    if Q+q0>u(Lim):return True
++    if Q+q0>Lim:return True
+     if pl-T+f+k+B0+v<=V and t+f+v+G(U0)+B0<=V:return False  # A
+@@ -338,5 +342,5 @@
+     cnq=max(C0,cn(hq))
+-    if cnq+G(U0)<=V-p+L0 and max(p+la+G(N)+G(Ecap(rem))-L0,la+g-T+e+H+G(H)+G(U0)+E(U0))<=u(Lim):
+-        if p+cnq+t+radial(x,t)<=V+pu and p+la+gq(H,x,y,t)+t<=u(Lim)+pu:return False # Q
+-    if Q+min(la+C0,2*N+h0+lb)+G(H)<=u(Lim):return False      # B
++    if cnq+G(U0)<=V-p+L0 and max(p+la+G(N)+G(Ecap(rem))-L0,la+g-T+e+H+G(H)+G(U0)+E(U0))<=Lim:
++        if p+cnq+t+radial(x,t)<=V+pu and p+la+gq(H,x,y,t)+t<=Lim+pu:return False # Q
++    if Q+min(la+C0,2*N+h0+lb)+G(H)<=Lim:return False      # B
+     # P
+@@ -354,7 +358,7 @@
+     hd=max(0,min(pl//4,h0))
+-    if Q+qe+N+2*h0+2*hd-N+co(2*hd)-up(pu,2)>u(Lim):
++    if Q+qe+N+2*h0+2*hd-N+co(2*hd)-up(pu,2)>Lim:
+         j1=-N
+-    else:j1=u(Lim)-Q+theta-radial(max(N,C0),pl//2-theta)-qe
+-    j1=min(j1,u(Lim)-Q+up(pu,2)-N-h0-qe)
+-    j1=min(j1,u(Lim)-Q+pu-(2*N+h0)-q0)
++    else:j1=Lim-Q+theta-radial(max(N,C0),pl//2-theta)-qe
++    j1=min(j1,Lim-Q+up(pu,2)-N-h0-qe)
++    j1=min(j1,Lim-Q+pu-(2*N+h0)-q0)
+     if h0>0 and j1>=0:
+@@ -365,3 +369,3 @@
+             if 2*h0>Sn(2*d)-min(sn(c1),sn(c2))+max(0,2*(j1+d)-pl):
+-                j1=min(j1,u(Lim)-Q+up(pu,2)-N-h0-qe-d+up(Sn(2*d),2))
++                j1=min(j1,Lim-Q+up(pu,2)-N-h0-qe-d+up(Sn(2*d),2))
+                 if j1<0:break
+@@ -369,6 +373,6 @@
+     # z' on P
+-    if qe>q0 and Q+l(4225)<=u(Lim):
+-        if Q+3*(pl//2)+N-2*theta<=u(Lim):return False
+-        j2=u(Lim)-Q+theta-pl-k
+-        if h0>0:j2=min(j2,mu(u(Lim)-Q-pl-k,N+U(N,h0)))
++    if qe>q0 and Q+l(4225)<=Lim:
++        if Q+3*(pl//2)+N-2*theta<=Lim:return False
++        j2=Lim-Q+theta-pl-k
++        if h0>0:j2=min(j2,mu(Lim-Q-pl-k,N+U(N,h0)))
+         j1=max(j1,j2)
+@@ -394,3 +398,3 @@
+         h2=max(h0,L(hx,2*(r1 if hx>=0 else r)))
+-        j1=min(j1,u(Lim)+up(pu,2)-V+extra-N-h2-q0)
++        j1=min(j1,Lim+up(pu,2)-V+extra-N-h2-q0)
+         if j1<j0:return True
+@@ -402,3 +406,3 @@
+                 if 2*h2>Sn(2*dw)-min(sn(c1),sn(c2))+max(0,2*(j1+dw)-pl):
+-                    j1=min(j1,u(Lim)+up(pu,2)-V+extra-N-h2-q0-dw+up(Sn(2*dw),2))
++                    j1=min(j1,Lim+up(pu,2)-V+extra-N-h2-q0-dw+up(Sn(2*dw),2))
+                     if j1<j0:return True
+@@ -406,93 +410,10 @@
+     return False
++problem=((3015248324196,3015248324368),(4398064649134,4398064649367),(4398046511104,4398046511270),(6908435304574,6908435304776))
++if not loc(*problem):
++    print('unresolved in focused test')
++    sys.exit(3)
++print('focused box excluded',flush=True)
+ loc_ok=box("near a, positions",[(0,u(2700)),(N,u(2820)),(N,u(1650)),(0,up(pu,2))],loc)
+-def post(B,R,W,A):
+-    a,b=B;x,y=R;w,h=W;t,T=A
+-    z=cb(B,R,W)
+-    if z is None:return True
+-    V,r,t1,alpha,base,g,e=z
+-    if b<=pl//2:
+-        qmin=qplanes(a,b,w,h)[5]
+-        if qmin+E(r)+base+a+E(w)>u(Lim):return True
+-        if ml(w,sn(a))>=Co(a) and qmin+w+a+E(w)>u(Lim):return True
+-    ang=max(0,g-T)
+-    lam=base+E(r)+k
+-    if lam+D(h)>V:return True
+-    m=max(D(h),k-eup(h),radial(2*N,ang),N if ang>=up(pu,2) else 0)
+-    M=max(G(h),ang+m,lower(w,h,2*N,10*N,ang))
+-    if ang>=up(pu,2):
+-        m=max(m,N+radial(w,ang-up(pu,2)))
+-        M=max(M,ang+m,pl-AT(mu(h,Sn(ang)),N-mu(w,min(0,Co(ang))))+E(rl(N+sl(w)-2*mu(w,min(0,Co(ang))))))
+-    # E(T)+L atop angle eta at least k ; angular total ≥pi+g
+-    Y=max(k+t+M,g+k+m)
+-    if E(x)+E(r)+Y>min(V+b,u(CMax)):return True
+-    if t>=up(pu,2):Y=max(Y,t+N+M)
+-    if E(x)+E(r)+Y>min(V+b,u(CMax)):return True
+-    if E(x)+E(r)+lower(w,h,N,10*N,g)>V+b:return True
+-
+-    if b>l(1500) or h>l(2250):return False
+-    d=min(V-base-E(r)-m,min(V+b,u(CMax))-E(r)-E(x)-t-M)
+-    if d<k:return True
+-    if d>=E(3*N):return False
+-    H=inv(d)-N
+-    if H<l(1070):
+-        t0=min(N,U(ru(3*(su(H)-N)),H))
+-        gap=max(0,pl//3-iu(t0))
+-        if d<k+(gap-Sn(gap))//2:return True
+-    c,C,si,la,lb,q0=qplanes(a,b,w,h)
+-    nd=ndist(c,C,si,alpha,T,H)
+-    vy=N if t>=up(pu,2) else max(k,min(t+E(max(N,2*co(t))) if t<=pl//4 else N,pl//2-min(T,up(pu,2))+G(H)))
+-    Y=max(Y,t+vy+M,g+vy+m)
+-    if E(x)+E(r)+Y>min(V+b,u(CMax)):return True
+-    p=E(r)+Y
+-    Q=p+E(x)
+-    if Q+q0>u(Lim):return True
+-    ahead=pl-T+G(H)+M+E(x)
+-    if t>=u(1920):
+-        s0=sn(min(pl//4,max(0,pl-T)))
+-        J=ml(pl-2*N,L(s0,2*s0+Co(min(pl//4,max(0,pl-T)))))
+-        ahead=max(ahead,t+N+J+radial(r,pl-T)+E(x)+M)
+-    JG=G(H)+G(N)
+-    if t>=up(pu,2):
+-        rem=min(u(CMax),V+b)-E(x)-E(r)-t-N-M
+-        if rem<0:return True
+-        if rem<k:JG=max(JG,G(Ecap(rem))+G(N))   # D <= 1 + Ecap(rem) via H−1+E(U) bound
+-    if ahead<=min(u(CMax),V+b):return False
+-    elif max(p-T+gq(H,r,t1,pl-T),M+JG-pu)+la<=u(Lim):
+-        hx=sl(x)+N-su(t1)-su(H)-2*mu(mu(t1,H),max(0,Co(t)))
+-        hh=max(c-mu(H,max(0,Co(max(0,alpha-T)))),L(hx,2*(y if hx>=0 else x)))
+-        if p+cn(hh)-T+radial(r,pl-T)<=min(u(CMax),V+b):return False
+-    if Q+min(la+max(0,N+c-H),nd+lb)+G(H)<=u(Lim):return False
+-    elif q0+E(x)+E(r)+vy+t+G(H)+ndist(c,C,si,alpha,T,N)<=u(Lim):
+-        if T>=alpha:return False
+-        if b>pl//2 or x<=C or AT(mu(h,Sn(b)),x-C)+T>pl//2:return False
+-        yy=si+sn(alpha-T)
+-        xx=N+c-Co(alpha-T)
+-        if N+c<mu(H,Co(alpha-T)):return False
+-        dp=pl-AT(yy,xx)+E(rl(sl(xx)+sl(yy))) if yy>=N else pl//2+xx
+-        if q0+E(x)+E(r)+vy+t+G(H)+dp<=u(Lim):
+-            qe=max(q0,newq(Q,a,b,c),charge(c,E(x),min(V+b,u(CMax)))) if Q>u(3650) else q0
+-            if not supportN(a,b,alpha,AT(mu(h,Sn(b)),x-C),t,T,c,C,si,H,Q,q0,qe):return False
+-    return True
+-post_ok=box("post",[(0,pu),(N,u(4100)),(N,u(2400)),(0,pu)],post)
+-
+-small=[(340,2320),(400,2500),(450,2630),(480,2710),(500,2760),(520,2810),(540,2860)]
+-for c,v in small:assert op2(l(800),l(c),u(v))
+-
+-# Endpoints and constants
+-assert pl+N-u(400)+ml(l(2400),co(u(400)))+2*E(l(2400))>u(Lim)
+-assert pl+N-u(920)+l(2400)+2*E(l(2400))+radial(l(2400),pl//2-u(920))>u(Lim)
+-assert ml(l(2400),sn(l(400)))>Co(l(400))
+-assert l(2400)+E(l(2400))+l(920)>u(CMax)
+-assert pl//2+at(l(2400),u(4100))+E(l(2600))+E(l(2400))>u(CMax)
+-assert E(l(4100))+k>u(3275)
+-assert l(650)+co(u(650))-up(pu,3)>u(398)
+-assert l(650)+E(2*co(u(650)))>u(990)
+-assert E(l(1755))>u(460) and G(u(1755))>N
+-assert l(4600)-u(650)>u(CMax)
+-assert pl+E(3*N)>u(CMax)  and pl//3>u(1040)
+-assert l(1210)-u(416)>up(pu,4)
+-assert u(1930)+u(416)<3*(pl//4)
+-assert pl//2+u(334)<l(1920)
+-assert l(2080)<2*(pl//3)
+-assert near_ok and loc_ok and post_ok
+-print('f782 common PASS')
++
++if not loc_ok: sys.exit(3)
++print("Locations PASS",cut)

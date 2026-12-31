@@ -1,0 +1,106 @@
+--- general/s782.py
++++ s782.py
+@@ -66,3 +66,3 @@
+     if ml(w,sinl(a))>=cosu(a):n=max(n,w)
+-    if n+E(w)+a>u(3910):return True
++    if n+E(w)+a>u(3911):return True
+     xi=radial(w,pl//2-b)
+@@ -110,3 +110,3 @@
+     P=at(sl(w)+a,t)+E(rl(N+sl(w)+2*a))+E(w)
+-    if P+pl//2>u(3910):return True
++    if P+pl//2>u(3911):return True
+     f=P-b
+@@ -242,3 +242,3 @@
+             f=n+E(w)
+-            bmax=min(up(pu,2) if full else up(pu,4),u(3910)-f)
++            bmax=min(up(pu,2) if full else up(pu,4),u(3911)-f)
+             if bmax<0:continue
+@@ -246,3 +246,3 @@
+             l1=max(lowerD(a+t,b+d,w,h,Co(delta)),delta+ml(a,sn(min(delta,pl//2)))+radial(t,delta))
+-            if f+l1+x+2*E(x)+l2<=u(7820):return False
++            if f+l1+x+2*E(x)+l2<=u(7822):return False
+     return True
+@@ -257,3 +257,3 @@
+             f=n+E(w)
+-            bcap=min(up(pu,2) if full else AT(N,w),u(3910)-f)
++            bcap=min(up(pu,2) if full else AT(N,w),u(3911)-f)
+             if bcap<0:continue
+@@ -272,3 +272,3 @@
+             f=n+E(w)
+-            bmax=min(up(pu,2) if full else AT(N,w),u(3910)-f)
++            bmax=min(up(pu,2) if full else AT(N,w),u(3911)-f)
+             if bmax<0:continue
+@@ -279,3 +279,3 @@
+             l1=max(lowerD(a+t,b+d,w,h,Co(delta)),delta+ml(a,sn(min(delta,pl//2)))+radial(t,delta),ang+radial(t,ang))
+-            if f+x+2*E(x)+max(l1+l2,wc+max(l1,Ftail(ang-eta)))<=u(7820):return False
++            if f+x+2*E(x)+max(l1+l2,wc+max(l1,Ftail(ang-eta)))<=u(7822):return False
+         return True
+@@ -336,4 +336,4 @@
+     Y,l2,B=cc(S,H,T,A)
+-    upper=max(l(2770)-diff,l(2400) if pl-q>=u(590) and l(3050)+e+B>u(7820) else 0,l(2500) if pl-q>=u(680) else 0,l(2680) if pl-q>=u(900) else 0) if outer else l(2900)
+-    if upper+e+x+E(x)+pl-q+gs(d)>u(7820):return True
++    upper=max(l(2770)-diff,l(2400) if pl-q>=u(590) and l(3050)+e+B>u(7822) else 0,l(2500) if pl-q>=u(680) else 0,l(2680) if pl-q>=u(900) else 0) if outer else l(2900)
++    if upper+e+x+E(x)+pl-q+gs(d)>u(7822):return True
+     D=a+t
+@@ -341,4 +341,4 @@
+     if outer:
+-        if Y<N or base+B>u(7820):return True
+-    if outer and regime and l(2980)+e+B>u(7820):return True
++        if Y<N or base+B>u(7822):return True
++    if outer and regime and l(2980)+e+B>u(7822):return True
+     bo=l(2980) if outer and regime else l(2910) if y<=l(1350) else l(2900)
+@@ -353,11 +353,11 @@
+                 if pu-p<=l(g0):bo=max(bo,l(3010 if regime==1 else goal))
+-    if outer and bo+e+B>u(7820):return True
++    if outer and bo+e+B>u(7822):return True
+     if outer and regime and q<l(1500):
+-        bo=acute_extra(a,b,t,d,q,bo,e,u(7820)-B)
+-        if bo+e+B>u(7820):return True
++        bo=acute_extra(a,b,t,d,q,bo,e,u(7822)-B)
++        if bo+e+B>u(7822):return True
+     if outer and regime==0:upper=bo
+-    if outer and regime and l(3180)+e+B>u(7820) and b<=l(1200) and eup(d)+Cup(b)<l(334):
++    if outer and regime and l(3180)+e+B>u(7822) and b<=l(1200) and eup(d)+Cup(b)<l(334):
+         for g0,g1,goal in ((260,370,2270),(350,470,2320),(450,570,2370),(550,670,2420),(650,770,2470)):
+             if pl-q>=u(g0) and pu-p<=l(g1):upper=max(upper,l(goal))
+-    if outer and regime and l(3090)+e+B>u(7820) and b<=l(1200) and eup(d)+Cup(b)<l(334):
++    if outer and regime and l(3090)+e+B>u(7822) and b<=l(1200) and eup(d)+Cup(b)<l(334):
+         for g0,g1,goal in ((260,370,2580),(350,470,2700),(450,570,2730),(550,670,2740),(650,770,2750)):
+@@ -365,10 +365,10 @@
+     if outer and regime==2:upper=max(upper,l(2900)-diff)
+-    if outer and ((pl-q>=u(470) and l(3050)+e+B>u(7820)) or pl-q>=u(675)):upper=max(upper,l(2510))
+-    if outer and ((pl-q>=u(540) and l(3190)+e+B>u(7820)) ):upper=max(upper,l(2550))
++    if outer and ((pl-q>=u(470) and l(3050)+e+B>u(7822)) or pl-q>=u(675)):upper=max(upper,l(2510))
++    if outer and ((pl-q>=u(540) and l(3190)+e+B>u(7822)) ):upper=max(upper,l(2550))
+     if outer:
+         upper=max(upper,bo-eup(b))
+-        end=u(7820)-upper-e-x-E(x)-l2+q
++        end=u(7822)-upper-e-x-E(x)-l2+q
+         if end<pl+G(Y):
+             psi=p+at(ml(a,min(sn(p),sn(q))),y-Wmul(co(q),a,b))
+-            if bo+e+x+2*E(x)+both(psi,d,max(N,Y))>u(7820):return True
++            if bo+e+x+2*E(x)+both(psi,d,max(N,Y))>u(7822):return True
+         if end<pl+G(Y):
+@@ -376,3 +376,3 @@
+             bb=bo
+-            cap=u(7820)-bb-e-x-2*E(x)
++            cap=u(7822)-bb-e-x-2*E(x)
+             if cap<0 or cutfirst(psi,t,d,min(cap-G(Y),cap+end-pl))>cap or min(cap-G(Y),cap+end-pl)<G(d):return True
+@@ -394,6 +394,6 @@
+                     gain=(angle+aux-4*Sn(up(aux,2)))//5
+-                    if upper+e+x+E(x)+pl//2+N+V+gain+min(0,dl-mu(Y,eta))>u(7820):return True
+-            if not regime and y<=l(1350) and l(3910)-2*eta+wc+x+2*E(x)>u(7820):return True
+-            if regime and l(3950)-2*eta+wc+x+2*E(x)>u(7820) and bigW(a,b,t,d,q,l2,x):return True
+-            if shiftTest(d,t,y,bo,dl,wc,eta,regime,u(7820)-x-2*E(x),lambda:not regime or bigW2(a,b,t,d,q,l2,x,wc,eta,dl)):return True
++                    if upper+e+x+E(x)+pl//2+N+V+gain+min(0,dl-mu(Y,eta))>u(7822):return True
++            if not regime and y<=l(1350) and l(3910)-2*eta+wc+x+2*E(x)>u(7822):return True
++            if regime and l(3950)-2*eta+wc+x+2*E(x)>u(7822) and bigW(a,b,t,d,q,l2,x):return True
++            if shiftTest(d,t,y,bo,dl,wc,eta,regime,u(7822)-x-2*E(x),lambda:not regime or bigW2(a,b,t,d,q,l2,x,wc,eta,dl)):return True
+             w=min(rl(3*N),max(0,pl-end))
+@@ -409,4 +409,4 @@
+             rg=max(rp+base2,base1+E(x)+cstar-iu(up(cstar,2)))
+-            if rg+psi+x+E(x)>u(7820):return True
+-            if (l(3640) if regime==1 else l(3480))+psi+max(k-eup(max(N,Y)),w-iu(up(w,2)))+x+2*E(x)>u(7820):return True
++            if rg+psi+x+E(x)>u(7822):return True
++            if (l(3640) if regime==1 else l(3480))+psi+max(k-eup(max(N,Y)),w-iu(up(w,2)))+x+2*E(x)>u(7822):return True
+         if end<pl+G(Y) and max(h-l for l,h in (H,T,S,A))<256:

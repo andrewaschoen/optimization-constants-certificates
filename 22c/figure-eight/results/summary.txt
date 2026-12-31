@@ -1,0 +1,42 @@
+Completed rt782
+long 347 boxes PASS
+CHECK 700 4580
+short 105 boxes PASS
+two far 67 boxes PASS
+long 355 boxes PASS
+PASS
+Completed post782
+double 1979120929996 11566862324204 79 boxes PASS
+double 2111062325329 11918706045092 93 boxes PASS
+double 2199023255552 12138608370648 109 boxes PASS
+double 2286984185774 12358510696203 119 boxes PASS
+double 2374945115996 12578413021758 139 boxes PASS
+f782 common PASS
+Completed s782
+obtuse 5259 boxes PASS
+s 57 boxes PASS
+Q out 0 5419 boxes PASS
+Q out 1 3495 boxes PASS
+Q out 2 3453 boxes PASS
+s782 Python branches PASS
+Completed locations
+double 3430476278661 14425592556422 1033 boxes PASS
+double 3650378604216 14601514416866 735 boxes PASS
+double 3958241859993 14909377672643 591 boxes PASS
+focused box excluded
+near a, positions 357177 boxes PASS
+Locations PASS 782200
+Completed pre782
+pre 7822 412089 boxes PASS (0)
+Completed pb-out
+PB out 7822 3007 boxes PASS
+Completed pb-in
+PB in 7822 2151 boxes PASS
+Completed inside782
+visited 20000 boxes (failure stage 7)
+Q in 7822 34635 boxes PASS
+Completed smark
+Checkpoint 250000 inner 1317739 top W 1.457031 h 0.131250 H 1.171875 r 1.043945
+Checkpoint 500000 inner 2813406 top W 1.480469 h -0.075000 H 1.046875 r 1.043945
+nodes 692031 inner 3824671 pass
+nodes 32171 inner 140947 pass

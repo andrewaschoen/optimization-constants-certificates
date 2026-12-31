@@ -1,0 +1,12 @@
+--- general/pre782.cpp
++++ pre782.cpp
+@@ -3,3 +3,3 @@
+ #ifndef LIMIT
+-#define LIMIT 7820
++#define LIMIT 7822
+ #endif
+@@ -323,3 +323,3 @@
+ int main(){
+-    static_assert(7700<=LIMIT&&LIMIT<=7820);
++    static_assert(7700<=LIMIT&&LIMIT<=7822);
+     for(int j=0;j<=512;j++)grid[j]=E(N+j*(N/512));
