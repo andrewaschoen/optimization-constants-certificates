@@ -1,0 +1,27 @@
+audit.cpp:66:45: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   66 |         if((f.sup&L)&&(f.sup&R))m.push_back(move(f));
+      |                                             ^
+      |                                             std::
+audit.cpp:67:37: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   67 |         else if(f.sup&L)a.push_back(move(f));
+      |                                     ^
+      |                                     std::
+audit.cpp:68:37: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   68 |         else if(f.sup&R)b.push_back(move(f));
+      |                                     ^
+      |                                     std::
+audit.cpp:69:26: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   69 |         else d.push_back(move(f));
+      |                          ^
+      |                          std::
+4 warnings generated.
+Probe 0 triangles 48 absolute budget 1915844850907
+Probe 1 triangles 46 absolute budget 1701417527470
+Probe 2 triangles 38 absolute budget 1565031001311
+Transfers 468 + 48 new entries 661582
+K 1000000000003 G -19724771957 A -19725641835 spectral terms 294
+B 535410815042 bound 546184393258 / 1000000000000 margin numerator 100286266182022776423192
+audit 0 pairs 40657 best 183625474155 at 53008323875
+audit 1 pairs 131897 best 183025263011 at 41293959590
+audit 2 pairs 520480 best 168760077876 at 5290228326
+PASS finite and clearing. Check radial.py separately.
