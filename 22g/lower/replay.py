@@ -1,16 +1,11 @@
-"""Run with python3 -IB replay.py. Requires only the Python standard library."""
-import sys
+"""Run with python3 -IB replay.py. Requires the standard library only."""
 import runpy
+import sys
 from pathlib import Path
+
 if not __debug__:
-    raise SystemExit('Assertions must be enabled')
+    raise SystemExit("Assertions must be enabled")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-for name in ('verify_vector', 'vector_decimal'):
-    runpy.run_module(name,run_name='__main__')
-import check_annulus as a
-import check_constants as c
-c.annulus(a.target, a.radius)
-print('PASS annulus cutoff constants')
-assert a.check()
-assert sum(a.stats)==471646 and a.depth==37
-print('PASS both finite exclusions')
+for name in ("height_integer", "height_decimal", "check_annulus", "second_annulus"):
+    runpy.run_module(name, run_name="__main__")
+print("PASS both finite exclusions")

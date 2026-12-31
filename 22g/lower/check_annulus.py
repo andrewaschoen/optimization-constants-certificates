@@ -1,5 +1,5 @@
 """Rigorous four-angle alternating pose check for unit-width strict annuli.
-Integer interval replay at L = 3.335. See est/ANNULUS.md for the reduction.
+Integer interval replay at L = 3.340. See est/ANNULUS.md for the reduction.
 See also the depth inequalities in the accompanying notes.
 """
 import signal,sys
@@ -11,13 +11,13 @@ from fixed import PI,HALF,Q,at,up
 from time import monotonic
 signal.alarm(300)
 start=monotonic()
-target=3335*Q//1000
-radius=1533*Q//1000
+target=3340*Q//1000
+radius=1535*Q//1000
 span=2*radius
 N=16
 rates=(3,5,1,7,2,4,6)
-stats=[0]*9
-boxlimit=1200000
+stats=[0]*12
+boxlimit=1100000
 depth=0
 
 def phase_test(s,S,c,C,t,m):
@@ -406,7 +406,87 @@ def ellipse(x,y,w,h,d,matched):
     if x is None and y is None:return True
     return any(branch(X,Y,w,h,d,matched) for X in alternatives(x,0) for Y in alternatives(y,1))
 
-def stop(box):
+def imbalance(i,k,j,l,w,h,dep):
+    # i,k on the first side, j,l on the other. All four cosines positive.
+    if not (j[0]>=0 and l[0]>=0 or j[1]<=0 and l[1]<=0): return False
+    if j[1]<=0 and l[1]<=0:
+        i,k,j,l=((-z[1],-z[0]) for z in (i,k,j,l))
+    if i[1]>0 and k[1]>0: return False
+    A,C,E,G=angle(i),angle(k),angle(j),angle(l)
+    if None in (A,C,E,G): return False
+    if min(A[2],C[2],E[2],G[2])<=0: return False
+    z=shape(i,k)
+    half=target//2
+    B=0
+    for _ in range(6):
+        if B>dep or max(w,h)+B>half: return True
+        df=isqrt(half**2-(w+B)**2)+1
+        dn=isqrt(half**2-(h+B)**2)+1
+        nxt=forced(z,df,dn)
+        if nxt<=B:break
+        B=nxt
+    if B>dep or max(w,h)+B>half:return True
+    df=isqrt(half**2-(w+B)**2)+1
+    dn=isqrt(half**2-(h+B)**2)+1
+    u=max(0,z[0]-df) if z else 0
+    if u>dn or u>half:return True
+    allowance=isqrt(half**2-u**2)+1-B-h
+    if allowance<0:return True
+    delta=2*Q+up(allowance*Q,min(E[2],G[2]))
+    shear=isqrt(delta**2-4*Q**2)+1
+    for gate,ab in [(i,A),(k,C)]:
+        if gate[1]>0: continue
+        tang=max(0,2*ab[0]+E[0]+G[0]-2*dn)
+        if isqrt((2*ab[2]+2*B)**2+tang**2)+h>target+shear:
+            return True
+    return False
+
+def linear(t):
+    return 110265779*t//100000000
+
+@lru_cache(maxsize=60000)
+def envelope(a,b):
+    floor=1689*Q//1000
+    if a>=HALF.l: return linear(a)
+    if 110265779*(Q+at(a)[0].l)>=200000000*Q:
+        return max(floor,linear(a)+cost(a))
+    if b<HALF.l and 110265779*(Q+at(b)[0].u)<=200000000*Q:
+        return max(floor,linear(b)+cost(b))
+    return floor
+
+def price(l,r,n,o,u):
+    return max(u+linear(l+n), min(l+n+linear(l+n)-2*excess(min(l,n)),
+                                  envelope(l,r)+envelope(n,o)))
+
+def shared_depth(x,y,z,w,low,high,dep,j,k,m,n):
+    X,Y,Z,W=map(angle,(x,y,z,w))
+    if None in (X,Y,Z,W): return False
+    B=0
+    half=target//2
+    i,l=shape(x,z),shape(y,w)
+    for _ in range(10):
+        if B>dep or max(low,high)+B>half:return True
+        df=isqrt(half**2-(low+B)**2)+1
+        dn=isqrt(half**2-(high+B)**2)+1
+        t=forced(i,df,dn)+forced(l,dn,df)
+        if t<=B:break
+        B=t
+    if B>dep or max(low,high)+B>half:return True
+    if not B:return False
+    def matched(a,b,c,d,A,Bv,other):
+        if not (a[1]<=0<=b[0] or b[1]<=0<=a[0]):return False
+        l,r=absbounds(*c)
+        g,h=absbounds(*d)
+        turn=l+g-2*excess(min(l,g))
+        u=A[2]+Bv[2]
+        v=A[0]+Bv[0]
+        with_depth=isqrt((u+2*B)**2+v*v)+cost(r)+cost(h)
+        excursion=isqrt(u*u+v*v)+turn
+        return min(with_depth,excursion)+other>=2*target
+    return (matched(x,y,z,w,X,Y,k+n) or matched(z,w,x,y,Z,W,k+n)
+        or matched(y,z,w,x,Y,Z,j+m) or matched(w,x,y,z,W,X,j+m))
+
+def stop(box,supplement=True):
     global stats
     a,A,b,B,c,C,d,D=box
     # Marks −a,−d,b,c, in cyclic order.
@@ -444,6 +524,12 @@ def stop(box):
     if (max(j+k,m+n)+paths(u,r)>=2*target or max(j+n,k+m)+paths(v,s)>=2*target):
         stats[3]+=1
         return
+    debit=2*target+8598565*Q//100000000
+    if supplement and ((D<=0 and b>=0 and price(b,B,-D,-d,k)+price(b,B,c,C,m)+2*linear(max(0,a-B))>=debit)
+        or (B<=0 and d>=0 and price(a,A,d,D,j)+price(-B,-b,d,D,k)+2*linear(max(0,c-D))>=debit)
+        or (b>=0 and d>=0 and price(a,A,d,D,j)+price(b,B,c,C,m)>=debit)):
+        stats[10]+=1
+        return
     if (max(j+k,mid(u,v,r))+max(m+n,mid(r,s,u))>=2*target or
         max(j+n,mid(s,u,v))+max(k+m,mid(v,r,s))>=2*target):
         stats[6]+=1
@@ -455,6 +541,12 @@ def stop(box):
     values=(osc(x),osc(y),osc(z),osc(w))
     if not possible(shape(x,z),shape(y,w),low,high,max(values)-min(values),dep):
         stats[4]+=1
+        return
+    if supplement and shared_depth(x,y,z,w,low,high,dep,j,k,m,n):
+        stats[11]+=1
+        return
+    if supplement and (imbalance(x,z,y,w,low,high,dep) or imbalance(y,w,x,z,high,low,dep)):
+        stats[9]+=1
         return
     if any(sum(row)>=2*target for row in zip(mix(x,y,j),mix(z,y,k),mix(z,w,m),mix(x,w,n))):
         stats[5]+=1
@@ -471,7 +563,7 @@ def check():
         box,k=stack.pop()
         nodes+=1
         depth=max(depth,k)
-        if nodes%50000==0:
+        if nodes%250000==0:
             print('progress',nodes,stats,len(stack),depth,monotonic()-start,flush=True)
         if nodes>boxlimit or (nodes%512==0 and monotonic()-start>280):
             print('UNFINISHED',nodes,len(stack),box)
@@ -480,7 +572,7 @@ def check():
         if box is None:continue
         j=max(range(0,8,2),key=lambda i: box[i+1]-box[i])
         a,b=box[j],box[j+1]
-        if b-a<=Q//5000:
+        if b-a<=Q//200000:
             print('UNCOVERED',box,'at',nodes)
             return False
         m=(a+b)//2
@@ -491,5 +583,10 @@ def check():
     return True
 
 if __name__=='__main__':
+    from check_constants import annulus
+    annulus(target,radius)
+    print("PASS constants")
+    if not __debug__: raise SystemExit("Assertions required")
     result=check()
     if not result:sys.exit(1)
+    assert sum(stats)==48270 and depth==46

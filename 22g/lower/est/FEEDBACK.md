@@ -1,14 +1,16 @@
 # Iterating the diameter and angular estimates
 
-Let \(T=3.335\), \(3.3349<L<T\), \(D_L=(L+1/L)/2\), and \(z=D_L-D\) for the actual projected diameter D. The following table lists the **inputs and outputs in order**. The cap c bounds \(\max \mathcal S-3v\) in [the crease estimate (2)](VECTOR.md). Every row uses at most the cap proved at the end of the preceding row.
+Let \(T=3.340\), \(3.33999<L<T\), \(D_L=(L+1/L)/2\), and \(z=D_L-D\) for the actual projected diameter D. The following table lists the **inputs and outputs in order**. The cap c bounds \(\max \mathcal S-3v\) in [the crease estimate (2)](VECTOR.md). Every row uses at most the cap proved at the end of the preceding row.
 
 | Interval excluded for z | Input cap c | Resulting lower bound v on every center width | Next cap |
 |---|---|---|---|
-| \([0,.062]\) | none | .1687 | 3.879 |
-| \([.062,.066]\) | 3.879 | .1722 | 3.853 |
-| \([.066,.0688]\) | 3.853 | .1747 | final integration |
+| \([0,.060]\) | none | .1645 | 3.929 |
+| \([.060,.066]\) | 3.929 | .1699 | 3.890 |
+| \([.066,.070]\) | 3.890 | .1734 | 3.864 |
+| \([.070,.073]\) | 3.864 | .1760 | 3.845 |
+| \([.073,.0752]\) | 3.845 | .1780 | final integration |
 
-The argument never uses an improved center width in the exclusion that establishes it. At the end of a row, the [radius, center and directional estimates](../README.md) give
+Apply [the height argument](HEIGHT.md) in each row with the diameter, clearance and counting estimates of [VECTOR](VECTOR.md). The argument never uses an improved center width in the exclusion that establishes it. At the end of a row, the [radius, center and directional estimates](../README.md) give
 \[
  F=3+\sqrt{3}/2+2v,\qquad
  \mathcal S(\theta)=t(\theta)+t(\theta+H)\ge F,
@@ -22,7 +24,7 @@ At an angle maximizing \(\mathcal S\), a supporting vector has length exactly \(
 \[
  L\ge(\max\mathcal S)\sin w+F(\pi/4-w).
 \]
-In the first two rows the verifier checks
+In the first four rows the verifier checks
 \((c_{\rm next}+3v)\sin w+F(\pi/4-w)>T\),
 so the next cap holds. The cap uses four rim marks and the six-crossing intervals through the center set. This is where the layer-order restrictions act on the slope of a returning crease.
 
@@ -63,15 +65,15 @@ For each support function the sum at symmetric angles is at least twice the cent
  L &= \int_0^{H/2}(X+Y)\\
    &= \int_{u-Z}^{u+Z}X + \int_{Z-u}^{Z+u}Y
                          +\int_{Z+u}^{H/2}(X+Y)\\
-   &\ge 2(2\cos(2u)+v)\sin Z+M u+F(H/2-Z-u)>3.335 .
+   &\ge 2(2\cos(2u)+v)\sin Z+M u+F(H/2-Z-u)>3.340 .
  \end{aligned}
 \]
 This contradicts \(L<T\). No reflection symmetry of the variation or of the ribbon has been assumed.
 
 ## Finite checks
 
-The [primary checker](../verify_vector.py) rounds every endpoint outwards on a grid of mesh \(10^{-18}\). It uses integer square roots, Machin's identity and alternating series with next-term enclosures. For each band it covers the full length interval on every box, subdividing only z and \(\lambda\) with shared endpoints. Choice of a splitting coordinate affects efficiency only. For positive horizontal component above .43 the inner subdivision covers from a rounded-down threshold through one. The two estimates tested in (6) of [the chord argument](VECTOR.md) use the same upper bound X on the displacement of the actual point. The controls require rejection of a truncated cover, removal of the cap at a test point, an excessive width and an insufficient cap. The historical 3.3089 scalar test checks only an implication for that older target.
+The [primary checker](../height_integer.py) rounds every endpoint outwards on a grid of mesh \(10^{-18}\). It uses integer square roots, Machin's identity and alternating series with next-term enclosures. For each band it covers the full length interval on every box, subdividing only z and \(\lambda\) with shared endpoints. Choice of a splitting coordinate affects efficiency only. For positive horizontal component above .50 the inner subdivision covers from a rounded-down threshold through one. The two estimates tested in (6) of [the chord argument](VECTOR.md) use the same upper bound X on the displacement of the actual point. The controls require rejection of a truncated cover and an excessive center width.
 
-The [second implementation](../vector_decimal.py) reuses the directed 30-digit arithmetic of [the earlier Decimal checker](../checked_dec.py). It uses \(e=2Lz(1-\lambda)(1+t/(R_0+D))/(g_0+g)\), ten cap trials, a different outer split rule and a bisection starting from the full inner interval. For (4) it checks Bernstein coefficients on subintervals. For a quadratic with symmetric polar form P, the value at \((1-t)u+tv\) is
+The [second implementation](../height_decimal.py) reuses the directed 30-digit arithmetic of [the earlier Decimal checker](../checked_dec.py). It uses \(e=2Lz(1-\lambda)(1+t/(R_0+D))/(g_0+g)\), ten cap trials, a different outer split rule and a bisection starting from the full inner interval. For (4) it checks Bernstein coefficients on subintervals. For a quadratic with symmetric polar form P, the value at \((1-t)u+tv\) is
 \((1-t)^2P(u,u)+2t(1-t)P(u,v)+t^2P(v,v)\).
-For (6) it divides the distances by \(\tau\) first. Only the primary checker is required for the numerical proof. The second check uses the same mathematical reductions.
+For (6) it divides the distances by \(\tau\) first. Only the primary checker is required for the numerical proof. The second check uses the same mathematical reductions. In the large-height branch it solves the quadratic for a trial multiplier and checks every required inequality on that trial. The primary check instead tests a finite list of multipliers.

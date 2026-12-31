@@ -1,7 +1,7 @@
 # The two rim extensions and the returning crease
 
 We work in the strict disjoint-fold Möbius model of the [proof guide](../README.md), with a nontrivial core and
-\(3.3349<L<3.335\). A width restriction in the guide justifies the short interval. No lower bound on the spacing between folds is used. The three numerical applications are in [the angular argument](FEEDBACK.md). The [integer verifier](../verify_vector.py) checks the inequalities below.
+\(3.33999<L<3.340\). A width restriction in the guide justifies the short interval. No lower bound on the spacing between folds is used. The five numerical applications are in [the angular argument](FEEDBACK.md). The [height argument](HEIGHT.md) supplements the piece and clearance tests below whenever necessary. The [integer verifier](../height_integer.py) checks the inequalities below.
 
 ## 1. The chord and its complementary diagonal
 
@@ -10,7 +10,7 @@ Take diameter endpoints on the rim, with coordinates \(O=(0,0)\), \(E=(D,0)\), a
  D_L=(L+1/L)/2,\quad z=D_L-D,\quad S=\operatorname{len} P,\quad
  g=L-S,\quad R=\sqrt{1+g^2},\quad e=S-D,\quad t=R-D.
 \]
-The two deficits e and t are nonnegative. We aim to exclude \(0\le z\le .0688\). Set
+The two deficits e and t are nonnegative. We aim to exclude \(0\le z\le .0752\). Set
 \[
  g_0=L-D,\quad R_0=\sqrt{1+g_0^2},\qquad
  t_0=R_0-D=\frac{2Lz}{R_0+D},\qquad
@@ -34,7 +34,7 @@ Squaring cancels \(p_i^2\). With \(a=g/D\), \(b=(D^2+1-g^2)/(2D)\), we obtain
 \[
  Q_{i,x}\ge b-a p_i .                                                   \tag{1}
 \]
-This simultaneously constrains the size and inclination of each returning crease. The verifier checks \(0<a<1,\ b>B=.43\), where B without a subscript is a scalar threshold.
+This simultaneously constrains the size and inclination of each returning crease. The verifier checks \(0<a<1,\ b>.42,\ B=.50\), where B without a subscript is a scalar threshold.
 
 ## 2. How an angular bound restricts a crease
 
@@ -53,7 +53,7 @@ Maximizing the sum of the two absolute projections amounts to taking the larger 
 \]
 The two payments use the actual same ribbon in the two directions. They require no uniform bound on the number of folds.
 
-For \(h=-Q_{i,x}\ge -B\), (1) implies \(p_i\ge(h+b)/a>0\) and
+For \(h=-Q_{i,x}\ge -.42\), (1) implies \(p_i\ge(h+b)/a>0\) and
 \[
  |Q_{i,y}|^2\ge Y(h)=1+(h+b)^2/a^2-h^2.
 \]
@@ -80,7 +80,7 @@ On squaring,
 \[
                 d\le (S^2+DV)/(2S)<1.                                \tag{3}
 \]
-The strict test is numerical. It bounds each piece's convex hull diameter as well.
+The strict test is numerical. In the small-range case of [the height split](HEIGHT.md) the proof instead uses the bound \((D-m)^2+Y^2<1\) on squared distance. Either test also bounds each piece's convex hull diameter. In the large-range case both V and m for the return and clearance arguments are replaced by the corresponding window and margin specified there.
 
 Write
 \[
@@ -91,12 +91,12 @@ The ordinate range of P together with C is at most W. Each arc has horizontal va
 
 **Localization.** Suppose \(A_i\) belongs to the convex hull of P or to a segment between a point of P and \(C(\tau')\) with \(\tau'\ge\tau_i\). Then \(A_{i,x}<m\).
 
-For \(Q_{i,x}\le B\), set \(h=-Q_{i,x}\). Since \(A_{i,x}\le\tau_i(R+h)\), it suffices to check
+For \(Q_{i,x}\le .42\), set \(h=-Q_{i,x}\). Since \(A_{i,x}\le\tau_i(R+h)\), it suffices to check
 \[
         m^2\big[a^2+(h+b)^2-a^2 h^2\big]-W^2 a^2(R+h)^2>0
-                   \quad(-B\le h\le q).                              \tag{4}
+                   \quad(-.42\le h\le q).                              \tag{4}
 \]
-Indeed \(\tau_i |Q_{i,y}|\le W\) and \(|Q_{i,y}|^2\ge Y(h)>0\). The quadratic is tested at both endpoints and, when convex with a possible interior minimum, by its negative discriminant. The program also checks
+Indeed \(\tau_i |Q_{i,y}|\le W\) and \(|Q_{i,y}|^2\ge Y(h)>0\). The quadratic is tested at both endpoints and, when convex with a possible interior minimum, by its negative discriminant. For \(.42\le Q_{i,x}\le B\), use the concave quadratic of [the height note](HEIGHT.md) for the same conclusion. The program also checks
 \[
                    \kappa W < m\sqrt{1-\kappa^2}.                      \tag{5}
 \]
@@ -168,7 +168,7 @@ For nonnegative \(Q_{i,x}\) this contradicts \(J^2<1-B^2\). For negative \(Q_{i,
 \]
 discarding \((1-a^2)h^2\ge0\) in the expansion.
 
-With this ordinate order, (4) bounds \(W A_{i,x}\) by \(m|C_{i,y}-A_{i,y}|\) and (5) bounds \(W(A_{j,x}-A_{i,x})\) by \(m|A_{j,y}-A_{i,y}|\), strictly for the second comparison. Adding gives \(W A_{j,x}<mW\), impossible. Here W is positive because \(\tau_i|Q_{i,y}|>0\).
+With this ordinate order, (4) or its concave-quadratic extension bounds \(W A_{i,x}\) by \(m|C_{i,y}-A_{i,y}|\) and (5) bounds \(W(A_{j,x}-A_{i,x})\) by \(m|A_{j,y}-A_{i,y}|\), strictly for the second comparison. Adding gives \(W A_{j,x}<mW\), impossible. Here W is positive because \(\tau_i|Q_{i,y}|>0\).
 
 Both marks therefore lie on P. Coincidence is impossible by strict separation. If \(k\le b_0\), \(A_i\) lies between two points to the right of the level. If \(k\ge a_0+L\), \(A_j\) lies between two points to its left. Thus \(b_0<k<a_0+L\). The closing crease, read on the omitted interval, has negative horizontal component. For its two marks on P,
 \[
