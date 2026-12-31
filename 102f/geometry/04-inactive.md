@@ -3,9 +3,11 @@
 [Contents](README.md) · [Previous](03-area.md) · [Next](05-band.md)
 
 Suppose $k\ge1$ faces are inactive. If at least three corners are vacant, then $W\le5U=40/27$, so suppose at most two are vacant. Distribute $D$ on every active face by Part 2 and use the area inequality (5) of Part 1 on every inactive face. All arrivals on an inactive face have footprint at most one. Include each $\lambda bc+Q_a$ at its corner. After allowing $U$ at each corner, the total amount available for excesses is
+
 $$
  k(4\lambda-D)=14k/27 .\tag{1}
 $$
+
 Indeed, if $S$ is the sum of these corner costs including the products and active net charges, then $W-\sum g_f\le S-(6-k)D-4k\lambda$.
 
 ## 4.1. Bounds by number of incidences
@@ -29,13 +31,17 @@ The last line uses Part 2, (7). Thus each exception adds at most $0.079$ beyond 
 There are five marks. Two exceptions are two doubles or one triple and one double. At most one mark is left on the positive corners in the first case, none in the second. At an unmarked positive corner on the inactive face we can use $0.386-U<0.09$ by Part 3.
 
 Let $q$ count the vacant doubles on that face. For two doubles the entire excess is at most
+
 $$
  q\lambda+0.095+(3-q)0.09+(2-q)0.07 .
 $$
+
 This increases to $1/3+0.185=14/27-1/5400$ at $q=2$. For a triple and a double the corresponding estimate is
+
 $$
  q\lambda+(4-q)0.09+(1-q)0.07+(D-0.07).
 $$
+
 It increases to $1/6+0.27+D-0.07<14/27$ at $q=1$. This proves (1) suffices.
 
 From now on all six faces are active. The only remaining difficulties involve at most two vacancies.
