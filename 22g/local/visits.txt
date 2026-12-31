@@ -1,0 +1,8 @@
+2 quadratics 12 min (79/46+-199/184*sqrt2) 0.18788859286822857
+0 quadratics 12 min (17/14+-31/56*sqrt2) 0.4314174922577507
+1 quadratics 12 min (47/24+-49/48*sqrt2) 0.5146569884107988
+PASS all 36 quadratic pieces and detection of missing compensation
+case 2 ordinary differential passes all 16 components
+case 0 ordinary differential passes all 16 components
+case 1 ordinary differential passes all 16 components
+PASS direct rim widths, three gap identities and Bernstein lower bounds
