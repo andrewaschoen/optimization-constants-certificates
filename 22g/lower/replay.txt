@@ -1,18 +1,35 @@
-INT 0.060 (127, 64, 9)
-INT 0.066 (489, 245, 8)
-INT 0.070 (993, 497, 10)
-INT 0.073 (1365, 683, 12)
-INT 0.0752 (4443, 2222, 16)
-INT angular scaled by 1000000000000000000 [3340680627641955141, 3340797603741904436, 3340467240648295445]
+INT 0.0560 (99, 50, 8)
+INT 0.0600 (215, 108, 8)
+INT 0.0630 (463, 232, 8)
+INT 0.0650 (511, 256, 8)
+INT 0.0670 (701, 351, 10)
+INT 0.0680 (1117, 559, 10)
+INT 0.0690 (1253, 627, 10)
+INT 0.0700 (1383, 692, 10)
+INT 0.0710 (1629, 815, 11)
+INT 0.0720 (1865, 933, 12)
+INT 0.0730 (2581, 1291, 12)
 REJECT incomplete cover and excessive width
-Local clearance regression True
-PASS DEC30 gap through .060 nodes 89 leaves 45
-PASS DEC30 gap through .066 nodes 43 leaves 22
-PASS DEC30 gap through .070 nodes 55 leaves 28
-PASS DEC30 gap through .073 nodes 91 leaves 46
-PASS DEC30 gap through .0752 nodes 315 leaves 158
-PASS DEC30 angular lower endpoints 3.34068062764195534540238009050 3.34079760374190466018459983485 3.34046724064829565327666534162
+PASS DEC30 gap through 0.0560 nodes 65 leaves 33
+PASS DEC30 gap through 0.0600 nodes 27 leaves 14
+PASS DEC30 gap through 0.0630 nodes 23 leaves 12
+PASS DEC30 gap through 0.0650 nodes 25 leaves 13
+PASS DEC30 gap through 0.0670 nodes 37 leaves 19
+PASS DEC30 gap through 0.0680 nodes 35 leaves 18
+PASS DEC30 gap through 0.0690 nodes 37 leaves 19
+PASS DEC30 gap through 0.0700 nodes 41 leaves 21
+PASS DEC30 gap through 0.0710 nodes 51 leaves 26
+PASS DEC30 gap through 0.0720 nodes 65 leaves 33
+PASS DEC30 gap through 0.0730 nodes 131 leaves 66
+PASS joint angular lower endpoint 3350054885780570205 scale 1000000000000000000
+PASS sector boxes [689, 529, 417, 419, 339, 327, 297, 311, 419, 303, 283, 247, 231, 215] total 5026
+REJECT excessive off-axis center
+PASS vertical sections [165, 129, 107, 105, 87, 87, 77, 77, 105, 75, 63, 55, 51, 51] total 1234 angular 3.35005488578057040351190945573
 PASS constants
-VERIFIED 334000000000000 units 100000000000000 nodes 96539 leaves [0, 89, 12997, 642, 6137, 45, 6732, 4580, 533, 395, 15782, 338] depth 46
-PASS alternate annulus 132969 [53006, 12178, 0, 506, 795]
+progress 250000 [0, 61, 7144, 2011, 7891, 43, 24984, 17246, 112, 230, 38862, 10, 26401] 9 49 35.61673524975777
+progress 500000 [0, 61, 7145, 2011, 8224, 43, 24997, 17246, 112, 232, 162969, 550, 26401] 17 49 48.691442540846765
+progress 750000 [0, 61, 7145, 2011, 8273, 43, 24997, 17246, 112, 325, 287261, 1116, 26401] 17 49 59.522385749965906
+VERIFIED 335000000000000 units 100000000000000 nodes 913963 leaves [0, 102, 9410, 2023, 9601, 45, 26355, 17261, 112, 503, 360448, 4527, 26595] depth 49
+PASS alternate annulus 286971 [78849, 38405, 0, 2, 229, 26001]
+PASS annular residual control
 PASS both finite exclusions

@@ -1,7 +1,7 @@
 # The two rim extensions and the returning crease
 
 We work in the strict disjoint-fold Möbius model of the [proof guide](../README.md), with a nontrivial core and
-\(3.33999<L<3.340\). A width restriction in the guide justifies the short interval. No lower bound on the spacing between folds is used. The five numerical applications are in [the angular argument](FEEDBACK.md). The [height argument](HEIGHT.md) supplements the piece and clearance tests below whenever necessary. The [integer verifier](../height_integer.py) checks the inequalities below.
+\(3.34999<L<3.350\). A width restriction in the guide justifies the short interval. No lower bound on the spacing between folds is used. The eleven numerical applications are in [the angular argument](FEEDBACK.md). The [height argument](HEIGHT.md) supplements the piece and clearance tests below whenever necessary. The [integer verifier](../height_integer.py) checks the inequalities below.
 
 ## 1. The chord and its complementary diagonal
 
@@ -10,7 +10,7 @@ Take diameter endpoints on the rim, with coordinates \(O=(0,0)\), \(E=(D,0)\), a
  D_L=(L+1/L)/2,\quad z=D_L-D,\quad S=\operatorname{len} P,\quad
  g=L-S,\quad R=\sqrt{1+g^2},\quad e=S-D,\quad t=R-D.
 \]
-The two deficits e and t are nonnegative. We aim to exclude \(0\le z\le .0752\). Set
+The two deficits e and t are nonnegative. We aim to exclude \(0\le z\le .073\). Set
 \[
  g_0=L-D,\quad R_0=\sqrt{1+g_0^2},\qquad
  t_0=R_0-D=\frac{2Lz}{R_0+D},\qquad

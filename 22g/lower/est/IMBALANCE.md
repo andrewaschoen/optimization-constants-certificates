@@ -66,7 +66,7 @@ For \(b\le0,d\ge0\), take the prices on xy and yz to get
 \[
  2L\ge P(a,d)+P(-b,d)+2k(c-d)-2d_0.
 \]
-For both b and d nonnegative use \(P(a,d)+P(b,c)-2d_0\) from the two opposite edges. A lower bound for either surplus is rounded down and clipped at zero since the pose guarantees nonnegativity. The integer test uses the slightly larger debit .08598565, then compares against \(2T\). No assertion in this calculation requires the four inclinations to occur in symmetric pairs.
+For both b and d nonnegative use \(P(a,d)+P(b,c)-2d_0\) from the two opposite edges. A lower bound for either surplus is rounded down and clipped at zero since the pose guarantees nonnegativity. The integer test uses .08598565 as a direct upper bound on \(4F\) from [the rational checks](../check_constants.py), then compares against \(2T\). No assertion in this calculation requires the four inclinations to occur in symmetric pairs.
 
 # A nonlinear price for a matching of two edges
 
@@ -95,4 +95,4 @@ The [additional run](../second_annulus.py) disables the three new primary tests.
 \]
 The required magnitude and all terms on the left are rounded down. This is the same obstruction expressed without the explicit upper bound on the shear.
 
-The alternate run visits 132,969 nodes. Its 66,485 terminal boxes comprise 53,006 from the inherited tests, 12,178 from angular cancellation, 506 from the matching and 795 from the path comparison. This is a separate numerical check on the improvements. The two runs share the earlier argument and its arithmetic routines.
+The [additional estimates](JOINT.md) explain the strengthened version used now. The alternate run visits 286,971 nodes with 143,486 accepted leaves, including 26,001 from the common-phase test. The two implementations share the earlier arc routines and the basic interval arithmetic.

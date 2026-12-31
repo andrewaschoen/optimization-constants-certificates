@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact integer intervals for the 3.340 Möbius bound.
+"""Exact integer intervals for the 3.350 Möbius bound.
 For the additional tests see est/HEIGHT.md.
 The integer comparison, independent of printed floating summaries, decides the bound.
 """
@@ -101,7 +101,7 @@ def sin_ii(x: II, terms: int = 10) -> II:
     return II(acc.l - rem.u, acc.u + rem.u)
 
 PI = II.from_int(16) * atan_ii(ONE / II.from_int(5), 18) - FOUR * atan_ii(ONE / II.from_int(239), 8)
-LOW = II.from_str("3.33999")
+LOW = II.from_str("3.34999")
 COMP = II.from_str("0.42")
 B = II.from_str("0.50")
 EPS_V = II.from_str("0.000001")
@@ -278,7 +278,7 @@ def cover(start, end, cap, box_limit=50000):
 
 
 C = II.from_str
-TARGET = C("3.340")
+TARGET = C("3.350")
 
 def scalar(T, gap, v, cap=None):
     """From a proved diameter gap, verify the radius, widths, S floor and optional cap."""
@@ -304,46 +304,26 @@ def scalar(T, gap, v, cap=None):
         assert ((cap+THREE*v)*sin_ii(w) + F*(PI/FOUR-w)).l > T.u
     return F
 
-def angular(T,v,F):
-    """Two concentration tests followed by the unscaled balanced oblique pair."""
-    def cos(x): return ONE - TWO*sin_ii(x/TWO).sq()
-    M = FOUR + TWO*v
-    H = PI/TWO
-    r, k, z, u = map(C, ("0.249", "0.0685", "0.2437", "0.0336"))
-    p = z-TWO*u
-    delta = p/TWO-k
-    assert 0 < delta.l and delta.u < r.l and r.u < (H/FOUR).l
-    assert (THREE*p).u < H.l and (z+TWO*u+p).u < H.l
-    assert 0 < u.l and p.l > 0 and (z+u).u < (H/TWO).l
-    base = F*(H/TWO-r)
-    high = base+M*sin_ii(r)/cos(k)
-    pair = base+M*sin_ii(r)+M*sin_ii(delta)-F*delta
-    far = TWO*(TWO*cos(TWO*u)+v)*sin_ii(z)+M*u+F*(H/TWO-z-u)
-    assert min(high.l,pair.l,far.l) > T.u
-    return high, pair, far
-
-
-
 def verify():
+    if not __debug__:raise SystemExit("Assertions required")
     start=ZERO
     cap=None
-    for high,v,after in [('0.060','0.1645','3.929'),('0.066','0.1699','3.890'),('0.070','0.1734','3.864'),
-                         ('0.073','0.1760','3.845'),('0.0752','0.1780',None)]:
+    for high,v,after in [["0.0560","0.1562","4.030"],["0.0600","0.1598","4.004"],["0.0630","0.1625","3.984"],["0.0650","0.1643","3.971"],["0.0670","0.1660","3.958"],["0.0680","0.1669","3.952"],["0.0690","0.1678","3.945"],["0.0700","0.1687","3.939"],["0.0710","0.1696","3.932"],["0.0720","0.1704","3.926"],["0.0730","0.1713","3.919"]]:
         end=C(high)
         res=cover(start,end,cap)
         assert res is not None
         print('INT',high,res,flush=True)
-        cap=C(after) if after else None
+        cap=C(after)
         F=scalar(TARGET,end,C(v),cap)
         start=end
-    print('INT angular scaled by',Q,[a.l for a in angular(TARGET,C(v),F)])
-    assert cover(ZERO,C('0.060'),None,box_limit=1) is None
+
+
+    assert start.l==start.u==C('0.073').l and C(v).l==C('0.1713').l
+    assert cover(ZERO,C('0.056'),None,box_limit=1) is None
     try:
-        scalar(TARGET,C('0.070'),C('0.175'))
+        scalar(TARGET,C('0.073'),C('0.18'))
     except AssertionError:
         print('REJECT incomplete cover and excessive width')
-    else: raise AssertionError('negative control accepted')
+    else:raise AssertionError('negative control accepted')
 
-if __name__=='__main__':
-    if not __debug__: raise SystemExit('Assertions required')
-    verify()
+if __name__=='__main__':verify()

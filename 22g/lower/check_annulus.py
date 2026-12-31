@@ -1,5 +1,5 @@
 """Rigorous four-angle alternating pose check for unit-width strict annuli.
-Integer interval replay at L = 3.340. See est/ANNULUS.md for the reduction.
+Integer interval replay at L = 3.350. See est/ANNULUS.md for the reduction.
 See also the depth inequalities in the accompanying notes.
 """
 import signal,sys
@@ -11,12 +11,12 @@ from fixed import PI,HALF,Q,at,up
 from time import monotonic
 signal.alarm(300)
 start=monotonic()
-target=3340*Q//1000
-radius=1535*Q//1000
+target=3350*Q//1000
+radius=1540*Q//1000
 span=2*radius
 N=16
 rates=(3,5,1,7,2,4,6)
-stats=[0]*12
+stats=[0]*13
 boxlimit=1100000
 depth=0
 
@@ -112,12 +112,17 @@ def endpoint_turn(a,b):
 
 @lru_cache(maxsize=60000)
 def excess(t):
-    # Upper bound for Z(t), replacing arctan by its argument.
+    # Monotone fifth-order upper bound when its argument is below one.
     if t>=HALF.u:return 0
     if t<=0:return HALF.u
     si,co=at(min(t,HALF.l))
     if si.l<=0:return HALF.u
-    return min(HALF.u,up(max(0,co.u)*max(0,Q-si.l)*Q,si.l*(Q+si.l)))
+    b=min(HALF.u,up(max(0,co.u)*max(0,Q-si.l)*Q,si.l*(Q+si.l)))
+    if b>=Q:return b
+    return b-b**3//(3*Q**2)+up(b**5,5*Q**4)
+
+def excursion(x):
+    return max(x,110265779*x//100000000-8598565*Q//100000000)
 
 @lru_cache(maxsize=60000)
 def cost(t):
@@ -202,7 +207,7 @@ def phase_z0_pair(l, r, n, o):
     while lo <= hi:
         mid = (lo + hi) // 2
         z0 = mid * Z0_STEP
-        a_lb = l + n - 2 * z0
+        a_lb = excursion(l+n-2*z0)
         p_lb = m_z0(r, z0) + m_z0(o, z0)
         v = a_lb if a_lb < p_lb else p_lb
         if v > best: best = v
@@ -227,7 +232,7 @@ def edge(a,b,c,d):
     # Lead phase-line test on acute large inclinations.
     l,r=absbounds(a,b)
     n,o=absbounds(c,d)
-    u=max(u,min(l+n-2*excess(min(l,n)),cost(r)+cost(o)))
+    u=max(u,min(excursion(l+n-2*excess(min(l,n))),cost(r)+cost(o)))
     u=max(u,phase_z0_pair(l,r,n,o))
     if max(r,o)<HALF.l and min(l,n)>=3*Q//4 and l+n>=178*Q//100:
         u=max(u,3346*Q//1000-up(11026*(r+o),10000))
@@ -436,9 +441,16 @@ def imbalance(i,k,j,l,w,h,dep):
     shear=isqrt(delta**2-4*Q**2)+1
     for gate,ab in [(i,A),(k,C)]:
         if gate[1]>0: continue
-        tang=max(0,2*ab[0]+E[0]+G[0]-2*dn)
-        if isqrt((2*ab[2]+2*B)**2+tang**2)+h>target+shear:
-            return True
+        need=0
+        for _ in range(8):
+            hv=h+min(E[2],G[2])*(isqrt(4*Q*Q+need**2)-2*Q)//Q
+            if hv+B>half: return True
+            zmax=isqrt((target-2*hv-2*B)*(target+2*B))+1
+            tang=max(0,2*ab[0]+E[0]+G[0]-zmax)
+            nxt=isqrt((2*ab[2]+2*B)**2+tang**2)+hv-target
+            if nxt>shear: return True
+            if nxt<=need:break
+            need=nxt
     return False
 
 def linear(t):
@@ -455,8 +467,26 @@ def envelope(a,b):
     return floor
 
 def price(l,r,n,o,u):
-    return max(u+linear(l+n), min(l+n+linear(l+n)-2*excess(min(l,n)),
+    return max(u+linear(l+n), min(linear(l+n)+excursion(l+n-2*excess(min(l,n))),
                                   envelope(l,r)+envelope(n,o)))
+
+
+def near_price(l,r,n,o,k0):
+    # First endpoint has nonpositive favorable shear, pay cot instead of M.
+    nominal=price(l,r,n,o,k0)
+    if l<=0 or r>=HALF.l or o>=HALF.l: return nominal
+    sl,cl=at(l)
+    sr,cr=at(r)
+    if sl.l<=0 or cr.l<=0:return nominal
+    z=max(excess(n),up(Q*cl.u**3,sl.l**3))
+    if z>=min(l,n):return nominal
+    gain=cr.l*Q//sr.u+linear(l)+envelope(n,o)
+    return max(nominal,min(excursion(l+n-2*z)+linear(l+n),gain))
+
+def joined(l,r,n,o,a,b,e,f):
+    a1=price(l,r,n,o,e)
+    a2=price(l,r,a,b,f)
+    return min(near_price(l,r,n,o,e)+a2,near_price(l,r,a,b,f)+a1)
 
 def shared_depth(x,y,z,w,low,high,dep,j,k,m,n):
     X,Y,Z,W=map(angle,(x,y,z,w))
@@ -485,6 +515,87 @@ def shared_depth(x,y,z,w,low,high,dep,j,k,m,n):
         return min(with_depth,excursion)+other>=2*target
     return (matched(x,y,z,w,X,Y,k+n) or matched(z,w,x,y,Z,W,k+n)
         or matched(y,z,w,x,Y,Z,j+m) or matched(w,x,y,z,W,X,j+m))
+
+@lru_cache(maxsize=250000)
+def affine(r, z0):
+    """Endpoint price proved in est/VARIABLE.md, rounding C down first."""
+    if r >= HALF.l or z0 <= 0 or z0 >= r:
+        return None
+    sr, cr = at(r)
+    C = max(0, cr.l)
+    if C <= 0:
+        return None
+    sz0, _ = at(z0)
+    sz = max(0, sz0.l)
+    if sz <= 0:
+        return None
+    a_max = (HALF.l - r) // 2
+    if a_max <= 0:
+        return None
+    def check_a(a):
+        sa, ca = at(a)
+        if ca.l <= 0: return False
+        s_ra, c_ra = at(r + a - z0)
+        if c_ra.u <= 0: return False
+        return C * sa.u * c_ra.u <= sz * ca.l * ca.l
+    if check_a(a_max):
+        a = a_max
+    else:
+        lo, hi = 0, a_max
+        for _ in range(18):
+            mid = (lo + hi) // 2
+            if check_a(mid): lo = mid
+            else: hi = mid
+        a = lo
+    if a <= 0:
+        return None
+    sa, ca = at(a)
+    if ca.l <= 0 or sa.l <= 0:
+        return None
+    fa_lo = (C * Q) // ca.u
+    R_lo = (C * sa.l * Q) // (ca.u * ca.u)
+    R_hi = up(C * sa.u * Q, ca.l * ca.l)
+    if R_lo <= 0:
+        return None
+
+    return fa_lo-up(R_hi*(r+a),Q),R_lo
+
+def plane(q,p):
+    if p<=0 or q<=0:return 0
+    lo,hi=0,HALF.l
+    for _ in range(17):
+        t=(lo+hi)//2
+        s,c=at(t)
+        if p*s.u*Q<=(q*Q+p*t)*c.l:lo=t
+        else: hi=t
+    return p*Q//at(lo)[1].u
+
+@lru_cache(maxsize=100000)
+def peak(l,r,n,o):
+    if min(l,n)<=Z0_STEP or max(r,o)>=HALF.l:return 0
+    lo,hi=1,(min(l,n)-1)//Z0_STEP
+    best=0
+    while lo<=hi:
+        i=(lo+hi)//2
+        z=i*Z0_STEP
+        a=affine(r,z)
+        b=affine(o,z)
+        x=at(r)[1].l
+        y=at(o)[1].l
+        val=x+y
+        if a:val=max(val,plane(a[0]+y,a[1]))
+        if b:val=max(val,plane(b[0]+x,b[1]))
+        if a and b:val=max(val,plane(a[0]+b[0],a[1]+b[1]))
+        move=excursion(l+n-2*z)
+        best=max(best,min(move,val))
+        if val>=move:hi=i-1
+        else:lo=i+1
+    return best
+
+def final_arc(x,y,v):
+    if x[0]>=0 and y[0]>=0 or x[1]<=0 and y[1]<=0:
+        return max(v,peak(*absbounds(*x),*absbounds(*y)))
+    return v
 
 def stop(box,supplement=True):
     global stats
@@ -525,8 +636,8 @@ def stop(box,supplement=True):
         stats[3]+=1
         return
     debit=2*target+8598565*Q//100000000
-    if supplement and ((D<=0 and b>=0 and price(b,B,-D,-d,k)+price(b,B,c,C,m)+2*linear(max(0,a-B))>=debit)
-        or (B<=0 and d>=0 and price(a,A,d,D,j)+price(-B,-b,d,D,k)+2*linear(max(0,c-D))>=debit)
+    if supplement and ((D<=0 and b>=0 and joined(b,B,-D,-d,c,C,k,m)+2*linear(max(0,a-B))>=debit)
+        or (B<=0 and d>=0 and joined(d,D,a,A,-B,-b,j,k)+2*linear(max(0,c-D))>=debit)
         or (b>=0 and d>=0 and price(a,A,d,D,j)+price(b,B,c,C,m)>=debit)):
         stats[10]+=1
         return
@@ -553,6 +664,9 @@ def stop(box,supplement=True):
         return
     if not ellipse(shape(x,z),shape(y,w),low,high,dep,2*target-max(j+m,k+n)):
         stats[7]+=1
+        return
+    if supplement and final_arc(x,y,j)+final_arc(y,z,k)+final_arc(z,w,m)+final_arc(x,w,n)>=2*target:
+        stats[12]+=1
         return
     return (a,A,b,B,c,C,d,D)
 def check():
@@ -589,4 +703,5 @@ if __name__=='__main__':
     if not __debug__: raise SystemExit("Assertions required")
     result=check()
     if not result:sys.exit(1)
-    assert sum(stats)==48270 and depth==46
+    assert sum(stats)==456982 and depth==49
+    signal.alarm(0)

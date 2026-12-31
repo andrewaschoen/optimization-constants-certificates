@@ -1,6 +1,6 @@
-# Annular branch at \(L=3.340\)
+# Annular branch at \(L=3.350\)
 
-The geometric reduction uses the [alternating-line barrier](../gate/dual-lines.md), [pair-balance criterion](../angle/balanced.md), and [depth inequalities](../angle/depth.md). The integer verifier completes a cover at \(T=3.340\).
+The geometric reduction uses the [alternating-line barrier](../gate/dual-lines.md), [pair-balance criterion](../angle/balanced.md), and [depth inequalities](../angle/depth.md). The integer verifier completes a cover at \(T=3.350\).
 
 ## Geometric reduction
 
@@ -9,14 +9,14 @@ Assume an annulus with a nontrivial core has \(L<T\) at full width one. The sign
  L\ge \frac{2\sqrt3}{\pi}\operatorname{osc}\theta-2F,\qquad
  F=\max_{q\in[0,\pi/2)}\left(\frac{2\sqrt3}{\pi}q-\tan q\right)<.0215.
 \]
-These angular estimates use the nonintersection of the relative interiors of projected actual folds. Thus \(\operatorname{osc}\theta<(T+.044)/1.10265<3.070\). The replay checks the scalar comparisons and the upper bound on \(F\).
+These angular estimates use the nonintersection of the relative interiors of projected actual folds. Thus \(\operatorname{osc}\theta<(T+.044)/1.10265<3.080\). The replay checks the scalar comparisons and the upper bound on \(F\).
 
 In the space of oriented affine lines, the strictly alternating quadruples of actual folds cover an essential loop for every nontrivial core. Tracking the loop by single-fold replacements holds one opposite pair fixed at each replacement. Since \(m=0\), repeating the loop in either direction winds the lifted line normal while all ruling angles stay bounded. The two opposite-pair mean inclinations relative to the normal must therefore have weakly opposite signs at an actual pose. Reflect the angular coordinate to put a largest absolute inclination in the pair of nonpositive mean, then cyclically reorder and reverse as needed. The four real inclinations in material order are
 \[
  (x,y,z,w)=(-a,-d,b,c),\qquad
- 0\le c\le a,\quad |b|\le a,\quad |d|\le c,\quad a+c\le3.070,\quad a+b\le3.070.
+ 0\le c\le a,\quad |b|\le a,\quad |d|\le c,\quad a+c\le3.080,\quad a+b\le3.080.
 \]
-The bounds on the sums use the oscillation. In particular \(|x_i+x_j|\) and \(|x_i-x_j|\) are at most 3.070 for any adjacent pair \(ij\). Each complete fold lies strictly on its prescribed side of the separating line. This selection works for any finite fold count.
+The bounds on the sums use the oscillation. In particular \(|x_i+x_j|\) and \(|x_i-x_j|\) are at most 3.080 for any adjacent pair \(ij\). Each complete fold lies strictly on its prescribed side of the separating line. This selection works for any finite fold count.
 
 ## Box tests
 
@@ -45,12 +45,12 @@ For each eligible pair of acute intervals take the maximum of the existing arc t
 
 ## Additional necessary inequalities
 
-Use [the two-rim estimate and the two new angular and depth comparisons](IMBALANCE.md). They draw on the signs at a single pose and hold for any arrangement of the other folds. In the primary run the last three leaf counts in zero-based slots 9, 10 and 11 correspond to the rim comparison, cancellation and nonlinear matching, respectively.
+Apply [the two-rim estimate, angular cancellation and depth matching](IMBALANCE.md). Then apply the [joint estimates](JOINT.md). They use the same shear on adjacent edges, the actual normal cost of both arcs, and the same maximum phase for the two endpoints on an arc. The three additional slots of the previous calculation are still numbered 9 through 11, with the improved arc-budget test in slot 9 and shared-shear cancellation in slot 10. Slot 12 is the common-phase test. The angular excursion bound is also used in the earlier edge prices.
 
 ## Certificate
 
-The root is the closed box \([0,3.070]\times[-3.070,3.070]\times[0,1.535]\times[-1.535,1.535]\) in variables \((a,b,c,d)\). Its tightening preserves every feasible point by the display in the reduction. The algorithm bisects a longest side at an integer midpoint, keeping that midpoint in both children. A leaf is accepted only if its clipped box is empty or one of the inequalities excludes it.
+The root is the closed box \([0,3.080]\times[-3.080,3.080]\times[0,1.540]\times[-1.540,1.540]\) in variables \((a,b,c,d)\). Its tightening preserves every feasible point by the display in the reduction. The algorithm bisects a longest side at an integer midpoint, keeping that midpoint in both children. A leaf is accepted only if its clipped box is empty or one of the inequalities excludes it.
 
 The integer enclosure scale is \(Q=10^{14}\). Lower bounds round down and upper bounds round up. For the available depth, \(\lfloor Q B_{\rm upper}\rfloor\) is compared to integer lower bounds, and propagation uses one more unit as a continuous upper bound. For the cubic phase test, the integer coefficients bound the polynomial from below on \(v\ge0\). Strict positivity at both endpoints, together with the derivative test or nonpositive discriminant, certifies positivity throughout. The [checker notes](../angle/depth/README.md) specify the rounding conventions for every test. The arithmetic module supplies rational Horner bounds with alternating remainders for sine and cosine. The replay independently checks its enclosure of \(\pi\).
 
-[check_annulus.py](../check_annulus.py) verifies all 96,539 nodes, ending with 48,270 accepted leaves. It rejects an incomplete run. The cover excludes \(L<3.340\) given the geometric lemmas.
+[check_annulus.py](../check_annulus.py) verifies all 913,963 nodes, ending with 456,982 accepted leaves. It rejects an incomplete run. The cover excludes \(L<3.350\) given the geometric lemmas.

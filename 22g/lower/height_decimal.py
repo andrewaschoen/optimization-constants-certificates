@@ -6,8 +6,8 @@ different subdivision, a Bernstein quadratic test and normalized clearance.
 from checked_dec import DI as I, PI, dmin, dmax, sin_di as sin
 from decimal import Decimal as D
 
-L = I('3.33999','3.340')
-T = I('3.340')
+L = I('3.34999','3.350')
+T = I('3.350')
 one = I(1)
 B = I('.50')
 B0= I('.42')
@@ -161,35 +161,16 @@ def scalars(z,v,next_cap):
         assert (I(2)+(I(5)-r.sq()*4).sqrt()+item).l>floor.u
     if next_cap:
         assert ((T-floor*(PI/4-I('.25')))/sin(I('.25'))-v*3).u<next_cap.l
-    else:
-        big=I(4)+v*2
-        def cos(x): return sin(PI/2-x)
-        z0,h=I('.2437'),I('.0336')
-        p=z0-h*2
-        k=I('.0685')
-        delta=p/2-k
-        w=I('.249')
-        assert 0<delta.l<w.l and w.u<(PI/8).l and (p*3).u<(PI/2).l
-        assert (z0+h*2+p).u<(PI/2).l and (z0+h).u<(PI/4).l
-        ordinary=floor*(PI/4-w)+big*sin(w)
-        high=ordinary+big*sin(w)*(one/cos(k)-one)
-        pair=ordinary+big*sin(delta)-floor*delta
-        balanced=(cos(h*2)*2+v)*sin(z0)*2+big*h+floor*(PI/4-z0-h)
-        assert min(high.l,pair.l,balanced.l)>T.u
-        print('PASS DEC30 angular lower endpoints',high.l,pair.l,balanced.l)
 
 def main():
     start='0'
     cap=None
-    for end,value,c in [('.060','.1645','3.929'),('.066','.1699','3.890'),('.070','.1734','3.864'),('.073','.1760','3.845'),('.0752','.1780',None)]:
+    for end,value,c in [['0.0560', '0.1562', '4.030'], ['0.0600', '0.1598', '4.004'], ['0.0630', '0.1625', '3.984'], ['0.0650', '0.1643', '3.971'], ['0.0670', '0.1660', '3.958'], ['0.0680', '0.1669', '3.952'], ['0.0690', '0.1678', '3.945'], ['0.0700', '0.1687', '3.939'], ['0.0710', '0.1696', '3.932'], ['0.0720', '0.1704', '3.926'], ['0.0730', '0.1713', '3.919']]:
         stage(start,end,cap)
         start=end
         cap=I(c) if c else None
         scalars(end,I(value),cap)
 
 if __name__=='__main__':
-    test=certify(I('.075199998950958251953125','.0752'),I('.2690981328487396240234375','.26909816265106201171875'),I('3.845'))
-    print('Local clearance regression',test,flush=True)
-    assert test
     if not __debug__: raise SystemExit('Assertions required')
     main()

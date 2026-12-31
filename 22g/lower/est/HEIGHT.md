@@ -1,6 +1,6 @@
 # Charge a large ordinate range only once
 
-Use [VECTOR](VECTOR.md) for the Möbius branch, now at \(3.33999<L<3.340\). Keep its notation. First, the split between the two localization tests is now at \(Q_x=.50\). The shear estimate \(p\ge(h+b)/a>0\), for \(h=-Q_x\), is used only through \(Q_x\le .42\), since we check \(b>.42\). On \(.42\le Q_x\le .50\) use instead
+Use [VECTOR](VECTOR.md) for the Möbius branch, now at \(3.34999<L<3.350\). Keep its notation. First, the split between the two localization tests is now at \(Q_x=.50\). The shear estimate \(p\ge(h+b)/a>0\), for \(h=-Q_x\), is used only through \(Q_x\le .42\), since we check \(b>.42\). On \(.42\le Q_x\le .50\) use instead
 \[
  m^2(1-Q_x^2)>W^2(R-Q_x)^2 .
 \]
@@ -52,14 +52,4 @@ The vertical-range split is made only if \(A>0\). The two choices cover all ribb
 
 ## Successive bounds
 
-Apply the [angular argument](FEEDBACK.md) at the new target, with unchanged test angles and the following consecutive steps.
-
-| Upper endpoint of excluded gap interval | Proved center width | Cap for next step |
-|---|---|---|
-| .060 | .1645 | 3.929 |
-| .066 | .1699 | 3.890 |
-| .070 | .1734 | 3.864 |
-| .073 | .1760 | 3.845 |
-| .0752 | .1780 | final concentration |
-
-The first gap interval starts at zero without an angular cap. The program checks the scalar implications at each step. The angular proof uses no joint lower estimate on perpendicular center widths.
+The [eleven diameter steps](FEEDBACK.md) use this dichotomy before any joint center-width estimate. The final angular argument is in [SECTOR](SECTOR.md).
