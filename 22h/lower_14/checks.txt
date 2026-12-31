@@ -1,0 +1,41 @@
+full angle upper margin > 3.82e-05
+full angle lower margin > 5.6e-05
+partial angle margin > 0.0006643
+partial angle margin > 0.0005211
+secant of rate margin > 0.0013024
+reciprocal margin > 0.0017333
+pi cost margin > 0.0005546
+quarter cost margin > 0.0005143
+position margin > 0.0102666
+nine vertices margin > 0.030848
+p outside margin > 0.1431067
+p on ac margin > 0.1431067
+s cap margin > 0.0213808
+radial derivative margin > 0.0094935
+quadratic penalty margin > 0.0065422
+decreasing f margin > 0.0688473
+f at .5 margin > 0.0039007
+budget .5 margin > 0.0500751
+f at .8 margin > 0.0107272
+budget .8 margin > 0.0391038
+f at 1 margin > 0.0135092
+budget 1 margin > 0.1166797
+extension margin > 0.0037864
+short qp margin > 0.0307206
+medium qp margin > 0.003495
+angle 1 margin > 0.0114282
+angle 2 margin > 0.0067756
+g at sqrt2 margin > 0.0086579
+g at 1.15 margin > 0.0050813
+angle 3 margin > 0.0070424
+small s sum margin > 0.0108
+angle 4 margin > 0.0089393
+bd contradiction margin > 0.0370791
+bd contradiction margin > 0.1276477
+bd contradiction margin > 0.0079983
+bd contradiction margin > 0.0256981
+fourth vertex small x margin > 0.0866067
+g at one margin > 0.0192338
+PASS
+PASS [41161, 0, 40559, 603] maxdepth 41
+PASS all rational boxes, 38720 splits, 38721 leaves, depth 33
