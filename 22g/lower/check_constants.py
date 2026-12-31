@@ -35,3 +35,20 @@ def annulus(target, radius):
     assert 0 < p_lo < p_hi < 1
     assert angular_hi * atan_partial(p_hi, 13) - p_lo < r('.0215')
     assert r('1.10265') * pi_lower / 2 - r('.043') > r('1.689')
+
+    # The extremum is at atan(p). The series with an odd term count
+    # overestimates atan on [0,1]. Lower p in the subtracted term.
+    k = r('1.10265779')
+    debit = angular_hi * atan_partial(p_hi, 17) - p_lo
+    assert k < angular_lo and 2*k == r('2.20531558')
+    assert 1+k == r('2.10265779')
+    assert 2*debit < r('.04299283')
+    assert 4*debit < r('.08598565')
+    assert k*pi_lower/2 - r('.04299283') > r('1.689')
+    assert F(target,Q) == r('3.3167') and F(radius,Q) == r('1.525')
+
+if __name__ == '__main__':
+    if not __debug__:
+        raise SystemExit('Run without optimization')
+    annulus(33167*Q//10000, 1525*Q//1000)
+    print('PASS rational annulus constants')

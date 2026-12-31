@@ -6,7 +6,7 @@ Supporting proof notes, sources, and verification programs for unverified (`*`) 
 
 Recent certificates are linked below. The earlier versions remain available for comparison.
 
-- [22g, disjoint projected folds](22g/lower/) proposes $C_{22g}\ge 3.3083$ across knot types, with a 3.316 bound for annuli.
+- [22g, disjoint projected folds](22g/lower/) proposes $C_{22g}\ge 3.3088$ across knot types, with a 3.3167 bound for annuli.
 - [22f, lower bound 2.062](22f/lower_2062/) gives $C_{22f}\ge 1031/500$ and includes the 190-piece replay.
 - [22c, figure-eight note](22c/figure-eight/) proposes $R(4_1)>4\pi+7.822$ at unit diameter and supplies the nine changed tests.
 - [22b, corrected 64-mode quadrature](22b/upper_k64_m65536/) preserves the ceiling 6.961909317127 using 65,536 midpoints.

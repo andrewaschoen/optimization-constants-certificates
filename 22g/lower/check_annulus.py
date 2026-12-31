@@ -1,5 +1,5 @@
 """Rigorous four-angle alternating pose check for unit-width strict annuli.
-Integer interval replay at L = 3.316. See ANNULUS.md for the reduction.
+Integer interval replay at L = 3.3167. See est/ANNULUS.md for the reduction.
 See also the depth inequalities in the accompanying notes.
 """
 import signal,sys
@@ -11,8 +11,8 @@ from fixed import PI,HALF,Q,at,up
 from time import monotonic
 signal.alarm(180)
 start=monotonic()
-target=3316*Q//1000
-radius=1524*Q//1000
+target=33167*Q//10000
+radius=1525*Q//1000
 span=2*radius
 N=16
 rates=(3,5,1,7,2,4,6)
@@ -127,9 +127,9 @@ def cost(t):
     return (2*Q*max(0,co.l))//(Q+si.u)
 
 def raised(s,t,k):
-    z=k+110265*(s+t)//100000
+    z=k+110265779*(s+t)//100000000
     if min(s,t)<0:return z
-    return max(z,min(210265*(s+t)//100000-2*excess(min(s,t)),3378*Q//1000))
+    return max(z,min(210265779*(s+t)//100000000-2*excess(min(s,t)),3378*Q//1000))
 
 @lru_cache(maxsize=180000)
 def edge(a,b,c,d):
@@ -139,7 +139,7 @@ def edge(a,b,c,d):
     x,X=x//2,min(radius,(X+1)//2)
     y,Y=y//2,min(radius,(Y+1)//2)
     if x>X or y>Y:return (2*target,0,0)
-    u=max(2*y,(22053*y)//10000-43*Q//1000)
+    u=max(2*y,(220531558*y)//100000000-4299283*Q//100000000)
     v=max(2*at(X)[1].l,endpoint(a,b)[1]+endpoint(c,d)[1])
     k=2*max(0,at(Y)[1].l)
     # 2c=4 sqrt(3)/pi > 2.2053. U ≤ 2.
@@ -356,7 +356,7 @@ def stop(box):
     if t>=2*target:
         stats[2]+=1
         return
-    if raised(a,d,j)+raised(b,c,m)>=2*target+86*Q//1000:
+    if raised(a,d,j)+raised(b,c,m)>=2*target+8598565*Q//100000000:
         stats[8]+=1
         return
     if (max(j+k,m+n)+paths(u,r)>=2*target or max(j+n,k+m)+paths(v,s)>=2*target):

@@ -1,12 +1,12 @@
-# A proposed lower bound of 3.3083 for knotted folded ribbons
+# A proposed lower bound of 3.3088 for knotted folded ribbons
 
 Andrew Adams Schoen · 31 December 2026 · unrefereed, AI-assisted
 
 For [problem 22g](https://github.com/teorth/optimizationproblems/blob/fb28f7ffa7eb629918cc98826977ccc184fffd47/constants/22g.md) the claim is
 \[
- C_{22g}\ge 33083/10000.
+ C_{22g}\ge 2068/625.
 \]
-The annular part alone gives \(L/w\ge829/250=3.316\). The Möbius part gives \(L/w\ge3.3083\). Both estimates are uniform in knot type and number of folds. They do not determine the infimum or an extremizer.
+The annular part alone gives \(L/w\ge33167/10000=3.3167\). The Möbius part gives \(L/w\ge3.3088\). Both estimates are uniform in knot type and number of folds. They do not determine the infimum or an extremizer.
 
 **Status.** This is a proposed computer-assisted proof. The finite checks below have been replayed. The reductions from knotting and the analytic inequalities are mathematical arguments that require review. The programs do not verify those arguments. In particular, check the alternating-line selection, the rim-return argument and the perpendicular and oblique cutting arguments. The appendices are research notes, with earlier constants and some auxiliary results retained to make the derivations readable. The parameters in this file and the two branch notes govern the computation. No claim about a different layer convention is required.
 
@@ -30,28 +30,28 @@ The angular estimates are [the two-gate bound and closed winding theorem](gate/p
 
 Apply [the annular reduction and tests](est/ANNULUS.md). Here is the dependency order.
 
-1. Winding is even, and \(L\ge\sqrt3 |m|\) forces zero. Each direction of travel between the extremal angles obeys the open-span estimate. Extrema occur at actual gates by monotonicity within panels. The resulting oscillation is below 3.048.
+1. Winding is even, and \(L\ge\sqrt3 |m|\) forces zero. Each direction of travel between the extremal angles obeys the open-span estimate. Extrema occur at actual gates by monotonicity within panels. The resulting oscillation is below 3.050.
 2. [Alternating lines, §§1–5 and 7](gate/dual-lines.md) gives a winding path of strict separators with four alternating actual creases. For the essential loop the obstruction already follows from distinct cap data at the two constant-sign poles. The additional marking argument handles repeated summands too. [Pair balance](angle/balanced.md) uses a fixed opposite pair at each one-gate replacement to obtain an actual pose with the required signs. This is a selection from an arbitrary ribbon, with no assumption of symmetry, alternating knot type or primeness.
 3. Apply the [depth and displacement bounds](angle/depth.md) at that pose. Among their inputs are [phase](angle/phase.md), [phase cancellation](angle/phase-radius.md), [the transformed endpoint test](gate/boost.md), [rim diameter](angle/rim-diameter.md), [common weights](angle/support.md), [the phase line](gate/phase-line.md) and [the rim ellipse](gate/rim-ellipse.md). For the integer endpoint and trigonometric estimates see the [first rounding note](angle/balanced/README.md) and [depth rounding note](angle/depth/README.md).
-4. At target 3.316, radius 1.524, [the four-variable checker](check_annulus.py) eliminates all 232,254 terminal boxes. The strict assumption \(L<3.316\) is contradicted. The phase and edge tests are necessary inequalities, so using only a finite list of trial weights suffices.
+4. At target 3.3167, radius 1.525, [the four-variable checker](check_annulus.py) eliminates all 502,373 terminal boxes. The strict assumption \(L<3.3167\) is contradicted. The phase and edge tests are necessary inequalities, so using only a finite list of trial weights suffices.
 
 ## Möbius strips
 
 ### Diameter
 
-Take \(3.27<L<3.3083\). The [intrinsic chord comparison](gate/mobius-diameter.md) gives \(D\le D_L=(L+1/L)/2\) for projected diameter D. Use the [interior order lemma](gate/mobius-order.md) with [the panel-level construction](gate/all-points.md) and the [gate shear bound, §3](gate/mobius-gate.md). The latter gives \(|p|\le L-2\). For a near-diameter pair the [complementary chord](gate/short-lap.md) consequently meets the interpolated gates in order.
+Take \(3.27<L<3.3088\). The [intrinsic chord comparison](gate/mobius-diameter.md) gives \(D\le D_L=(L+1/L)/2\) for projected diameter D. Use the [interior order lemma](gate/mobius-order.md) with [the panel-level construction](gate/all-points.md) and the [gate shear bound, §3](gate/mobius-gate.md). The latter gives \(|p|\le L-2\). For a near-diameter pair the [complementary chord](gate/short-lap.md) consequently meets the interpolated gates in order.
 
-The [coupled deficit calculation](est/MOBIUS.md) gives \(D<D_L-.0358\). It uses the case analysis of [diameter lines §§1–7](gate/diameter-lines.md) with the new margins specified in the coupled calculation. In particular, the numbers in the earlier diameter examples are not extrapolated to the new range. The integer checker subdivides only length, diameter deficit and relative diagonal deficit, with the whole closed range covered, including zero deficits. The tightening of the vertical range and all mixed-return inequalities are in that calculation. The auxiliary Decimal replay uses the same geometric reduction.
+The [coupled deficit calculation](est/MOBIUS.md) gives \(D<D_L-.03625\). It uses the case analysis of [diameter lines §§1–7](gate/diameter-lines.md) with the new margins specified in the coupled calculation. In particular, the numbers in the earlier diameter examples are not extrapolated to the new range. The integer checker subdivides only length, diameter deficit and relative diagonal deficit, with the whole closed range covered, including zero deficits. The tightening of the vertical range and all mixed-return inequalities are in that calculation. The auxiliary Decimal replay uses the same geometric reduction.
 
 ### Centers
 
-Set \(T=3.3083,\ D_*=(T+1/T)/2-.0358,\ P_*=\sqrt{D_*^2-1},\ q=T-2P_*\). We have \(0<q<P_*\). The disk enclosing the projected rim has least radius R with
+Set \(T=3.3088,\ D_*=(T+1/T)/2-.03625,\ P_*=\sqrt{D_*^2-1},\ q=T-2P_*\). We have \(0<q<P_*\). The disk enclosing the projected rim has least radius R with
 \[
- R\le D_*^2/\sqrt{4D_*^2-1-q^2}<.928435.
+ R\le D_*^2/\sqrt{4D_*^2-1-q^2}<.928363.
 \]
 For two supporting points use \(D_*/2\). For three, [the three-gap argument](gate/radial-floor.md) gives \(q_i=\sqrt{(d_i^2-1)_+}\le P_*\), with sum at most T for the three chords. Concentrate the increasing convex half-angle function at \((P_*,P_*,q)\). The comparison triangle has sides \(D_*,D_*,\sqrt{1+q^2}\) and the displayed circumradius. A larger R would make the sum of the three half-angles less than \(\pi\).
 
-Let U be the open intersection of unit disks about all rim vertices, equivalently all rim points by convexity. Its closure is the intersection of the closed disks since R is below one. Its minimum width exceeds \(v=.1576\). Otherwise put \(u=1-\operatorname{width}(U)\ge1-v\). The [minimum-width lemma](gate/center-minimum.md) applies since \(R-u<\sqrt{1-R^2}\). It gives
+Let U be the open intersection of unit disks about all rim vertices, equivalently all rim points by convexity. Its closure is the intersection of the closed disks since R is below one. Its minimum width exceeds \(v=.15790\). Otherwise put \(u=1-\operatorname{width}(U)\ge1-v\). The [minimum-width lemma](gate/center-minimum.md) applies since \(R-u<\sqrt{1-R^2}\). It gives
 \[
  R\ge uD_*^2/(D_*^2+u^2-1),
 \]
@@ -78,11 +78,11 @@ For orthogonal x,y put \(S=t_x+t_y\). We claim \(S\ge F_0=3+\sqrt3/2+2v\). If ne
 \]
 Adding \(2+\sqrt{1+4(1-R^2)}\) gives more than \(F_0\).
 
-Extend from generic directions by continuity. Apply [the angular estimate §§1–3](gate/oblique-cost.md) to \(t/b\), with \(3+\sqrt5/3<F_0/b<4\). In the separated sine terms insert the trial angles \(p=.1764,\ q'=.3064\), which can only lower the estimate. We obtain
+Extend from generic directions by continuity. Apply [the angular estimate §§1–3](gate/oblique-cost.md) to \(t/b\), with \(3+\sqrt5/3<F_0/b<4\). In the separated sine terms insert the trial angles \(p=.17642,\ q'=.30637\), which can only lower the estimate. We obtain
 \[
  L\ge F_0\pi/4+2\left(b(\sin p+\sin q')-
        \frac{4b+F_0}{8}p-\frac{3F_0-4b}{8}q'\right)
-   >3.308356>3.3083 .
+   >3.308825>3.3088 .
 \]
 This contradicts the chosen L. Combining the two parities proves the proposed infimum bound, even for sequences changing knot types.
 
@@ -97,6 +97,10 @@ Use a Unix-like host with Python 3.10 or later, standard library only. From this
     shasum -a 256 -c SHA256SUMS
     python3 -IB replay.py
 
-Compare the terminal counts with [the recorded run](replay.txt). Elapsed times can differ. Assertions are required. A timeout, interruption, unknown residual box or failed assertion cannot count as a completed cover. The annular proof uses [fixed-point operations](fixed.py) at scale \(10^{14}\) and [cutoff arithmetic](check_constants.py). The [Möbius integer proof](verify_class_ab_mobius_3308.py) uses scale \(10^{18}\), directed endpoints, integer square roots, alternating series and Machin's identity. Printed decimal summaries play no role in the exclusions. The two Möbius calculations each visited 16,395 nodes and 8,198 leaves. The annular calculation visited 464,507 nodes. The Decimal calculation and sampled comparisons against the annular primitives are cross-checks only. No second annular search implementation is claimed.
+Compare the terminal counts with [the recorded run](replay.txt). Elapsed times can differ. Assertions are required. A timeout, interruption, unknown residual box or failed assertion cannot count as a completed cover. The annular proof uses [fixed-point operations](fixed.py) at scale \(10^{14}\) and [cutoff arithmetic](check_constants.py). The [Möbius integer proof](verify_class_ab_mobius_33088.py) uses scale \(10^{18}\), directed endpoints, integer square roots, alternating series and Machin's identity. Printed decimal summaries play no role in the exclusions. The integer Möbius calculation visited 3,989 nodes and 1,995 leaves. The [Decimal cross-check](checked_dec.py) used 3,995 nodes and 1,998 leaves. Both cover the full parameter box. The different endpoints chosen by the two subdivision routines need not give identical leaf counts. The annular calculation visited 1,004,745 nodes. The [annular constants](check_constants.py) are checked using rational arithmetic. No second annular search implementation is claimed.
 
-Andrew Adams Schoen directed the work and authorized submission. OpenAI Codex developed the original geometric arguments and annular checker. Grok Bot reviewed selected lemmas, sharpened the Möbius estimate and supplied the Decimal and integer implementations for that branch. Codex assembled the proof, checked the transfer to the disjoint-fold definition and replayed the finite tests. Human and formal verification of the lower bound remain open.
+### Changes since the 3.3083 proposal
+
+The [Möbius estimates](est/MOBIUS.md) now use a three-segment bound on the diameter of a rim piece, a disk-intersection estimate for the ordinate of a diagonal point, an ellipse comparison and a second choice of multiplier for the multiplicity estimate. The [annular estimates](est/ANNULUS.md) use tighter directed bounds on the open-span constant and its loss. The definition and the geometric reductions are unchanged. Files with the old parameters remain available as historical checks. Run replay.py for this revision.
+
+Andrew Adams Schoen directed the work and authorized submission. OpenAI Codex developed the original geometric arguments and annular checker. Grok Bot reviewed selected lemmas, developed the new local estimates, supplied the integer and Decimal Möbius implementations and sharpened the annular parameters. Codex checked the changes against the disjoint-fold definition, corrected the secondary Decimal enclosure and the negative control, checked the annular constants with rationals and replayed the finite tests. The underlying geometry still awaits human review. No formal verification is claimed.
