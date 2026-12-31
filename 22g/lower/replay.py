@@ -5,7 +5,7 @@ from pathlib import Path
 if not __debug__:
     raise SystemExit('Assertions must be enabled')
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-for name in ('verify_class_ab_mobius_33088', 'checked_dec'):
+for name in ('verify_vector', 'vector_decimal'):
     runpy.run_module(name,run_name='__main__')
 import check_annulus as a
 import check_constants as c

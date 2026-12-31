@@ -1,20 +1,20 @@
-# A proposed lower bound of 3.3088 for knotted folded ribbons
+# A proposed lower bound of 3.335 for knotted folded ribbons
 
 Andrew Adams Schoen · 31 December 2026 · unrefereed, AI-assisted
 
 For [problem 22g](https://github.com/teorth/optimizationproblems/blob/fb28f7ffa7eb629918cc98826977ccc184fffd47/constants/22g.md) the claim is
 \[
- C_{22g}\ge 2068/625.
+ C_{22g}\ge 667/200=3.335.
 \]
-The annular part alone gives \(L/w\ge667/200=3.335\). The Möbius part gives \(L/w\ge3.3088\). Both estimates are uniform in knot type and number of folds. They do not determine the infimum or an extremizer.
+The same lower bound holds for annular and Möbius ribbons. It is uniform in knot type and number of folds. The infimum and possible extremizers remain open.
 
-**Status.** This is a proposed computer-assisted proof. The finite checks below have been replayed. The reductions from knotting and the analytic inequalities are mathematical arguments that require review. The programs do not verify those arguments. In particular, check the alternating-line selection, the rim-return argument and the perpendicular and oblique cutting arguments. The appendices are research notes, with earlier constants and some auxiliary results retained to make the derivations readable. The parameters in this file and the two branch notes govern the computation. No claim about a different layer convention is required.
+**Status.** This is a proposed computer-assisted proof. The programs below test the finite inequalities after the geometric reductions. The reductions from knotting and the analytic inequalities are mathematical arguments that require review. The programs do not verify those arguments. In particular, check the alternating-line selection, the rim-return argument and the perpendicular and oblique cutting arguments. The appendices are research notes, with earlier constants and some auxiliary results retained to make the derivations readable. The parameters in this file and the branch notes govern the computation. No claim about a different layer convention is required.
 
 ## Model and width restriction
 
 Use the disjoint projected fold segments of [Yoo, pp. 1–2](https://arxiv.org/pdf/2601.10278v1) and the layer rules (L1)–(L3) of [Yaromych, §5](https://hexagonmath.org/pdf/2612.10171v1). The nontrivial knot is the core, and w is the full transverse width. The developed strip closes by translation or by translation with transverse reversal. Actual creases are transverse straight segments between the two rims. Each panel maps isometrically and the next panel reflects across the crease.
 
-Suppose a ratio r strictly below the claimed cutoff for its parity exists. Choose an intermediate ratio L below the cutoff and greater than both r and 3.27. Keep the concentric fraction \(r/L\) of the original width and dilate to width one. This operation leaves the core, its crossings and its layer comparisons unchanged up to dilation. Each crease only shortens before scaling. In particular all gaps along the two sides of each developed panel become positive since their average is positive, even if one originally vanished. We can therefore use strict inequalities at the lower endpoint 3.27 without a separate preliminary bound. No compactness of competitors is involved.
+Suppose a ratio r strictly below 3.335 exists. Choose an intermediate ratio L below 3.335 and greater than both r and 3.3349. Keep the concentric fraction \(r/L\) of the original width and dilate to width one. This operation leaves the core, its crossings and its layer comparisons unchanged up to dilation. Each crease only shortens before scaling. In particular all gaps along the two sides of each developed panel become positive since their average is positive, even if one originally vanished. We can therefore use strict inequalities at the lower endpoint 3.3349 without a separate preliminary bound. No compactness of competitors is involved.
 
 Each point of a closed trimmed face was interior to the original face or is on the relative interior of an original fold. At a fold all third sheets come from original interiors, by disjointness. Rule (L2) puts them on the same side of both incident sheets in the order. Merge the two incident sheets at their identified material point. Rule (L1) and the fixed comparisons on overlaps then give a strict order on distinct preimages. The comparisons are continuous on the distinct-pair space since the finitely many closed face-pair charts give compatible signs. Rule (L3) has no overlapping folds to resolve here.
 
@@ -39,19 +39,21 @@ Apply [the annular reduction and tests](est/ANNULUS.md). Here is the dependency 
 
 ### Diameter
 
-Take \(3.27<L<3.3088\). The [intrinsic chord comparison](gate/mobius-diameter.md) gives \(D\le D_L=(L+1/L)/2\) for projected diameter D. Use the [interior order lemma](gate/mobius-order.md) with [the panel-level construction](gate/all-points.md) and the [gate shear bound, §3](gate/mobius-gate.md). The latter gives \(|p|\le L-2\). For a near-diameter pair the [complementary chord](gate/short-lap.md) consequently meets the interpolated gates in order.
+Take \(3.3349<L<3.335\). The [intrinsic chord comparison](gate/mobius-diameter.md) gives \(D\le D_L=(L+1/L)/2\) for projected diameter D. Use the [interior order lemma](gate/mobius-order.md) with [the panel-level construction](gate/all-points.md) and the [gate shear bound, §3](gate/mobius-gate.md). The latter gives \(|p|\le L-2\). For a near-diameter pair the [complementary chord](gate/short-lap.md) consequently meets the interpolated gates in order.
 
-The [coupled deficit calculation](est/MOBIUS.md) gives \(D<D_L-.03625\). It uses the case analysis of [diameter lines §§1–7](gate/diameter-lines.md) with the new margins specified in the coupled calculation. In particular, the numbers in the earlier diameter examples are not extrapolated to the new range. The integer checker subdivides only length, diameter deficit and relative diagonal deficit, with the whole closed range covered, including zero deficits. The tightening of the vertical range and all mixed-return inequalities are in that calculation. The auxiliary Decimal replay uses the same geometric reduction.
+The [new diameter argument](est/VECTOR.md) adds the two projected rim extensions as vectors. It bounds the inclination of a returning crease, then uses directed contact order to place the two marks of the return on the shorter rim arc. An inclusion-minimal cover lets us count signed displacement on overlapping returns. For the two later steps, variation in orthogonal directions gives a stronger inclination bound.
+
+Follow the [three steps](est/FEEDBACK.md) in order. The first excludes \(0\le D_L-D\le .062\) directly. After each step use the center and directional arguments below, with the width proved at that step. Integration bounds the maximum sum of orthogonal variations and supplies an input for the following step. Excluding the next two intervals gives \(D<D_L-.0688\). The integer checker covers the entire length interval on each box, including both endpoints, and subdivides only the diameter gap and relative diagonal deficit. The final angular argument uses the last center width.
 
 ### Centers
 
-Set \(T=3.3088,\ D_*=(T+1/T)/2-.03625,\ P_*=\sqrt{D_*^2-1},\ q=T-2P_*\). We have \(0<q<P_*\). The disk enclosing the projected rim has least radius R with
+For each successive gap \(z_0=.062,.066,.0688\) set \(T=3.335,\ D_*=(T+1/T)/2-z_0,\ P_*=\sqrt{D_*^2-1},\ q=T-2P_*\). We may round \(D_*\) upward by directed interval arithmetic. We have \(0<q<P_*\). The disk enclosing the projected rim has least radius R with
 \[
- R\le D_*^2/\sqrt{4D_*^2-1-q^2}<.928363.
+ R\le D_*^2/\sqrt{4D_*^2-1-q^2}<1.
 \]
-For two supporting points use \(D_*/2\). For three, [the three-gap argument](gate/radial-floor.md) gives \(q_i=\sqrt{(d_i^2-1)_+}\le P_*\), with sum at most T for the three chords. Concentrate the increasing convex half-angle function at \((P_*,P_*,q)\). The comparison triangle has sides \(D_*,D_*,\sqrt{1+q^2}\) and the displayed circumradius. A larger R would make the sum of the three half-angles less than \(\pi\).
+For two supporting points use \(D_*/2\). For three, [the three-gap argument](gate/radial-floor.md) gives \(q_i=\sqrt{(d_i^2-1)_+}\le P_*\), with sum at most T for the three chords. Concentrate the increasing convex half-angle function at \((P_*,P_*,q)\). The comparison triangle has sides \(D_*,D_*,\sqrt{1+q^2}\) and the displayed circumradius. It is acute since \(0<q<P_*\). A larger R would make the sum of the three half-angles less than \(\pi\).
 
-Let U be the open intersection of unit disks about all rim vertices, equivalently all rim points by convexity. Its closure is the intersection of the closed disks since R is below one. Its minimum width exceeds \(v=.15790\). Otherwise put \(u=1-\operatorname{width}(U)\ge1-v\). The [minimum-width lemma](gate/center-minimum.md) applies since \(R-u<\sqrt{1-R^2}\). It gives
+Let U be the open intersection of unit disks about all rim vertices, equivalently all rim points by convexity. Its closure is the intersection of the closed disks since R is below one. Its minimum width exceeds \(v=.1687,.1722,.1747\), respectively. Otherwise put \(u=1-\operatorname{width}(U)\ge1-v\). The [minimum-width lemma](gate/center-minimum.md) applies since \(R-u<\sqrt{1-R^2}\). It gives
 \[
  R\ge uD_*^2/(D_*^2+u^2-1),
 \]
@@ -65,7 +67,7 @@ The [three-ray theorem](gate/three-rays.md) applies to each center in U, since e
 
 For two directions with absolute sine of separation \(\sigma>0\), [oblique cuts](gate/oblique-cuts.md) rules out good cuts at depth \(\sigma\) in both directions simultaneously, up to null sets. Its cutting argument includes [the moving cuts](slab/moving-cuts.md), [one episode](slab/one-episode.md), [the square argument](slab/squares.md) and [the order test](gate/rectangle-order.md). In the direction free of good cuts pay two hits over the full width W, two extra on the depth band of length \((2\sigma-W)_+\), and at least two further hits on the projection of U, whether or not in that band. Thus
 \[
- \max(t(\theta),t(\phi))\ge 2\sigma+v\ge 2b\sigma,\qquad b=1+v/2.
+ \max(t(\theta),t(\phi))\ge 2\sigma+v.
 \]
 
 For orthogonal x,y put \(S=t_x+t_y\). We claim \(S\ge F_0=3+\sqrt3/2+2v\). If neither has good cuts at depth one, \(S\ge4+2v\). Otherwise call x the good direction, so y has none. Use the [slab selection](gate/radial-floor.md) with [thin slabs](slab/thin-slab.md). Under the contrary assumption \(S<F_0\), \(t_x-1-v<\sqrt3/2\), so the selected limiting width w is below one.
@@ -78,11 +80,12 @@ For orthogonal x,y put \(S=t_x+t_y\). We claim \(S\ge F_0=3+\sqrt3/2+2v\). If ne
 \]
 Adding \(2+\sqrt{1+4(1-R^2)}\) gives more than \(F_0\).
 
-Extend from generic directions by continuity. Apply [the angular estimate §§1–3](gate/oblique-cost.md) to \(t/b\), with \(3+\sqrt5/3<F_0/b<4\). In the separated sine terms insert the trial angles \(p=.17642,\ q'=.30637\), which can only lower the estimate. We obtain
+The last comparison is checked separately at each pair of radius and width bounds. The range of v alone would not justify it. Extend from generic directions by continuity. In particular the same \(F_0\) holds for every orientation, regardless of the slab selected there.
+
+After the third step use [concentration and balance](est/FEEDBACK.md) with \(v=.1747\). The two concentration tests give lower bounds above 3.335 in the excluded cases. The remaining case admits a pair of balanced oblique directions. Retaining the full additive gain v in the oblique inequality yields
 \[
- L\ge F_0\pi/4+2\left(b(\sin p+\sin q')-
-       \frac{4b+F_0}{8}p-\frac{3F_0-4b}{8}q'\right)
-   >3.308825>3.3088 .
+ L\ge 2(2\cos(2u)+v)\sin Z+(4+2v)u+F_0(\pi/4-Z-u)>3.335,
+ \qquad Z=.2437,\quad u=.0336.
 \]
 This contradicts the chosen L. Combining the two parities proves the proposed infimum bound, even for sequences changing knot types.
 
@@ -97,10 +100,10 @@ Use a Unix-like host with Python 3.10 or later, standard library only. From this
     shasum -a 256 -c SHA256SUMS
     python3 -IB replay.py
 
-Compare the terminal counts with [the recorded run](replay.txt). Elapsed times can differ. Assertions are required. A timeout, interruption, unknown residual box or failed assertion cannot count as a completed cover. The annular proof uses [fixed-point operations](fixed.py) at scale \(10^{14}\) and [cutoff arithmetic](check_constants.py). The [Möbius integer proof](verify_class_ab_mobius_33088.py) uses scale \(10^{18}\), directed endpoints, integer square roots, alternating series and Machin's identity. Printed decimal summaries play no role in the exclusions. The integer Möbius calculation visited 3,989 nodes and 1,995 leaves. The [Decimal cross-check](checked_dec.py) used 3,995 nodes and 1,998 leaves. Both cover the full parameter box. The different endpoints chosen by the two subdivision routines need not give identical leaf counts. The annular calculation visited 943,291 nodes. The [annular constants](check_constants.py) are checked using rational arithmetic. No second annular search implementation is claimed.
+Compare the terminal counts with [the recorded run](replay.txt). Elapsed times can differ. Assertions are required. A timeout, interruption, unknown residual box or failed assertion cannot count as a completed cover. The annular proof uses [fixed-point operations](fixed.py) at scale \(10^{14}\) and [cutoff arithmetic](check_constants.py). The [Möbius integer proof](verify_vector.py) uses scale \(10^{18}\), directed endpoints, integer square roots, alternating series and Machin's identity. Printed decimal summaries play no role in the exclusions. The [Decimal cross-check](vector_decimal.py) uses a second subdivision and different clearance tests. Both cover the full parameter box in three stages. The integer run used 2,851 nodes and 1,427 leaves. The Decimal run used 503 nodes and 253 leaves. All four negative controls rejected their altered inputs. The different endpoints chosen by the two subdivision routines need not give identical leaf counts. The annular calculation visited 943,291 nodes. The [annular constants](check_constants.py) are checked using rational arithmetic. No second annular search implementation is claimed.
 
-### Changes since the 3.3083 proposal
+### Changes since the 3.3088 proposal
 
-The [Möbius estimates](est/MOBIUS.md) now use a three-segment bound on the diameter of a rim piece, a disk-intersection estimate for the ordinate of a diagonal point, an ellipse comparison and a second choice of multiplier for the multiplicity estimate. The [annular estimates](est/ANNULUS.md) use tighter directed bounds on the open-span constant and its loss. The [new endpoint estimate](est/VARIABLE.md) optimizes the common threshold for a pair of acute gates. It raises the annular estimate from 3.3167 to 3.335 while leaving the all-knots bound unchanged. The definition and the geometric reductions are unchanged. Files with the old parameters remain available as historical checks. Run replay.py for this revision.
+The annular argument, including the [variable threshold](est/VARIABLE.md), is unchanged. The Möbius improvement comes from the [two-ended vector estimate, quantitative clearance and signed count](est/VECTOR.md) and the [successive angular and diameter bounds](est/FEEDBACK.md). The new clearance argument uses the full ordinate bound on the rim arc. No ellipse correction is needed. The earlier [Möbius calculation](est/MOBIUS.md) and scripts remain available for comparison. Run replay.py for the current result.
 
-Andrew Adams Schoen directed the work and authorized submission. OpenAI Codex developed the original geometric arguments and annular checker. Grok Bot reviewed selected lemmas, developed the new local estimates, supplied the integer and Decimal Möbius implementations and proposed the variable-threshold annular estimate with its integer trial routine. Codex checked the changes against the disjoint-fold definition, corrected the secondary Decimal enclosure and the negative control, checked the annular constants with rationals and replayed the finite tests. The underlying geometry still awaits human review. No formal verification is claimed.
+Andrew Adams Schoen directed the work and authorized submission. OpenAI Codex developed the original geometric arguments and annular checker. Grok Bot supplied earlier Möbius estimates and interval routines, the variable-threshold annular calculation and the unscaled angular improvement. Codex developed the two-ended displacement bound, the signed overlap count, the new clearance and iteration arguments and the two revised Möbius checks, using the previous arithmetic routines. Grok Bot reviewed selected geometric steps. Both implementations depend on the same analytic reductions, which still await human review. No formal verification is claimed.
