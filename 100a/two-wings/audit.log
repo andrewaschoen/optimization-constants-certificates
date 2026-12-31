@@ -1,0 +1,10 @@
+Probe 0 triangles 48 absolute budget 1947361452659
+Probe 1 triangles 46 absolute budget 1736852601266
+Probe 2 triangles 38 absolute budget 1590760246235
+Transfers 468 + 48 new entries 927906
+K 1000000000003 G -19724771957 A -19725641835 spectral terms 294
+B 535184515329 bound 545953540037 / 1000000000000 margin numerator 736757961967182631742982
+audit 0 pairs 258920 best 183550039020 at 8485665699
+audit 1 pairs 869589 best 182949832242 at 56920238515
+audit 2 pairs 1592860 best 168684644067 at 241921516
+PASS finite and clearing. Check radial.py separately.
