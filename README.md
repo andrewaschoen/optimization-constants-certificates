@@ -6,6 +6,7 @@ Supporting proof notes, sources, and verification programs for unverified (`*`) 
 
 Recent certificates are linked below. The earlier versions remain available for comparison.
 
+- [22f, lower bound 2.062](22f/lower_2062/) gives $C_{22f}\ge 1031/500$ and includes the 190-piece replay.
 - [22c, figure-eight note](22c/figure-eight/) proposes $R(4_1)>4\pi+7.822$ at unit diameter and supplies the nine changed tests.
 - [22b, corrected 64-mode quadrature](22b/upper_k64_m65536/) preserves the ceiling 6.961909317127 using 65,536 midpoints.
 - [22a, polynomial helicity bound](22a/upper_hermite/) gives $C_{22a}<8.56883079851632845$ on the existing field.

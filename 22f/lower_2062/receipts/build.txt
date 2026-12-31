@@ -1,0 +1,8 @@
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+Target: arm64-apple-darwin25.6.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+arm64
+-std=c++17 -O3 -fno-fast-math -ffp-contract=off -Wall -Werror=return-type
+265df17ef7f16011983c22d47f3f30aeeef8d29e6b4074bda8412d494f909a5d  verify
+59da93c915b8e3989e3de2c9d18d319088918b8a82b3eb03b181c2983cf1815e  control
