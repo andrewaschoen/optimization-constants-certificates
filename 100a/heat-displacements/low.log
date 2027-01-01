@@ -1,0 +1,12 @@
+covered 0 8 bonus 240000 total leaves 56 evaluations 33222
+covered 8 16 bonus 240000 total leaves 83 evaluations 49226
+covered 16 32 bonus 226000 total leaves 131 evaluations 77080
+covered 32 64 bonus 181000 total leaves 225 evaluations 130488
+covered 64 128 bonus 181000 total leaves 327 evaluations 185944
+covered 128 256 bonus 181000 total leaves 562 evaluations 317714
+covered 256 512 bonus 181000 total leaves 928 evaluations 505494
+covered 512 1024 bonus 181000 total leaves 1604 evaluations 861022
+covered 1024 2048 bonus 181000 total leaves 2776 evaluations 1439738
+covered 2048 3952 bonus 181000 total leaves 4808 evaluations 2366358
+covered 3952 4096 bonus 240000 total leaves 4936 evaluations 2417858
+PASS piecewise lower bounds through 4096 only

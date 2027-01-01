@@ -1,0 +1,10 @@
+scalar cosine audit 3960 75960 12 4 864000 error 18821566905 absolute 3495848615549
+scalar floor PASS 18000 blocks, worst negative magnitude at most 13126126609 tail at most 12684114087
+cubic 0 16 240000 leaves 48 points 145
+cubic 16 32 226000 leaves 37 points 112
+cubic 32 256 181000 leaves 365 points 1096
+cubic 256 1024 181000 leaves 1054 points 3163
+cubic 1024 2048 181000 leaves 1160 points 3481
+cubic 2048 3952 181000 leaves 2131 points 6394
+cubic 3952 3960 240000 leaves 8 points 25
+PASS independent cubic cover through 3960

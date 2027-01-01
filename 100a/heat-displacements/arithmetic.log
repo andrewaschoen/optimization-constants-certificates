@@ -1,0 +1,14 @@
+normalized high range PASS 37 leaves, margin in millionths 31
+lag cost upper in trillionths 985301535606
+three auxiliary rows PASS
+scaled gain 870097
+PASS 629878 980275468265 534160014329 numerator 544907880076 signs -919118874533667460936250 61157280182303911455328
+rejected low bands
+rejected high-range comparison
+rejected endpoint signs
+negative credit 16 17612
+negative credit 32 70446
+negative credit 32 70446
+negative credit 3952 3240016
+total budget upper 0.9853015356038456
+binomial 870097 C 629878 M 980275468265 cap 534160014329 endpoint 544907880076 signs -919118874533667460936250 61157280182303911455328
