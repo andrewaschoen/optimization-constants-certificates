@@ -1,0 +1,6 @@
+zero leaves 1 max depth 0 margin 9719/54000 floor x10^9 179981481
+low leaves 6 max depth 5 margin 54363599/3456000000 floor x10^9 15730208
+kink leaves 6 max depth 5 margin 2121631/1687500000 floor x10^9 1257262
+high1 leaves 6 max depth 5 margin 2121631/1687500000 floor x10^9 1257262
+high2 leaves 38 max depth 11 margin 446989861583/14155776000000000 floor x10^9 31576
+All five rectangles passed

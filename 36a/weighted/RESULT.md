@@ -97,7 +97,16 @@ $$
 
 The last sum includes j=k. Indeed the constant block is a squared norm with an added first coordinate of one. Blocks of positive degree come from the projections onto $p_i^\perp$. This also follows from the imported four_pt_bv_psd_of_gramLLT lemma.
 
-The specific multivariate inputs from the certificate, valid on the separation domain just stated, are as follows.
+For the following three statements, **every displacement used in the statement must satisfy** $9\le s_i\le S$, in addition to the center and pair separations above. In particular the first statement does not cover a pair with either parameter above $S$. Section 4 uses the separate radial estimate there.
+
+To check the scaling in the [source domains](https://github.com/brainsandmolecules/sphere-4d-c36a-lean/blob/9916b59a792c1d1a2bb749551e64c54de53235d4/REPLAY_SPEC.md), take
+
+$$
+ \tilde u=s_i/9,\quad \tilde v=s_j/9,\quad
+ \tilde t=\sqrt{\tilde u\tilde v}\,c_{ij}.
+$$
+
+Then $\tilde u+\tilde v-2\tilde t\ge1$ and $\tilde t^2\le\tilde u\tilde v$. The inner and outer thresholds in these coordinates are $T/9=(33/25)^2$ and $S/9=(89/50)^2$. In the mixed case, order the inner point first. The extra restriction $|\tilde t|\le2937/1250$ follows from $(33/25)(89/50)=2937/1250$. Two outer points fall in the closed domain of S_far. These domains include all required boundary contacts.
 
 1. **S_far and S_mid.** For distinct indices with at least one outer point, $A_{ij}\le0$.
 2. **S_in.** For distinct inner points,
