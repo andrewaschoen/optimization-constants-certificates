@@ -2,7 +2,9 @@
 
 Andrew Adams Schoen · 31 December 2026 · AI-assisted, unrefereed
 
-**Updated bounds.** [Up to seven witnesses](SEVEN.md) gives **0.649392128** conditional on Gupta’s second program, or **0.649485128** with the saving supported by both programs. See the [transfer note](TRANSFER.md) for the inputs. Run check_seven.py and audit_seven.py with the same flags as below. This version also corrects a floating-point division in the original check_triples.py. The separate rational audit and corrected check both support the original estimate.
+**Latest estimates.** [Distant arrivals and twelve witnesses](TWELVE.md) gives **0.649389626** with the stronger input from Gupta’s second program or **0.649482626** with the saving supported by both programs. Both remain conditional on earlier computations. See [the transfer note](TRANSFER.md) for these inputs. To verify the new arithmetic use check_twelve.py and audit_twelve.py with the flags below.
+
+**Earlier estimates.** [Up to seven witnesses](SEVEN.md) gives **0.649392128** conditional on Gupta’s second program, or **0.649485128** with the saving supported by both programs. See the [transfer note](TRANSFER.md) for the inputs. Run check_seven.py and audit_seven.py with the same flags as below. This version also corrects a floating-point division in the original check_triples.py. The separate rational audit and corrected check both support the original estimate.
 
 ## Earlier four-witness calculation
 
