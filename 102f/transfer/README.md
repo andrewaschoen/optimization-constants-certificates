@@ -45,6 +45,8 @@ The [checker](corner.py) computes the coefficients of this difference in Bernste
 
 Bisect the longer side when the minimum coefficient is at most $10^{-5}$. The 57 accepted rectangles have the stated minimum over all coefficients. The program checks the binary tree size and area, and fails explicitly on an unresolved branch. Run **python3 -I -B -S corner.py** with Python 3.10 or later. Compare with [the exact output](checks.txt).
 
+As a cross-check, run **python3 -I -B -S grid.py** with assertions enabled. The [second implementation](grid.py) evaluates the difference at a 4 by 3 grid on each cell. It recovers Bernstein coefficients by inverting quadratic interpolation in the second coordinate and cubic interpolation in the first. Both programs gave the same leaf counts and the same rational minimum in every row. They share the reduction and the choice of subdivisions.
+
 ## Application to the two corners
 
 Use [Part 7, §§7.1 and 7.3](../geometry/07-triples.md) with $i\to j$, $x=x_{ij}$, $u=x_{ik}$ and $h=\min(1,u-x-d_i)$. Assume the opposite face uses the band rule as in §8.1, with footprints at most one. If $b>d_j\ge x$ there is no transverse escape in the mixed comparison with $i$. The ordinary comparison yields $a-s\ge u-x-d_i$. Axial escape gives $a+d_i\ge2$ and $s\le d_i$, so $a-s\ge2-2d_i>1$. Either way the required lower bound holds. Capping at 1 leaves $H$ unchanged.
