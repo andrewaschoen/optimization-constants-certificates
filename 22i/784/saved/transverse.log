@@ -1,0 +1,1590 @@
+part 0 prefix 000000
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 000001
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 000010
+used 6
+nodes 467 inner 0 pass
+part 0 prefix 000011
+used 6
+nodes 1125 inner 0 pass
+part 0 prefix 000100
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 000101
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 000110
+used 6
+nodes 1809 inner 0 pass
+part 0 prefix 000111
+used 6
+nodes 305 inner 0 pass
+part 0 prefix 001000
+used 6
+nodes 6777 inner 2215 pass
+part 0 prefix 001001
+used 6
+nodes 25685 inner 58 pass
+part 0 prefix 00101000000000
+used 14
+nodes 377 inner 0 pass
+part 0 prefix 00101000000001
+used 14
+nodes 369 inner 0 pass
+part 0 prefix 00101000000010
+used 14
+nodes 145 inner 0 pass
+part 0 prefix 00101000000011
+used 14
+nodes 143 inner 0 pass
+part 0 prefix 00101000000100
+used 14
+nodes 127 inner 0 pass
+part 0 prefix 00101000000101
+used 14
+nodes 111 inner 0 pass
+part 0 prefix 00101000000110
+used 14
+nodes 51 inner 0 pass
+part 0 prefix 00101000000111
+used 14
+nodes 51 inner 0 pass
+part 0 prefix 00101000001000
+used 14
+nodes 357 inner 0 pass
+part 0 prefix 00101000001001
+used 14
+nodes 343 inner 0 pass
+part 0 prefix 00101000001010
+used 14
+nodes 149 inner 7 pass
+part 0 prefix 00101000001011
+used 14
+nodes 201 inner 84 pass
+part 0 prefix 00101000001100
+used 14
+nodes 115 inner 0 pass
+part 0 prefix 00101000001101
+used 14
+nodes 111 inner 0 pass
+part 0 prefix 00101000001110
+used 14
+nodes 55 inner 0 pass
+part 0 prefix 00101000001111
+used 14
+nodes 67 inner 7 pass
+part 0 prefix 00101000010000
+used 14
+nodes 147 inner 84 pass
+part 0 prefix 00101000010001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000010010
+used 14
+nodes 181 inner 399 pass
+part 0 prefix 00101000010011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000010100
+used 14
+nodes 81 inner 0 pass
+part 0 prefix 00101000010101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000010110
+used 14
+nodes 129 inner 238 pass
+part 0 prefix 00101000010111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000011000
+used 14
+nodes 275 inner 854 pass
+part 0 prefix 00101000011001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000011010
+used 14
+nodes 555 inner 3234 pass
+part 0 prefix 00101000011011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000011100
+used 14
+nodes 173 inner 413 pass
+part 0 prefix 00101000011101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000011110
+used 14
+nodes 207 inner 833 pass
+part 0 prefix 00101000011111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000100000
+used 14
+nodes 103 inner 0 pass
+part 0 prefix 00101000100001
+used 14
+nodes 101 inner 0 pass
+part 0 prefix 00101000100010
+used 14
+nodes 45 inner 0 pass
+part 0 prefix 00101000100011
+used 14
+nodes 47 inner 0 pass
+part 0 prefix 00101000100100
+used 14
+nodes 85 inner 0 pass
+part 0 prefix 00101000100101
+used 14
+nodes 69 inner 0 pass
+part 0 prefix 00101000100110
+used 14
+nodes 35 inner 0 pass
+part 0 prefix 00101000100111
+used 14
+nodes 35 inner 0 pass
+part 0 prefix 00101000101000
+used 14
+nodes 101 inner 0 pass
+part 0 prefix 00101000101001
+used 14
+nodes 87 inner 0 pass
+part 0 prefix 00101000101010
+used 14
+nodes 47 inner 0 pass
+part 0 prefix 00101000101011
+used 14
+nodes 51 inner 0 pass
+part 0 prefix 00101000101100
+used 14
+nodes 51 inner 0 pass
+part 0 prefix 00101000101101
+used 14
+nodes 35 inner 0 pass
+part 0 prefix 00101000101110
+used 14
+nodes 37 inner 0 pass
+part 0 prefix 00101000101111
+used 14
+nodes 37 inner 0 pass
+part 0 prefix 00101000110000
+used 14
+nodes 63 inner 0 pass
+part 0 prefix 00101000110001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000110010
+used 14
+nodes 67 inner 21 pass
+part 0 prefix 00101000110011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000110100
+used 14
+nodes 43 inner 0 pass
+part 0 prefix 00101000110101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000110110
+used 14
+nodes 45 inner 0 pass
+part 0 prefix 00101000110111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000111000
+used 14
+nodes 91 inner 28 pass
+part 0 prefix 00101000111001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000111010
+used 14
+nodes 125 inner 280 pass
+part 0 prefix 00101000111011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000111100
+used 14
+nodes 49 inner 0 pass
+part 0 prefix 00101000111101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101000111110
+used 14
+nodes 63 inner 91 pass
+part 0 prefix 00101000111111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001000000
+used 14
+nodes 329 inner 7 pass
+part 0 prefix 00101001000001
+used 14
+nodes 441 inner 189 pass
+part 0 prefix 00101001000010
+used 14
+nodes 311 inner 476 pass
+part 0 prefix 00101001000011
+used 14
+nodes 463 inner 1218 pass
+part 0 prefix 00101001000100
+used 14
+nodes 75 inner 0 pass
+part 0 prefix 00101001000101
+used 14
+nodes 119 inner 35 pass
+part 0 prefix 00101001000110
+used 14
+nodes 133 inner 84 pass
+part 0 prefix 00101001000111
+used 14
+nodes 191 inner 343 pass
+part 0 prefix 00101001001000
+used 14
+nodes 595 inner 686 pass
+part 0 prefix 00101001001001
+used 14
+nodes 927 inner 2016 pass
+part 0 prefix 00101001001010
+used 14
+nodes 667 inner 2345 pass
+part 0 prefix 00101001001011
+used 14
+nodes 773 inner 2149 pass
+part 0 prefix 00101001001100
+used 14
+nodes 189 inner 203 pass
+part 0 prefix 00101001001101
+used 14
+nodes 223 inner 388 pass
+part 0 prefix 00101001001110
+used 14
+nodes 187 inner 483 pass
+part 0 prefix 00101001001111
+used 14
+nodes 171 inner 455 pass
+part 0 prefix 00101001010000
+used 14
+nodes 873 inner 4592 pass
+part 0 prefix 00101001010001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001010010
+used 14
+nodes 11251 inner 77564 pass
+part 0 prefix 00101001010011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001010100
+used 14
+nodes 343 inner 1484 pass
+part 0 prefix 00101001010101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001010110
+used 14
+nodes 1261 inner 8122 pass
+part 0 prefix 00101001010111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001011000
+used 14
+nodes 725 inner 3745 pass
+part 0 prefix 00101001011001
+used 14
+nodes 993 inner 4578 pass
+part 0 prefix 00101001011010
+used 14
+nodes 15209 inner 105442 pass
+part 0 prefix 00101001011011
+used 14
+nodes 18619 inner 128717 pass
+part 0 prefix 00101001011100
+used 14
+nodes 225 inner 1029 pass
+part 0 prefix 00101001011101
+used 14
+nodes 239 inner 1022 pass
+part 0 prefix 00101001011110
+used 14
+nodes 1497 inner 9922 pass
+part 0 prefix 00101001011111
+used 14
+nodes 1703 inner 11202 pass
+part 0 prefix 00101001100000
+used 14
+nodes 49 inner 0 pass
+part 0 prefix 00101001100001
+used 14
+nodes 55 inner 0 pass
+part 0 prefix 00101001100010
+used 14
+nodes 63 inner 7 pass
+part 0 prefix 00101001100011
+used 14
+nodes 67 inner 35 pass
+part 0 prefix 00101001100100
+used 14
+nodes 43 inner 0 pass
+part 0 prefix 00101001100101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001100110
+used 14
+nodes 55 inner 7 pass
+part 0 prefix 00101001100111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001101000
+used 14
+nodes 67 inner 28 pass
+part 0 prefix 00101001101001
+used 14
+nodes 71 inner 48 pass
+part 0 prefix 00101001101010
+used 14
+nodes 121 inner 175 pass
+part 0 prefix 00101001101011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001101100
+used 14
+nodes 57 inner 11 pass
+part 0 prefix 00101001101101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001101110
+used 14
+nodes 57 inner 63 pass
+part 0 prefix 00101001101111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001110000
+used 14
+nodes 123 inner 203 pass
+part 0 prefix 00101001110001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001110010
+used 14
+nodes 207 inner 970 pass
+part 0 prefix 00101001110011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001110100
+used 14
+nodes 59 inner 49 pass
+part 0 prefix 00101001110101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001110110
+used 14
+nodes 65 inner 192 pass
+part 0 prefix 00101001110111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001111000
+used 14
+nodes 133 inner 359 pass
+part 0 prefix 00101001111001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001111010
+used 14
+nodes 381 inner 2158 pass
+part 0 prefix 00101001111011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001111100
+used 14
+nodes 117 inner 439 pass
+part 0 prefix 00101001111101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101001111110
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101001111111
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010000000
+used 14
+nodes 1495 inner 5523 pass
+part 0 prefix 00101010000001
+used 14
+nodes 165 inner 0 pass
+part 0 prefix 00101010000010
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010000011
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010000100
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010000101
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010000110
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010000111
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010001000
+used 14
+nodes 49263 inner 335783 pass
+part 0 prefix 00101010001001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101010001010
+used 14
+nodes 42613 inner 275044 pass
+part 0 prefix 00101010001011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101010001100
+used 14
+nodes 3017 inner 19865 pass
+part 0 prefix 00101010001101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101010001110
+used 14
+nodes 3047 inner 16837 pass
+part 0 prefix 00101010001111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101010010000
+used 14
+nodes 347 inner 1810 pass
+part 0 prefix 00101010010001
+used 14
+nodes 67 inner 0 pass
+part 0 prefix 00101010010010
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010010011
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010010100
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010010101
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010010110
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010010111
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010011000
+used 14
+nodes 715 inner 4156 pass
+part 0 prefix 00101010011001
+used 14
+nodes 69 inner 2 pass
+part 0 prefix 00101010011010
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010011011
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010011100
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010011101
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010011110
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010011111
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010100000
+used 14
+nodes 287 inner 910 pass
+part 0 prefix 00101010100001
+used 14
+nodes 37 inner 0 pass
+part 0 prefix 00101010100010
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010100011
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010100100
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010100101
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010100110
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010100111
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010101000
+used 14
+nodes 271 inner 1555 pass
+part 0 prefix 00101010101001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101010101010
+used 14
+nodes 307 inner 1569 pass
+part 0 prefix 00101010101011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101010101100
+used 14
+nodes 85 inner 284 pass
+part 0 prefix 00101010101101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101010101110
+used 14
+nodes 71 inner 260 pass
+part 0 prefix 00101010101111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101010110000
+used 14
+nodes 127 inner 592 pass
+part 0 prefix 00101010110001
+used 14
+nodes 29 inner 0 pass
+part 0 prefix 00101010110010
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010110011
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010110100
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010110101
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010110110
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010110111
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010111000
+used 14
+nodes 157 inner 933 pass
+part 0 prefix 00101010111001
+used 14
+nodes 31 inner 3 pass
+part 0 prefix 00101010111010
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010111011
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101010111100
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010111101
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010111110
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 00101010111111
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 001010110000000000000000
+used 24
+nodes 995 inner 6825 pass
+part 0 prefix 001010110000000000000001
+used 24
+nodes 593 inner 4011 pass
+part 0 prefix 001010110000000000000010
+used 24
+nodes 1823 inner 12621 pass
+part 0 prefix 001010110000000000000011
+used 24
+nodes 1027 inner 7049 pass
+part 0 prefix 001010110000000000000100
+used 24
+nodes 104385 inner 730667 pass
+part 0 prefix 001010110000000000000101
+used 24
+nodes 5795 inner 40523 pass
+part 0 prefix 001010110000000000000110
+Checkpoint 250000 inner 1749888 top W 1.454102 h -0.225000 H 1.013672 r 1.017578
+Checkpoint 500000 inner 3499888 top W 1.454102 h -0.240820 H 1.002930 r 1.009888
+Checkpoint 750000 inner 5249888 top W 1.463989 h -0.248437 H 1.013672 r 1.004395
+Checkpoint 1000000 inner 6999895 top W 1.443848 h -0.234375 H 1.003906 r 1.008789
+used 24
+nodes 1012409 inner 7086772 pass
+part 0 prefix 001010110000000000000111
+used 24
+nodes 16223 inner 113491 pass
+part 0 prefix 001010110000000000001000
+used 24
+nodes 101 inner 574 pass
+part 0 prefix 001010110000000000001001
+used 24
+nodes 93 inner 518 pass
+part 0 prefix 001010110000000000001010
+used 24
+nodes 223 inner 1428 pass
+part 0 prefix 001010110000000000001011
+used 24
+nodes 173 inner 1078 pass
+part 0 prefix 001010110000000000001100
+used 24
+nodes 373 inner 2443 pass
+part 0 prefix 001010110000000000001101
+used 24
+nodes 275 inner 1757 pass
+part 0 prefix 001010110000000000001110
+used 24
+nodes 565 inner 3808 pass
+part 0 prefix 001010110000000000001111
+used 24
+nodes 435 inner 2905 pass
+part 0 prefix 001010110000000000010000
+used 24
+nodes 515 inner 3465 pass
+part 0 prefix 001010110000000000010001
+used 24
+nodes 353 inner 2333 pass
+part 0 prefix 001010110000000000010010
+used 24
+nodes 889 inner 6083 pass
+part 0 prefix 001010110000000000010011
+used 24
+nodes 659 inner 4473 pass
+part 0 prefix 001010110000000000010100
+used 24
+nodes 1239 inner 8652 pass
+part 0 prefix 001010110000000000010101
+used 24
+nodes 1377 inner 9513 pass
+part 0 prefix 001010110000000000010110
+used 24
+nodes 1853 inner 12866 pass
+part 0 prefix 001010110000000000010111
+used 24
+nodes 2549 inner 17738 pass
+part 0 prefix 001010110000000000011000
+used 24
+nodes 75 inner 392 pass
+part 0 prefix 001010110000000000011001
+used 24
+nodes 53 inner 233 pass
+part 0 prefix 001010110000000000011010
+used 24
+nodes 135 inner 805 pass
+part 0 prefix 001010110000000000011011
+used 24
+nodes 89 inner 483 pass
+part 0 prefix 001010110000000000011100
+used 24
+nodes 293 inner 1876 pass
+part 0 prefix 001010110000000000011101
+used 24
+nodes 191 inner 1155 pass
+part 0 prefix 001010110000000000011110
+used 24
+nodes 435 inner 2905 pass
+part 0 prefix 001010110000000000011111
+used 24
+nodes 293 inner 1911 pass
+part 0 prefix 001010110000000000100000
+used 24
+nodes 1367 inner 9429 pass
+part 0 prefix 001010110000000000100001
+used 24
+nodes 1087 inner 7469 pass
+part 0 prefix 001010110000000000100010
+used 24
+nodes 1065 inner 7322 pass
+part 0 prefix 001010110000000000100011
+used 24
+nodes 1047 inner 7196 pass
+part 0 prefix 001010110000000000100100
+Checkpoint 250000 inner 1749888 top W 1.462158 h -0.217969 H 1.013672 r 1.005493
+used 24
+nodes 367833 inner 2574733 pass
+part 0 prefix 001010110000000000100101
+used 24
+nodes 13287 inner 92904 pass
+part 0 prefix 001010110000000000100110
+used 24
+nodes 9323 inner 65149 pass
+part 0 prefix 001010110000000000100111
+used 24
+nodes 2637 inner 18347 pass
+part 0 prefix 001010110000000000101000
+used 24
+nodes 547 inner 3689 pass
+part 0 prefix 001010110000000000101001
+used 24
+nodes 473 inner 3171 pass
+part 0 prefix 001010110000000000101010
+used 24
+nodes 911 inner 6237 pass
+part 0 prefix 001010110000000000101011
+used 24
+nodes 857 inner 5859 pass
+part 0 prefix 001010110000000000101100
+used 24
+nodes 1037 inner 7119 pass
+part 0 prefix 001010110000000000101101
+used 24
+nodes 741 inner 5047 pass
+part 0 prefix 001010110000000000101110
+used 24
+nodes 1377 inner 9499 pass
+part 0 prefix 001010110000000000101111
+used 24
+nodes 1017 inner 6979 pass
+part 0 prefix 001010110000000000110000
+used 24
+nodes 1051 inner 7217 pass
+part 0 prefix 001010110000000000110001
+used 24
+nodes 921 inner 6307 pass
+part 0 prefix 001010110000000000110010
+used 24
+nodes 1047 inner 7196 pass
+part 0 prefix 001010110000000000110011
+used 24
+nodes 983 inner 6748 pass
+part 0 prefix 001010110000000000110100
+used 24
+nodes 2597 inner 18074 pass
+part 0 prefix 001010110000000000110101
+used 24
+nodes 3689 inner 25725 pass
+part 0 prefix 001010110000000000110110
+used 24
+nodes 1647 inner 11410 pass
+part 0 prefix 001010110000000000110111
+used 24
+nodes 1659 inner 11487 pass
+part 0 prefix 001010110000000000111000
+used 24
+nodes 347 inner 2289 pass
+part 0 prefix 001010110000000000111001
+used 24
+nodes 187 inner 1169 pass
+part 0 prefix 001010110000000000111010
+used 24
+nodes 715 inner 4865 pass
+part 0 prefix 001010110000000000111011
+used 24
+nodes 391 inner 2597 pass
+part 0 prefix 001010110000000000111100
+used 24
+nodes 757 inner 5159 pass
+part 0 prefix 001010110000000000111101
+used 24
+nodes 525 inner 3535 pass
+part 0 prefix 001010110000000000111110
+used 24
+nodes 1031 inner 7077 pass
+part 0 prefix 001010110000000000111111
+used 24
+nodes 789 inner 5383 pass
+part 0 prefix 001010110000000001
+used 18
+nodes 1547 inner 10374 pass
+part 0 prefix 001010110000000010
+used 18
+nodes 83 inner 387 pass
+part 0 prefix 001010110000000011
+used 18
+nodes 35 inner 63 pass
+part 0 prefix 001010110000000100
+used 18
+nodes 33 inner 0 pass
+part 0 prefix 001010110000000101
+used 18
+nodes 33 inner 0 pass
+part 0 prefix 001010110000000110
+used 18
+nodes 33 inner 0 pass
+part 0 prefix 001010110000000111
+used 18
+nodes 47 inner 70 pass
+part 0 prefix 001010110000001000
+used 18
+nodes 21 inner 0 pass
+part 0 prefix 001010110000001001
+used 18
+nodes 19 inner 0 pass
+part 0 prefix 001010110000001010
+used 17
+nodes 18 inner 0 pass
+part 0 prefix 001010110000001011
+used 17
+nodes 18 inner 0 pass
+part 0 prefix 001010110000001100
+used 16
+nodes 17 inner 0 pass
+part 0 prefix 001010110000001101
+used 16
+nodes 17 inner 0 pass
+part 0 prefix 001010110000001110
+used 16
+nodes 17 inner 0 pass
+part 0 prefix 001010110000001111
+used 16
+nodes 17 inner 0 pass
+part 0 prefix 001010110000010000
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000010001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000010010
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000010011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000010100
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000010101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000010110
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000010111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000011000
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000011001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000011010
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000011011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000011100
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000011101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000011110
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000011111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000100000
+Checkpoint 250000 inner 1751280 top W 1.474609 h -0.283594 H 1.027344 r 1.015381
+used 18
+nodes 253951 inner 1779028 pass
+part 0 prefix 001010110000100001
+used 18
+nodes 3651 inner 20889 pass
+part 0 prefix 001010110000100010
+used 18
+nodes 75 inner 224 pass
+part 0 prefix 001010110000100011
+used 18
+nodes 33 inner 49 pass
+part 0 prefix 001010110000100100
+used 18
+nodes 33 inner 0 pass
+part 0 prefix 001010110000100101
+used 18
+nodes 33 inner 0 pass
+part 0 prefix 001010110000100110
+used 18
+nodes 33 inner 0 pass
+part 0 prefix 001010110000100111
+used 18
+nodes 37 inner 49 pass
+part 0 prefix 001010110000101000
+used 15
+nodes 16 inner 0 pass
+part 0 prefix 001010110000101001
+used 15
+nodes 16 inner 0 pass
+part 0 prefix 001010110000101010
+used 15
+nodes 16 inner 0 pass
+part 0 prefix 001010110000101011
+used 15
+nodes 16 inner 0 pass
+part 0 prefix 001010110000101100
+used 15
+nodes 16 inner 0 pass
+part 0 prefix 001010110000101101
+used 15
+nodes 16 inner 0 pass
+part 0 prefix 001010110000101110
+used 15
+nodes 16 inner 0 pass
+part 0 prefix 001010110000101111
+used 15
+nodes 16 inner 0 pass
+part 0 prefix 001010110000110000
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000110001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000110010
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000110011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000110100
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000110101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000110110
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000110111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000111000
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000111001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000111010
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000111011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000111100
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000111101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000111110
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 001010110000111111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011000100
+used 14
+nodes 15199 inner 105960 pass
+part 0 prefix 00101011000101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011000110
+used 14
+nodes 9931 inner 67996 pass
+part 0 prefix 00101011000111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011001000
+used 14
+nodes 36799 inner 257220 pass
+part 0 prefix 00101011001001
+used 14
+nodes 35755 inner 249479 pass
+part 0 prefix 00101011001010
+used 14
+nodes 29035 inner 205578 pass
+part 0 prefix 00101011001011
+used 14
+nodes 21711 inner 153809 pass
+part 0 prefix 00101011001100
+used 14
+nodes 7817 inner 54363 pass
+part 0 prefix 00101011001101
+used 14
+nodes 7013 inner 48434 pass
+part 0 prefix 00101011001110
+used 14
+nodes 8467 inner 58656 pass
+part 0 prefix 00101011001111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011010000
+used 14
+nodes 1583 inner 9721 pass
+part 0 prefix 00101011010001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011010010
+used 14
+nodes 159 inner 1167 pass
+part 0 prefix 00101011010011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011010100
+used 14
+nodes 443 inner 2802 pass
+part 0 prefix 00101011010101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011010110
+used 14
+nodes 109 inner 662 pass
+part 0 prefix 00101011010111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011011000
+used 14
+nodes 1465 inner 10088 pass
+part 0 prefix 00101011011001
+used 14
+nodes 1639 inner 13148 pass
+part 0 prefix 00101011011010
+used 14
+nodes 177 inner 1376 pass
+part 0 prefix 00101011011011
+used 14
+nodes 493 inner 5214 pass
+part 0 prefix 00101011011100
+used 14
+nodes 509 inner 3953 pass
+part 0 prefix 00101011011101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011011110
+used 14
+nodes 283 inner 2499 pass
+part 0 prefix 00101011011111
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011100000
+used 14
+nodes 739 inner 4688 pass
+part 0 prefix 00101011100001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011100010
+used 14
+nodes 477 inner 2922 pass
+part 0 prefix 00101011100011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011100100
+used 14
+nodes 157 inner 876 pass
+part 0 prefix 00101011100101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011100110
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101011100111
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101011101000
+used 14
+nodes 873 inner 5255 pass
+part 0 prefix 00101011101001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011101010
+used 14
+nodes 411 inner 2459 pass
+part 0 prefix 00101011101011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011101100
+used 14
+nodes 253 inner 1280 pass
+part 0 prefix 00101011101101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011101110
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101011101111
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101011110000
+used 14
+nodes 103 inner 579 pass
+part 0 prefix 00101011110001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011110010
+used 14
+nodes 65 inner 284 pass
+part 0 prefix 00101011110011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011110100
+used 14
+nodes 93 inner 420 pass
+part 0 prefix 00101011110101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011110110
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101011110111
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101011111000
+used 14
+nodes 159 inner 1054 pass
+part 0 prefix 00101011111001
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011111010
+used 14
+nodes 101 inner 703 pass
+part 0 prefix 00101011111011
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011111100
+used 14
+nodes 101 inner 549 pass
+part 0 prefix 00101011111101
+used 14
+nodes 15 inner 0 pass
+part 0 prefix 00101011111110
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 00101011111111
+used 13
+nodes 14 inner 0 pass
+part 0 prefix 001011
+used 6
+nodes 1489 inner 2171 pass
+part 0 prefix 001100
+used 6
+nodes 10289 inner 2 pass
+part 0 prefix 001101
+used 6
+nodes 167 inner 0 pass
+part 0 prefix 001110
+used 6
+nodes 193 inner 41 pass
+part 0 prefix 001111
+used 6
+nodes 31 inner 0 pass
+part 0 prefix 010000
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 010001
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 010010
+used 6
+nodes 21 inner 0 pass
+part 0 prefix 010011
+used 6
+nodes 7 inner 0 pass
+part 0 prefix 010100
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 010101
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 010110
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 010111
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 011000
+used 6
+nodes 23 inner 0 pass
+part 0 prefix 011001
+used 6
+nodes 13 inner 0 pass
+part 0 prefix 011010
+used 6
+nodes 11 inner 0 pass
+part 0 prefix 011011
+used 6
+nodes 7 inner 0 pass
+part 0 prefix 011100
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 011101
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 011110
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 011111
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 100000000000
+used 12
+nodes 5499 inner 22466 pass
+part 0 prefix 100000000001
+used 12
+nodes 693 inner 1798 pass
+part 0 prefix 100000000010
+used 12
+nodes 8181 inner 40275 pass
+part 0 prefix 100000000011
+used 12
+nodes 735 inner 2251 pass
+part 0 prefix 100000000100
+used 12
+nodes 46861 inner 319840 pass
+part 0 prefix 100000000101
+used 12
+nodes 4409 inner 28340 pass
+part 0 prefix 100000000110
+used 12
+nodes 65337 inner 446090 pass
+part 0 prefix 100000000111
+used 12
+nodes 5901 inner 38637 pass
+part 0 prefix 100000001000
+used 12
+nodes 215 inner 369 pass
+part 0 prefix 100000001001
+used 12
+nodes 63 inner 99 pass
+part 0 prefix 100000001010
+used 12
+nodes 217 inner 475 pass
+part 0 prefix 100000001011
+used 12
+nodes 61 inner 115 pass
+part 0 prefix 100000001100
+used 12
+nodes 603 inner 3204 pass
+part 0 prefix 100000001101
+used 12
+nodes 157 inner 673 pass
+part 0 prefix 100000001110
+used 12
+nodes 765 inner 4362 pass
+part 0 prefix 100000001111
+used 12
+nodes 215 inner 1062 pass
+part 0 prefix 100000010000
+used 12
+nodes 4549 inner 15689 pass
+part 0 prefix 100000010001
+used 12
+nodes 761 inner 2917 pass
+part 0 prefix 100000010010
+used 12
+nodes 6457 inner 29359 pass
+part 0 prefix 100000010011
+used 12
+nodes 997 inner 4768 pass
+part 0 prefix 100000010100
+used 12
+nodes 90885 inner 602887 pass
+part 0 prefix 100000010101
+used 12
+nodes 7699 inner 46618 pass
+part 0 prefix 100000010110
+used 12
+nodes 133797 inner 871278 pass
+part 0 prefix 100000010111
+used 12
+nodes 10023 inner 58579 pass
+part 0 prefix 100000011000
+used 12
+nodes 223 inner 641 pass
+part 0 prefix 100000011001
+used 12
+nodes 89 inner 192 pass
+part 0 prefix 100000011010
+used 12
+nodes 273 inner 1117 pass
+part 0 prefix 100000011011
+used 12
+nodes 101 inner 319 pass
+part 0 prefix 100000011100
+used 12
+nodes 881 inner 4902 pass
+part 0 prefix 100000011101
+used 12
+nodes 243 inner 1129 pass
+part 0 prefix 100000011110
+used 12
+nodes 901 inner 4571 pass
+part 0 prefix 100000011111
+used 12
+nodes 183 inner 646 pass
+part 0 prefix 100000100000
+used 12
+nodes 111597 inner 783706 pass
+part 0 prefix 100000100001
+used 12
+nodes 18225 inner 124731 pass
+part 0 prefix 100000100010
+used 12
+nodes 111315 inner 757547 pass
+part 0 prefix 100000100011
+used 12
+nodes 13957 inner 89699 pass
+part 0 prefix 100000100100
+used 12
+nodes 7237 inner 68127 pass
+part 0 prefix 100000100101
+used 12
+nodes 1563 inner 13373 pass
+part 0 prefix 100000100110
+used 12
+nodes 3925 inner 31734 pass
+part 0 prefix 100000100111
+used 12
+nodes 979 inner 7105 pass
+part 0 prefix 100000101000
+used 12
+nodes 1611 inner 10150 pass
+part 0 prefix 100000101001
+used 12
+nodes 273 inner 1478 pass
+part 0 prefix 100000101010
+used 12
+nodes 1399 inner 8319 pass
+part 0 prefix 100000101011
+used 12
+nodes 255 inner 1193 pass
+part 0 prefix 100000101100
+used 12
+nodes 331 inner 2339 pass
+part 0 prefix 100000101101
+used 12
+nodes 89 inner 412 pass
+part 0 prefix 100000101110
+used 12
+nodes 207 inner 1161 pass
+part 0 prefix 100000101111
+used 12
+nodes 59 inner 155 pass
+part 0 prefix 100000110000
+used 12
+nodes 81985 inner 499299 pass
+part 0 prefix 100000110001
+used 12
+nodes 7263 inner 35896 pass
+part 0 prefix 100000110010
+used 12
+nodes 46375 inner 271408 pass
+part 0 prefix 100000110011
+used 12
+nodes 3873 inner 17606 pass
+part 0 prefix 100000110100
+used 12
+nodes 1519 inner 8708 pass
+part 0 prefix 100000110101
+used 12
+nodes 379 inner 1821 pass
+part 0 prefix 100000110110
+used 12
+nodes 507 inner 1423 pass
+part 0 prefix 100000110111
+used 12
+nodes 119 inner 299 pass
+part 0 prefix 100000111000
+used 12
+nodes 831 inner 3447 pass
+part 0 prefix 100000111001
+used 12
+nodes 157 inner 487 pass
+part 0 prefix 100000111010
+used 12
+nodes 321 inner 996 pass
+part 0 prefix 100000111011
+used 12
+nodes 63 inner 68 pass
+part 0 prefix 100000111100
+used 12
+nodes 65 inner 174 pass
+part 0 prefix 100000111101
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 100000111110
+used 12
+nodes 15 inner 0 pass
+part 0 prefix 100000111111
+used 12
+nodes 13 inner 0 pass
+part 0 prefix 100001
+used 6
+nodes 857 inner 1964 pass
+part 0 prefix 1000100000
+used 10
+nodes 6229 inner 29685 pass
+part 0 prefix 1000100001
+used 10
+nodes 143887 inner 820721 pass
+part 0 prefix 1000100010
+used 10
+nodes 297 inner 855 pass
+part 0 prefix 1000100011
+used 10
+nodes 721 inner 2250 pass
+part 0 prefix 1000100100
+used 10
+nodes 93 inner 0 pass
+part 0 prefix 1000100101
+used 10
+nodes 12979 inner 25 pass
+part 0 prefix 1000100110
+used 10
+nodes 11 inner 0 pass
+part 0 prefix 1000100111
+used 10
+nodes 17 inner 0 pass
+part 0 prefix 1000101000
+used 10
+nodes 25923 inner 64215 pass
+part 0 prefix 1000101001
+used 10
+nodes 255 inner 0 pass
+part 0 prefix 1000101010
+used 10
+nodes 99 inner 64 pass
+part 0 prefix 1000101011
+used 10
+nodes 11 inner 0 pass
+part 0 prefix 1000101100
+used 10
+nodes 134617 inner 0 pass
+part 0 prefix 1000101101
+used 10
+nodes 11 inner 0 pass
+part 0 prefix 1000101110
+used 9
+nodes 10 inner 0 pass
+part 0 prefix 1000101111
+used 9
+nodes 10 inner 0 pass
+part 0 prefix 100011
+used 6
+nodes 107 inner 92 pass
+part 0 prefix 100100
+used 6
+nodes 31 inner 9 pass
+part 0 prefix 100101
+used 6
+nodes 7 inner 0 pass
+part 0 prefix 100110
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 100111
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 101000
+used 6
+nodes 15 inner 0 pass
+part 0 prefix 101001
+used 6
+nodes 7 inner 0 pass
+part 0 prefix 101010
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 101011
+used 5
+nodes 6 inner 0 pass
+part 0 prefix 101100
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 101101
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 101110
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 101111
+used 4
+nodes 5 inner 0 pass
+part 0 prefix 110000
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 110001
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 110010
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 110011
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 110100
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 110101
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 110110
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 110111
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 111000
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 111001
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 111010
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 111011
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 111100
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 111101
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 111110
+used 2
+nodes 3 inner 0 pass
+part 0 prefix 111111
+used 2
+nodes 3 inner 0 pass
+part 1 prefix 000
+used 3
+nodes 8994 inner 2 pass
+part 1 prefix 001
+used 3
+nodes 41886 inner 283810 pass
+part 1 prefix 010
+used 3
+nodes 278 inner 0 pass
+part 1 prefix 011
+used 3
+nodes 20 inner 0 pass
+part 1 prefix 100
+used 3
+nodes 824 inner 5981 pass
+part 1 prefix 101
+used 3
+nodes 4 inner 0 pass
+part 1 prefix 110
+used 2
+nodes 3 inner 0 pass
+part 1 prefix 111
+used 2
+nodes 3 inner 0 pass

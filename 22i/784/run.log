@@ -1,0 +1,14 @@
+extension margins PASS
+784000 two-ball PASS
+op2_verify PASS: 26 entries
+PASS
+PB in 784000 2711 boxes PASS
+PB out 784000 7335 boxes PASS
+s782 Python branches PASS
+f782 common PASS
+pre 784000 327611 boxes PASS (0)
+Locations PASS 784000
+83 leaves, 46125 boxes PASS
+001010 (6, 2186517)
+Transverse nodes 3374679 and 51995 PASS
+Complete cutoff 7.84 PASS

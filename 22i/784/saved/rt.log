@@ -1,0 +1,57 @@
+CHECK 620 4660
+short 145 boxes PASS
+two far 59 boxes PASS
+long 341 boxes PASS
+CHECK 635 4645
+short 145 boxes PASS
+two far 59 boxes PASS
+long 333 boxes PASS
+CHECK 650 4630
+short 109 boxes PASS
+two far 61 boxes PASS
+long 331 boxes PASS
+CHECK 660 4620
+short 109 boxes PASS
+two far 63 boxes PASS
+long 337 boxes PASS
+CHECK 670 4610
+short 107 boxes PASS
+two far 65 boxes PASS
+long 343 boxes PASS
+CHECK 680 4600
+short 107 boxes PASS
+two far 65 boxes PASS
+long 343 boxes PASS
+CHECK 690 4590
+short 107 boxes PASS
+two far 67 boxes PASS
+long 347 boxes PASS
+CHECK 700 4580
+short 105 boxes PASS
+two far 67 boxes PASS
+long 355 boxes PASS
+CHECK 680 4620
+short 145 boxes PASS
+two far 75 boxes PASS
+long 409 boxes PASS
+CHECK 690 4610
+short 145 boxes PASS
+two far 77 boxes PASS
+long 417 boxes PASS
+CHECK 700 4600
+short 145 boxes PASS
+two far 83 boxes PASS
+long 415 boxes PASS
+CHECK 650 4700
+short 1217 boxes PASS
+two far 113 boxes PASS
+long 633 boxes PASS
+CHECK 700 4650
+short 517 boxes PASS
+two far 133 boxes PASS
+long 695 boxes PASS
+CHECK 750 4600
+short 335 boxes PASS
+two far 197 boxes PASS
+long 937 boxes PASS
+PASS
